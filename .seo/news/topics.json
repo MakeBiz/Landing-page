@@ -277,9 +277,12 @@
   {
    "key": "einvoicing-penalties-crm",
    "cat": "it",
-   "status": "planned",
+   "status": "used",
    "angle": "Новые штрафы за e-invoicing по Cabinet Decision 173 of 2026: какие поля счёта в CRM проверить заранее, чтобы не платить",
-   "query": "штрафы e-invoicing оаэ"
+   "query": "штрафы e-invoicing оаэ",
+   "used_slug": "e-invoicing-oae-versiya-2-1-polya-crm",
+   "used_date": "2026-11-30",
+   "note": "Повод: руководство Минфина ОАЭ по e-invoicing V2.1 от 25.11.2026 (приложение 6: коды 380/480, IBT-047, GTIN для reverse charge); штрафы по объявлению Минфина 30.10.2026 (5 000 AED + 5 000 в месяц, максимум 50 000 за 12 месяцев). Взята вместо portal-handover-docs: у той нет свежего факта, она остаётся первой"
   },
   {
    "key": "bitrix-onprem-renewal-terms",

@@ -54,6 +54,7 @@ Key facts:
 - [CRM for a Dubai broker: portal leads and duplicates](https://makebiztechnologies.com/en/news/crm-dlya-brokera-nedvizhimosti-v-dubae): Dubai logged 5,304 resale deals in October 2026, up 13%. How Bayut and Property Finder leads land in your CRM and what to do with duplicates.
 - [UAE corporate tax: the CRM data your return relies on](https://makebiztechnologies.com/en/news/dannye-crm-dlya-korporativnogo-naloga-oae): Keep records for 7 years, file within 9 months. Which Bitrix24 fields matter for the 9% tax and for relief under AED 3 million.
 - [UAE e-invoicing: appoint your provider by 30 October](https://makebiztechnologies.com/en/news/e-invoicing-oae-srok-30-oktyabrya): The FTA restated the deadline: at AED 50m+ revenue an accredited provider must be appointed by 30 October 2026. AED 5,000 for each month late.
+- [UAE e-invoicing v2.1: which CRM fields to check](https://makebiztechnologies.com/en/news/e-invoicing-oae-versiya-2-1-polya-crm): On 25 November the UAE MoF issued e-invoicing guidelines v2.1: codes 380 and 480, buyer IDs, GTIN. Penalties from AED 5,000 a month.
 - [Free zone and mainland: one Bitrix24 or two](https://makebiztechnologies.com/en/news/free-zone-i-mainland-v-odnom-bitrix24): The Dubai mainland permit costs AED 5,000 per six months and that revenue needs separate records. One Bitrix24 portal or two: the numbers.
 - [Where the Sales Team Loses a Client During a Call](https://makebiztechnologies.com/en/news/gde-otdel-prodazh-teryaet-klienta-vnutri-zvonka): The problem is not the number of calls, but that the business does not hear at which stage the conversation breaks down.
 - [Where procurement loses money comparing suppliers](https://makebiztechnologies.com/en/news/gde-v-zakupkah-teryayutsya-dengi): A rate with no date, VAT inside the price, lead time buried in an email and manual retyping: four places UAE procurement loses money.
@@ -120,6 +121,7 @@ Key facts:
 - [CRM для брокера в Дубае: заявки с порталов и дубли](https://makebiztechnologies.com/news/crm-dlya-brokera-nedvizhimosti-v-dubae)
 - [Корпоративный налог в ОАЭ: какие данные держать в CRM](https://makebiztechnologies.com/news/dannye-crm-dlya-korporativnogo-naloga-oae)
 - [E-invoicing в ОАЭ: провайдера выбрать до 30 октября](https://makebiztechnologies.com/news/e-invoicing-oae-srok-30-oktyabrya)
+- [E-invoicing в ОАЭ, версия 2.1: какие поля CRM проверить](https://makebiztechnologies.com/news/e-invoicing-oae-versiya-2-1-polya-crm)
 - [Free zone и mainland: один Битрикс24 или два](https://makebiztechnologies.com/news/free-zone-i-mainland-v-odnom-bitrix24)
 - [Где отдел продаж теряет клиента внутри звонка](https://makebiztechnologies.com/news/gde-otdel-prodazh-teryaet-klienta-vnutri-zvonka)
 - [Где теряются деньги при сравнении поставщиков](https://makebiztechnologies.com/news/gde-v-zakupkah-teryayutsya-dengi)
