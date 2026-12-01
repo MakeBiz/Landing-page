@@ -831,14 +831,14 @@ page('/bi-analitika', 'bi-analitika', 'BI analytics for Bitrix24 in the UAE: man
 # ---------- AI AGENTS
 VIDEO_LD = {"@type": "VideoObject", "name": "MakeBiz AI agents: how agents run a company",
     "description": "A tour of the MakeBiz cabinet: company pulse, chats with sales head hints, chat review, sales pipeline, finance, marketing, hiring, call speech analytics and procurement. Russian interface.",
-    "thumbnailUrl": [SITE + '/media/agents-poster.jpg'], "uploadDate": "2026-10-22", "duration": "PT3M10S",
+    "thumbnailUrl": [SITE + '/media/agents-poster.jpg'], "uploadDate": "2026-10-22T12:00:00+03:00", "duration": "PT3M10S",
     "contentUrl": SITE + '/media/agents.mp4', "inLanguage": "ru", "publisher": {"@id": SITE + "/#organization"}}
 def video_block():
     return ('<section class="sec" id="video"><div class="wrap"><div class="sec-head"><div class="eyebrow">Video · 3 minutes</div><h2>The cabinet where <span>our agents work</span></h2>'
             '<p class="sec-sub">This is how MakeBiz is run from the inside: money, sales, calls, hiring, marketing and procurement in one system. This is what we implement for clients. Interface in Russian</p></div>'
             '<div class="vid"><video controls preload="none" playsinline poster="/media/agents-poster.jpg" width="1280" height="720"><source src="/media/agents.mp4" type="video/mp4"></video></div></div></section>')
-YT = {'hr': ('DTJ6tVOx6dg', 'HR block with an AI agent: hiring from a response to the first working day', 'A Telegram bot interviews and scores candidates, and the manager sees every step: funnel, candidate scores, motivation types, salaries, talent pool and probation results. Video in Russian.', '2026-10-20', 'PT2M48S'),
-      'zvonki': ('HknIeajCo18', 'Call speech analytics for sales growth', 'How speech analytics shows where managers lose clients, which objections repeat and which scripts work poorly. Video in Russian.', '2026-05-26', None)}
+YT = {'hr': ('DTJ6tVOx6dg', 'HR block with an AI agent: hiring from a response to the first working day', 'A Telegram bot interviews and scores candidates, and the manager sees every step: funnel, candidate scores, motivation types, salaries, talent pool and probation results. Video in Russian.', '2026-10-20T12:00:00+03:00', 'PT2M48S'),
+      'zvonki': ('HknIeajCo18', 'Call speech analytics for sales growth', 'How speech analytics shows where managers lose clients, which objections repeat and which scripts work poorly. Video in Russian.', '2026-05-26T12:00:00+03:00', None)}
 def yt_block(k):
     vid, name, desc, d, dur = YT[k]
     return (f'<section class="sec"><div class="wrap"><h2>Video: <span>how it works</span></h2><p class="sec-sub">{esc(desc)}</p>'
