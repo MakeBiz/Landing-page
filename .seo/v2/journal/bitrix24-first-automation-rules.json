@@ -1,0 +1,114 @@
+{
+ "slug": "bitrix24-first-automation-rules",
+ "date": "2026-12-01",
+ "rubric_ru": "Автоматизация",
+ "rubric_en": "Automation",
+ "ru": {
+  "title": "Первые 5 роботов Битрикс24 для отдела продаж | MakeBiz",
+  "desc": "5 правил автоматизации Битрикс24 на первый месяц: распределение, дело со сроком, контроль зависших сделок, оплата, повторная продажа. Настройка от 10 000 AED.",
+  "h1": "Первые 5 роботов Битрикс24 для отдела продаж в ОАЭ",
+  "crumb": "Первые 5 роботов Битрикс24",
+  "lead": "После запуска CRM хочется автоматизировать всё сразу, и через месяц никто не понимает, какой робот что делает. Надёжнее начать с пяти правил, которые закрывают самые частые потери в воронке, и добавлять следующие, когда эти работают.",
+  "answer": "В первый месяц отделу продаж в Битрикс24 хватает 5 правил: распределение заявок, дело «связаться» со сроком, отложенный контроль зависших сделок, триггер оплаты и робот повторной продажи. Все они настраиваются штатными роботами и триггерами без программирования. У MakeBiz Technologies базовые роботы входят в стандартную настройку от 10 000 AED, в работающем портале их ставят по 200 AED в час или в пакете поддержки от 1 250 AED в месяц.",
+  "body": "<h2>Пять правил закрывают первые потери в воронке</h2>\n<p>В первый месяц после запуска CRM деньги теряются в одних и тех же местах: заявка лежит без ответственного, менеджер забыл перезвонить, сделка неделю стоит на одной стадии, оплату никто не отметил, а клиент после покупки пропал из поля зрения. Каждое из этих мест закрывается одним правилом автоматизации, то есть роботом или триггером Битрикс24. Ниже названия даны так, как они выглядят в английском интерфейсе портала, чтобы их было проще найти в настройках.</p>\n<table><thead><tr><th>№</th><th>Правило</th><th>Где ставится</th><th>Когда срабатывает</th><th>Что закрывает</th></tr></thead><tbody>\n<tr><td><b>1</b></td><td>Робот Change responsible person</td><td>Первая стадия лида или сделки</td><td>Сразу при поступлении</td><td>Заявка без ответственного</td></tr>\n<tr><td><b>2</b></td><td>Робот Plan activity для менеджера</td><td>Та же первая стадия</td><td>Сразу, со сроком дела</td><td>Забытый первый контакт</td></tr>\n<tr><td><b>3</b></td><td>Отложенный Plan activity для руководителя</td><td>Рабочие стадии: КП, переговоры</td><td>Через заданный срок, если сделка не сдвинулась</td><td>Зависшие сделки</td></tr>\n<tr><td><b>4</b></td><td>Триггер оплаты счёта</td><td>Стадия «Оплачено»</td><td>Когда клиент оплатил счёт</td><td>Ручную отметку оплаты</td></tr>\n<tr><td><b>5</b></td><td>Робот Create repeat lead или Copy deal</td><td>Успешная стадия сделки</td><td>Отложенно, через выбранный срок</td><td>Потерянные повторные продажи</td></tr>\n</tbody></table>\n<p class=\"note\">Названия роботов и настроек по справке Битрикс24 «Automation rules in CRM», «Triggers in CRM», «Automation rules: Manage workflow items» и «Automation rules: Repeat sales» (обновлены 05-06.10.2026), сверено 1 декабря 2026. Доступность роботов и триггеров зависит от тарифа, её проверяют на странице тарифов Битрикс24.</p>\n<h2>Распределение заявок настраивают первым</h2>\n<p>Робот смены ответственного (Change responsible person) ставят на первую стадию лида или сделки. У него три способа распределения: In random order, First available и In specified order. Для отдела продаж обычно берут First available или очередь в заданном порядке. Две настройки стоит включить сразу: Skip absent employees, чтобы заявка не ушла сотруднику в отпуске, и Skip clocked out employees, чтобы она не досталась тому, кто уже закончил рабочий день. Вторая работает, если в портале ведётся учёт рабочего времени.</p>\n<p>Если заявки приходят в WhatsApp, распределение диалогов настраивается ещё и в открытой линии. Как связать очередь линии и ответственного в CRM, рассказываем на странице <a href=\"/bitrix-messengers\">мессенджеров в Битрикс24</a>.</p>\n<h2>Каждая новая заявка получает дело со сроком</h2>\n<p>Второй робот, Plan activity, ставит ответственному дело «связаться с клиентом» с конкретным сроком. Срок выбирают под свой поток: для входящих из рекламы это обычно тот же рабочий день, для заявок с выставки можно дать день-два. У робота есть полезная опция Auto complete activity when entity moves to a different stage: менеджер перевёл лид дальше, и дело закрылось само, без лишних кликов.</p>\n<p>Смысл этого правила не в напоминании, а в отчёте. Когда у каждой заявки есть дело со сроком, руководитель видит просроченные дела по каждому менеджеру и разбирает их на планёрке. Почему без таких дел отчёты CRM начинают показывать неправду, мы разобрали в статье <a href=\"/journal/bitrix24-crm-analytics\">о том, почему отчёты CRM врут</a>.</p>\n<!--cta-->\n<h2>Отложенный робот ловит сделки без движения</h2>\n<p>Третье правило строится на одном свойстве Битрикс24: когда сделка уходит на другую стадию, все её незавершённые роботы на прежней стадии останавливаются. Значит, можно поставить на стадию «КП отправлено» робот Plan activity с отложенным запуском, например через пять рабочих дней, и ответственным назначить руководителя. Если сделка за это время сдвинулась, робот не сработает. Если стоит на месте, у руководителя появится дело разобраться.</p>\n<p>Срок ожидания подбирают под цикл сделки. Для B2B с длинным согласованием это может быть неделя, для розничной заявки день. Через поле Condition правило можно ограничить, например только сделками от заданной суммы, чтобы руководитель получал дела по крупным клиентам, а не по каждой мелкой заявке.</p>\n<h2>Оплата двигает сделку без менеджера</h2>\n<p>Четвёртое правило уже не робот, а триггер. Роботы выполняют действие, когда сделка попала на стадию. Триггеры работают наоборот: отслеживают событие со стороны клиента, например оплату счёта, входящий звонок или клик по ссылке в письме, и переводят сделку на нужную стадию. Триггер оплаты ставят на стадию «Оплачено»: клиент заплатил по счёту из CRM, сделка переехала сама, а дальше по цепочке срабатывают роботы этой стадии. Опция Allow moving back to previous stage решает, может ли триггер вернуть сделку назад, для оплаты её обычно оставляют выключенной.</p>\n<p>Если счета в AED с VAT 5% выставляет учётная система, а не CRM, оплату в сделку приносит интеграция. Её цена и порядок описаны на странице <a href=\"/ceny\">цен</a>, а всю цепочку от заявки до оплаты мы разобрали в статье <a href=\"/journal/sales-automation-lead-to-payment\">про автоматизацию продаж</a>.</p>\n<h2>Повторную продажу планируют в день первой</h2>\n<p>Пятое правило ставят на успешную стадию сделки. Робот Create repeat lead создаёт повторный лид на того же клиента, Copy deal копирует сделку в выбранную воронку и стадию. Оба можно запустить отложенно: справка Битрикс24 приводит пример с отсрочкой на шесть месяцев. Для расходников, продления сервиса или годового обслуживания это готовый повод вернуться к клиенту, который иначе вспомнят только при сверке базы.</p>\n<h2>Три ошибки, из-за которых роботы не работают</h2>\n<p>Первая: роботы настроили до того, как договорились о стадиях. Если «Переговоры» у разных менеджеров значат разное, робот на этой стадии срабатывает не там, где нужно. Вторая: цепочки без проверки. На вкладке роботов у каждой сделки видно статус: зелёная галочка значит, что правило отработало, значок внимания показывает ошибку, крутящийся круг означает ожидание запуска. Первую неделю этот статус стоит смотреть каждый день. Третья: попытка поручить роботу разговор. Робот выполняет правило «если X, то Y», а ответить клиенту по существу или понять, почему сделка зависла, он не может. Где проходит граница, объясняли в новости <a href=\"/news/chem-ai-agent-otlichaetsya-ot-robota-v-crm\">о разнице между ИИ-агентом и роботом в CRM</a>.</p>\n<h2>Сколько стоит настройка</h2>\n<p>Базовые роботы входят в <a href=\"/bitrix\">стандартную настройку Битрикс24</a> от 10 000 AED с запуском от 14 дней. Если портал уже работает, пять правил из этой статьи настраиваются в часах: 200 AED за час работы или в пакете <a href=\"/bitrix-support\">поддержки</a> от 1 250 AED в месяц за 5 часов. Администратору портала полезно отдельное занятие по роботам, оно есть в программе <a href=\"/bitrix-training\">обучения Битрикс24</a>.</p>\n<h2>Условный пример: дистрибьютор на 10 менеджеров</h2>\n<p>Условная торговая компания в Дубае получает заявки с сайта и из WhatsApp. В первую неделю настраиваем распределение по First available с пропуском отсутствующих и дело «связаться» со сроком в тот же день. Во вторую неделю ставим отложенный контроль на стадию «КП отправлено» через пять рабочих дней для сделок от заданной суммы. В третью подключаем триггер оплаты и робот повторного лида через шесть месяцев после успешной сделки. Каждую неделю руководитель смотрит статусы роботов и просроченные дела, и только после этого добавляем следующие правила.</p>",
+  "mid": [
+   "Настроим пять первых роботов в вашем портале",
+   "Распределение, сроки, контроль сделок, оплата и повторные продажи под ваши стадии. 200 AED в час или в пакете поддержки",
+   "Обсудить настройку"
+  ],
+  "faq": [
+   [
+    "Чем робот отличается от триггера в Битрикс24?",
+    "Робот выполняет действие, когда сделка попала на стадию: ставит дело, меняет ответственного, создаёт лид. Триггер ловит событие со стороны клиента, например оплату счёта или входящий звонок, и переводит сделку на стадию."
+   ],
+   [
+    "Сколько роботов настраивать в первый месяц?",
+    "Мы начинаем с пяти: распределение, дело со сроком, контроль зависших сделок, оплата и повторная продажа. Следующие добавляем, когда по статусам видно, что эти работают."
+   ],
+   [
+    "Нужен ли программист, чтобы настроить роботов?",
+    "Нет, роботы и триггеры настраиваются в интерфейсе Битрикс24. Программирование нужно для интеграций, например чтобы оплата приходила из учётной системы."
+   ],
+   [
+    "Почему робот не сработал?",
+    "Проверьте статус на вкладке роботов в сделке: значок внимания показывает ошибку, крутящийся круг означает ожидание. Частая причина в том, что сделка ушла со стадии раньше и робот остановился."
+   ],
+   [
+    "Сколько стоит настройка роботов?",
+    "Базовые роботы входят в стандартную настройку Битрикс24 от 10 000 AED. В работающем портале 200 AED в час или в пакете поддержки от 1 250 AED в месяц за 5 часов."
+   ]
+  ],
+  "cta": [
+   "Начнём автоматизацию с пяти правил",
+   "Напишите, сколько менеджеров в отделе, откуда приходят заявки и какие стадии сейчас в воронке. Предложим набор роботов и посчитаем часы"
+  ],
+  "related": [
+   [
+    "/journal/sales-automation-lead-to-payment",
+    "Автоматизация продаж: от заявки до оплаты"
+   ],
+   [
+    "/journal/bitrix24-crm-analytics",
+    "Почему отчёты CRM врут и как это исправить"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Скорость ответа на заявку в WhatsApp"
+   ]
+  ]
+ },
+ "en": {
+  "title": "First 5 Bitrix24 automation rules for sales teams | MakeBiz",
+  "desc": "Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.",
+  "h1": "First 5 automation rules for a UAE sales team in Bitrix24",
+  "crumb": "First 5 Bitrix24 automation rules",
+  "lead": "After a CRM goes live it is tempting to automate everything at once, and a month later nobody knows which rule does what. It works better to start with five rules that close the most common pipeline leaks and add more once these run smoothly.",
+  "answer": "In the first month, a sales team in Bitrix24 needs 5 rules: lead distribution, a dated contact activity, a delayed check on stalled deals, a payment trigger and a repeat sale rule. All of them use built-in automation rules and triggers with no coding. At MakeBiz Technologies, core automation is part of a standard setup from AED 10,000; in a live portal the rules are set up at AED 200 an hour or within a support plan from AED 1,250 a month.",
+  "body": "<h2>Five rules close the first leaks in your pipeline</h2>\n<p>In the first month after a CRM goes live, money leaks in the same places: a lead with no owner, a forgotten callback, a deal stuck on one stage, an unmarked payment, a client who vanishes after the first purchase. Each gap is closed by one Bitrix24 automation rule or trigger, named below as in the English interface.</p>\n<table><thead><tr><th>#</th><th>Rule</th><th>Where it goes</th><th>When it runs</th><th>What it fixes</th></tr></thead><tbody>\n<tr><td><b>1</b></td><td>Change responsible person</td><td>First lead or deal stage</td><td>Immediately on arrival</td><td>Leads with no owner</td></tr>\n<tr><td><b>2</b></td><td>Plan activity for the rep</td><td>The same first stage</td><td>Immediately, with a deadline</td><td>Forgotten first contact</td></tr>\n<tr><td><b>3</b></td><td>Delayed Plan activity for the manager</td><td>Working stages: quote, negotiation</td><td>After a set time if the deal has not moved</td><td>Stalled deals</td></tr>\n<tr><td><b>4</b></td><td>Invoice payment trigger</td><td>The Paid stage</td><td>When the client pays the invoice</td><td>Manual payment updates</td></tr>\n<tr><td><b>5</b></td><td>Create repeat lead or Copy deal</td><td>The won stage</td><td>Delayed, after a period you choose</td><td>Missed repeat sales</td></tr>\n</tbody></table>\n<p class=\"note\">Rule and setting names per the Bitrix24 help articles &quot;Automation rules in CRM&quot;, &quot;Triggers in CRM&quot;, &quot;Automation rules: Manage workflow items&quot; and &quot;Automation rules: Repeat sales&quot; (updated 5-6 October 2026), checked 1 December 2026. Availability of rules and triggers depends on the plan; check it on the Bitrix24 pricing page.</p>\n<h2>Lead distribution comes first</h2>\n<p>The Change responsible person rule sits on the first lead or deal stage. It offers three distribution modes: In random order, First available and In specified order. Sales teams usually pick First available or a fixed order. Turn on Skip absent employees and Skip clocked out employees from day one, so leads never go to someone on leave or off shift. The second one needs working time tracking in the portal.</p>\n<p>For WhatsApp leads, chat distribution is also set in the Open Channel; see the <a href=\"/bitrix-messengers\">Bitrix24 messengers</a> page.</p>\n<h2>Every new lead gets an activity with a deadline</h2>\n<p>The second rule, Plan activity, gives the owner a contact the client activity with a specific deadline. For inbound leads from ads the deadline is usually the same working day; for trade show leads a day or two is fine. With Auto complete activity when entity moves to a different stage, the activity closes itself once the rep moves the lead on.</p>\n<p>The point is the report, not the reminder: when every lead has a dated activity, the manager sees overdue activities per rep. Why reports drift from reality without these activities is covered in the guide on <a href=\"/journal/bitrix24-crm-analytics\">why CRM reports lie</a>.</p>\n<!--cta-->\n<h2>A delayed rule catches deals that stopped moving</h2>\n<p>The third rule relies on one Bitrix24 behaviour: when a deal moves to another stage, all its pending rules on the previous stage stop. So you can put a Plan activity rule on the Quote sent stage with a delayed start, for example after five working days, and make the sales manager responsible. If the deal moves within that time, the rule never runs. If it stays put, the manager gets an activity to look into it.</p>\n<p>Match the waiting time to your sales cycle: a week for B2B deals with long approvals, a day for a retail enquiry. The Condition field can limit the rule to deals above a set amount, so the manager only hears about large clients.</p>\n<h2>Payment moves the deal without the rep</h2>\n<p>The fourth rule is a trigger, not an automation rule. Rules perform an action when a deal reaches a stage. Triggers work the other way round: they watch for a client action, such as an invoice payment, an incoming call or a click on an email link, and move the deal to the right stage. The payment trigger sits on the Paid stage: the client pays an invoice issued from the CRM and the deal moves by itself. The Allow moving back to previous stage option is usually left off for payments.</p>\n<p>If invoices in AED with 5% VAT come from your accounting system rather than the CRM, an integration brings the payment into the deal. Its price is on the <a href=\"/ceny\">pricing</a> page, and the full chain from enquiry to payment is covered in the guide to <a href=\"/journal/sales-automation-lead-to-payment\">sales automation</a>.</p>\n<h2>The repeat sale is planned on the day of the first one</h2>\n<p>The fifth rule goes on the won stage. Create repeat lead creates a new lead for the same client, and Copy deal copies the deal into a pipeline and stage you choose. Both can run with a delay: the Bitrix24 help gives an example with a six-month postponement. For consumables, renewals or annual maintenance this is a ready reason to get back to the client.</p>\n<h2>Three mistakes that stop rules from working</h2>\n<p>First, rules set up before the team agrees on stages: if Negotiation means different things to different reps, the rule fires in the wrong place. Second, chains nobody checks. The automation tab of each deal shows a green tick when a rule ran, an attention icon on an error and a spinning circle while it waits; check them daily in week one. Third, asking a rule to hold a conversation. A rule runs if X then Y and cannot answer a client or tell why a deal stalled. Where the line sits is explained in our news on <a href=\"/news/chem-ai-agent-otlichaetsya-ot-robota-v-crm\">AI agents versus automation rules</a>.</p>\n<h2>What the setup costs</h2>\n<p>Core automation rules are part of a <a href=\"/bitrix\">standard Bitrix24 setup</a> from AED 10,000, with launch from 14 days. If your portal is already running, the five rules in this guide are set up in hours: AED 200 an hour, or within a <a href=\"/bitrix-support\">support plan</a> from AED 1,250 a month for 5 hours. A separate session on automation rules for your portal admin is part of our <a href=\"/bitrix-training\">Bitrix24 training</a>.</p>\n<h2>Illustrative example: a distributor with 10 reps</h2>\n<p>Picture a Dubai trading company with leads from its website and WhatsApp. Week one: First available distribution that skips absent staff, plus a same-day contact activity. Week two: a delayed check on Quote sent after five working days for larger deals. Week three: the payment trigger and a repeat lead six months after a won deal. The manager reviews rule statuses and overdue activities weekly before we add more.</p>",
+  "mid": [
+   "We will set up your first five automation rules",
+   "Distribution, deadlines, deal control, payments and repeat sales built around your stages. AED 200 an hour or within a support plan",
+   "Discuss the setup"
+  ],
+  "faq": [
+   [
+    "What is the difference between an automation rule and a trigger in Bitrix24?",
+    "A rule performs an action when a deal reaches a stage: it plans an activity, changes the owner or creates a lead. A trigger watches for a client action, such as an invoice payment or an incoming call, and moves the deal to a stage."
+   ],
+   [
+    "How many automation rules should we set up in the first month?",
+    "We start with five: distribution, a dated activity, a stalled deal check, payment and repeat sale. We add more once the statuses show these are working."
+   ],
+   [
+    "Do we need a developer to set up automation rules?",
+    "No, rules and triggers are configured in the Bitrix24 interface. Development is needed for integrations, for example to bring payments in from your accounting system."
+   ],
+   [
+    "Why did an automation rule not run?",
+    "Check the status on the automation tab of the deal: an attention icon shows an error, a spinning circle means it is waiting. A common cause is that the deal left the stage earlier, which stops the rule."
+   ],
+   [
+    "How much does automation setup cost?",
+    "Core automation is part of a standard Bitrix24 setup from AED 10,000. In a live portal it is AED 200 an hour, or within a support plan from AED 1,250 a month for 5 hours."
+   ]
+  ],
+  "cta": [
+   "Start automation with five rules",
+   "Tell us how many reps you have, where leads come from and which stages your pipeline uses. We will suggest a set of rules and estimate the hours"
+  ],
+  "related": [
+   [
+    "/journal/sales-automation-lead-to-payment",
+    "Sales automation: from lead to payment"
+   ],
+   [
+    "/journal/bitrix24-crm-analytics",
+    "Why CRM reports lie and how to fix them"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Lead response speed in WhatsApp"
+   ]
+  ]
+ }
+}

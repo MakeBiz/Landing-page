@@ -63,6 +63,8 @@ Key facts:
 ## Journal: guides for UAE companies
 
 - [MakeBiz Journal](https://makebiztechnologies.com/en/journal): guides on Bitrix24 and CRM in the UAE, each with a short answer, a table and AED prices (Russian version: https://makebiztechnologies.com/journal)
+- [Lead response speed in WhatsApp with Bitrix24](https://makebiztechnologies.com/en/journal/whatsapp-lead-response-time): How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
+- [First 5 Bitrix24 automation rules for sales teams](https://makebiztechnologies.com/en/journal/bitrix24-first-automation-rules): Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.
 - [Onboarding sales staff to CRM in two weeks](https://makebiztechnologies.com/en/journal/crm-onboarding-sales-staff-two-weeks): How to get a new sales rep working in Bitrix24 in 10 working days: the plan, the CRM policy and checks in CRM data. Training at AED 200 an hour.
 - [Bitrix24 mobile app for field sales in the UAE](https://makebiztechnologies.com/en/journal/bitrix24-mobile-app-field-sales): The Bitrix24 mobile app for field sales reps in the UAE: what it does, what to set up in the portal and what it costs. The app is free, plans from AED 180.
 - [Dubai broker sales pipeline: off-plan vs secondary](https://makebiztechnologies.com/en/journal/dubai-broker-pipeline-off-plan-secondary): Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documents, DLD deadlines. Off-plan goes into Oqood within 90 days. Setup from AED 10,000.

@@ -1,0 +1,114 @@
+{
+ "slug": "whatsapp-lead-response-time",
+ "date": "2026-12-01",
+ "rubric_ru": "Мессенджеры",
+ "rubric_en": "Messaging",
+ "ru": {
+  "title": "Скорость ответа в WhatsApp: настройка Битрикс24 | MakeBiz",
+  "desc": "Как отвечать на заявку в WhatsApp первым: очередь открытой линии, передача от 1 минуты, автоответ ночью, KPI первого ответа. Подключение WhatsApp 500 AED.",
+  "h1": "Скорость ответа на заявку в WhatsApp: как отвечать первым",
+  "crumb": "Скорость ответа в WhatsApp",
+  "lead": "В ОАЭ клиент пишет в WhatsApp сразу нескольким компаниям и часто покупает у той, что ответила первой. Скорость ответа зависит не столько от старания менеджеров, сколько от того, как настроена линия, через которую приходят сообщения.",
+  "answer": "Чтобы отвечать на заявки в WhatsApp первыми, в открытой линии Битрикс24 настраивают очередь с передачей диалога следующему сотруднику (от 1 минуты до 12 часов), рабочее время с автоответом и норматив первого ответа с уведомлением руководителю. В нашей стандартной схеме уведомление уходит, если ответа нет 15 минут. Подключение WhatsApp к Битрикс24 у MakeBiz Technologies стоит 500 AED, настройка линии 200 AED в час.",
+  "body": "<h2>Скорость ответа задают настройки открытой линии</h2>\n<p>Когда WhatsApp компании подключён к Битрикс24, каждое сообщение клиента попадает в открытую линию Контакт-центра. Дальше всё решают несколько настроек: кому уходит диалог, сколько он ждёт, что видит клиент ночью и кто узнаёт о задержке. По умолчанию они выставлены так, чтобы линия просто работала, а не так, чтобы вы отвечали первыми. Ниже настройки, которые мы проверяем в каждом портале, с названиями из английского интерфейса.</p>\n<table><thead><tr><th>Настройка</th><th>Где в открытой линии</th><th>Что ставим</th><th>Зачем</th></tr></thead><tbody>\n<tr><td><b>Тип очереди</b></td><td>Queue</td><td>Evenly или Exactly as enqueued</td><td>У каждого диалога один ответственный</td></tr>\n<tr><td><b>Время до передачи следующему</b></td><td>Queue</td><td>Значение от 1 минуты до 12 часов под ваш поток</td><td>Молчащий менеджер не держит клиента</td></tr>\n<tr><td><b>Проверка, что сотрудник на месте</b></td><td>Queue</td><td>Включить</td><td>Диалог не уходит тому, кто в отпуске или не начал день</td></tr>\n<tr><td><b>Рабочее время и автоответ</b></td><td>Worktime</td><td>Часовой пояс Дубая, выходные, праздники, текст ответа</td><td>Ночью клиент получает ответ и понятный срок</td></tr>\n<tr><td><b>Приветствие</b></td><td>Auto Actions</td><td>Send greetings на первое сообщение</td><td>Клиент видит, что его услышали</td></tr>\n<tr><td><b>KPI первого ответа</b></td><td>KPI</td><td>Initial response time и уведомление о просрочке</td><td>Руководитель узнаёт о задержке сразу</td></tr>\n</tbody></table>\n<p class=\"note\">Настройки по справке Битрикс24 «Configure the agent queue in Open Channels», «Create and configure Open Channels» и «Open Channel settings», сверено 1 декабря 2026. Число открытых линий и часть инструментов зависят от тарифа.</p>\n<h2>Очередь отдаёт диалог тому, кто ответит</h2>\n<p>У очереди три режима: Evenly распределяет диалоги поровну, Exactly as enqueued идёт строго по списку, To everybody показывает сообщение всем сразу. Последний кажется самым быстрым, но на практике каждый надеется на соседа, и ответственного у диалога нет до первого ответа. Для отдела продаж мы обычно берём один из первых двух.</p>\n<p>Главная настройка для скорости здесь Idle time before forwarding to next agent in queue: сколько диалог ждёт ответа, прежде чем уйти следующему сотруднику. Справка Битрикс24 допускает от 1 минуты до 12 часов. Для входящих из рекламы мы ставим короткое время, для сервисной линии можно дольше. Рядом включают проверку, что сотрудник онлайн: тогда диалог не уйдёт тому, кто в отпуске или не начал рабочий день, если в портале ведётся учёт времени. Ещё одна полезная настройка ограничивает число одновременных диалогов на одного менеджера, чтобы новые заявки не копились у самого загруженного.</p>\n<h2>Рабочее время и автоответ работают ночью и в выходные</h2>\n<p>На вкладке Worktime задают часовой пояс, рабочие часы, выходные и праздничные дни. Здесь же текст автоответа на сообщения вне рабочего времени. Хороший автоответ не «мы вам перезвоним», а конкретика: когда ответит менеджер, что можно прислать заранее, например район и бюджет для недвижимости или список позиций для поставки. Утром менеджер открывает диалог, где уже есть данные для ответа.</p>\n<p>Отдельно настраивают приветствие на первое сообщение (Send greetings) и ответ на случай, когда в рабочее время свободного сотрудника не нашлось. Тексты делаем на английском и русском, при необходимости на арабском. Если ночных заявок много, автоответ дополняют ИИ-агентом, который задаёт уточняющие вопросы и заводит лид, об этом в новости <a href=\"/news/ai-agent-v-whatsapp-vhodyashchie-zayavki\">про ИИ-агента в WhatsApp</a>.</p>\n<!--cta-->\n<h2>KPI первого ответа делает задержку видимой</h2>\n<p>В настройках качества открытой линии есть два норматива: Initial response time для первого ответа и Subsequent response time для следующих. К ним подключается уведомление о просрочке: кому оно уходит и каким текстом. В нашей стандартной схеме на странице <a href=\"/bitrix-messengers\">мессенджеров в Битрикс24</a> уведомление получает руководитель, если на сообщение нет ответа 15 минут.</p>\n<p>Те же цифры видны в разделе диалогов: время первого ответа, среднее и максимальное время ответа по каждому сотруднику. Их удобно вынести в отдельный экран, как в новости <a href=\"/news/tri-dashborda-rukovoditelya-prodazh\">о трёх дашбордах руководителя продаж</a>. Тогда на планёрке разговор идёт не о том, кто ответил медленно вчера, а о том, в какие часы и у кого заявки ждут дольше всего.</p>\n<h2>Окно 24 часа нельзя пропустить</h2>\n<p>У WhatsApp Business Platform своё правило: свободным текстом можно отвечать в течение 24 часов после последнего сообщения клиента. Если менеджер ответил позже, написать первым получится только одобренным шаблоном, а это лишний шаг и платное сообщение. Поэтому медленный ответ в WhatsApp стоит не только клиента, но и денег. Как устроены окно, шаблоны и цена, мы разобрали в статье <a href=\"/journal/whatsapp-business-api-vs-whatsapp-web\">про WhatsApp Business API и WhatsApp Web</a>.</p>\n<h2>Робот в CRM страхует, если линия не справилась</h2>\n<p>Открытая линия отвечает за диалог, а сделка живёт в CRM. Поэтому вторая страховка ставится роботом: на первой стадии лида дело «связаться» со сроком и отложенная проверка, если лид за это время не сдвинулся. Как это настроить, описано в статье <a href=\"/journal/bitrix24-first-automation-rules\">про первые 5 роботов Битрикс24</a>. Если хочется, чтобы клиенту отвечал агент, когда менеджер молчит, у <a href=\"/ai-agents/rop\">ИИ-РОПа</a> это заложено: через 15 минут тишины он подхватывает диалог и ставит задачу ответственному.</p>\n<h2>Сколько стоит настройка</h2>\n<p>Подключение WhatsApp или другого мессенджера к Битрикс24 стоит 500 AED, подписка провайдера и платные шаблоны оплачиваются отдельно. Настройка очереди, рабочего времени, автоответов и KPI в уже подключённой линии идёт по часам: 200 AED за час или в пакете поддержки от 1 250 AED в месяц. Один ИИ-агент стоит от 5 000 AED. Все цены на странице <a href=\"/ceny\">цен</a>.</p>\n<h2>Условный пример: агентство недвижимости на 8 брокеров</h2>\n<p>Условное агентство в Дубае получает заявки из рекламы в WhatsApp, в том числе вечером и в выходные. Настраиваем очередь Evenly с короткой передачей следующему брокеру и проверкой, что он на месте. В нерабочее время клиент получает автоответ на английском или русском с просьбой прислать район, бюджет и сроки. Норматив первого ответа 15 минут, при просрочке уведомление старшему брокеру. Через месяц руководитель смотрит время первого ответа по брокерам и часам и решает, нужен ли ночной агент или достаточно дежурства.</p>",
+  "mid": [
+   "Проверим, как быстро ваша команда отвечает в WhatsApp",
+   "Очередь, рабочее время, автоответы и норматив первого ответа в вашей открытой линии. Подключение WhatsApp 500 AED",
+   "Проверить линию"
+  ],
+  "faq": [
+   [
+    "Как в Битрикс24 узнать время первого ответа менеджера?",
+    "В открытой линии включают норматив Initial response time, а цифры смотрят в разделе диалогов: время первого ответа, среднее и максимальное по каждому сотруднику."
+   ],
+   [
+    "Что будет, если менеджер не ответил в WhatsApp?",
+    "Через заданное время диалог уходит следующему сотруднику в очереди, интервал задаётся от 1 минуты до 12 часов. Можно настроить уведомление руководителю о просрочке."
+   ],
+   [
+    "Как отвечать на сообщения ночью и в выходные?",
+    "На вкладке Worktime задают рабочие часы, выходные и праздники и текст автоответа. Если ночных заявок много, автоответ дополняют ИИ-агентом, который квалифицирует клиента."
+   ],
+   [
+    "Почему в WhatsApp важно ответить в течение суток?",
+    "Свободным текстом можно отвечать 24 часа после последнего сообщения клиента. Позже написать первым можно только одобренным шаблоном, а шаблонные сообщения платные."
+   ],
+   [
+    "Сколько стоит настройка WhatsApp в Битрикс24?",
+    "Подключение WhatsApp 500 AED, подписка провайдера отдельно. Настройка очереди, автоответов и KPI 200 AED в час или в пакете поддержки от 1 250 AED в месяц."
+   ]
+  ],
+  "cta": [
+   "Настроим WhatsApp так, чтобы вы отвечали первыми",
+   "Напишите, сколько заявок в день приходит в WhatsApp, сколько человек на линии и как работаете ночью. Предложим настройку очереди и автоответов"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-business-api-vs-whatsapp-web",
+    "WhatsApp Business API или WhatsApp Web в CRM"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "Первые 5 роботов Битрикс24 для отдела продаж в ОАЭ"
+   ],
+   [
+    "/journal/ai-sales-assistant",
+    "ИИ-ассистент для отдела продаж: что умеет и сколько стоит"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Lead response speed in WhatsApp with Bitrix24 | MakeBiz",
+  "desc": "How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.",
+  "h1": "Lead response speed: how to answer first in WhatsApp",
+  "crumb": "Lead response speed in WhatsApp",
+  "lead": "In the UAE a client often messages several companies on WhatsApp at once and tends to buy from whoever replies first. Response speed depends less on how hard reps try and more on how the channel that brings in messages is set up.",
+  "answer": "To answer WhatsApp leads first, set up the Bitrix24 Open Channel with a queue that forwards the chat to the next rep (anywhere from 1 minute to 12 hours), working hours with an auto-reply, and a first response target with a notification to the manager. In our standard setup the notification fires if there is no reply within 15 minutes. At MakeBiz Technologies, connecting WhatsApp to Bitrix24 costs AED 500, and channel setup is AED 200 an hour.",
+  "body": "<h2>Open Channel settings decide how fast you reply</h2>\n<p>When your company WhatsApp is connected to Bitrix24, every client message lands in an Open Channel of the Contact Center. From there a few settings decide everything: who gets the chat, how long it waits, what the client sees at night and who learns about a delay. Out of the box these settings make the channel work, not make you answer first. Below are the settings we check in every portal, named as in the English interface.</p>\n<table><thead><tr><th>Setting</th><th>Where in the Open Channel</th><th>What we set</th><th>Why</th></tr></thead><tbody>\n<tr><td><b>Queue type</b></td><td>Queue</td><td>Evenly or Exactly as enqueued</td><td>Every chat has one owner</td></tr>\n<tr><td><b>Time before forwarding</b></td><td>Queue</td><td>Between 1 minute and 12 hours, to fit your flow</td><td>A silent rep does not hold the client</td></tr>\n<tr><td><b>Online check</b></td><td>Queue</td><td>On</td><td>Chats skip people on leave or not yet at work</td></tr>\n<tr><td><b>Working hours and auto-reply</b></td><td>Worktime</td><td>Dubai time zone, weekends, holidays, reply text</td><td>At night the client gets an answer and a clear time</td></tr>\n<tr><td><b>Greeting</b></td><td>Auto Actions</td><td>Send greetings on the first message</td><td>The client sees the message was received</td></tr>\n<tr><td><b>First response KPI</b></td><td>KPI</td><td>Initial response time and an overdue notification</td><td>The manager learns about delays at once</td></tr>\n</tbody></table>\n<p class=\"note\">Settings per the Bitrix24 help articles &quot;Configure the agent queue in Open Channels&quot;, &quot;Create and configure Open Channels&quot; and &quot;Open Channel settings&quot;, checked 1 December 2026. The number of Open Channels and some tools depend on the plan.</p>\n<h2>The queue gives the chat to someone who will answer</h2>\n<p>The queue has three modes: Evenly shares chats equally, Exactly as enqueued follows the list strictly, and To everybody shows the message to everyone at once. The last one looks fastest, but everyone counts on a colleague and the chat has no owner. For sales teams we usually pick one of the first two.</p>\n<p>The key speed setting here is Idle time before forwarding to next agent in queue: how long a chat waits for a reply before it moves to the next person. The Bitrix24 help allows anything from 1 minute to 12 hours. Next to it, turn on the online check, so chats do not go to someone on leave or not yet clocked in when the portal tracks working time. A cap on simultaneous chats per rep stops leads piling up with the busiest person.</p>\n<h2>Working hours and auto-replies cover nights and weekends</h2>\n<p>The Worktime tab sets the time zone, business hours, weekends and holidays. The off-hours auto-reply text lives here too. A good auto-reply is not we will call you back; it is specific: when a rep will reply and what the client can send in advance, such as area and budget for property or an item list for a supply order.</p>\n<p>The greeting on the first message (Send greetings) and the reply for when no rep is free during working hours are set separately. We write these texts in English and Russian, and in Arabic when needed. If you get many night enquiries, the auto-reply can be backed by an AI agent that asks qualifying questions and creates the lead, as described in our news on <a href=\"/news/ai-agent-v-whatsapp-vhodyashchie-zayavki\">an AI agent on WhatsApp</a>.</p>\n<!--cta-->\n<h2>A first response KPI makes delays visible</h2>\n<p>The Open Channel quality settings have two targets: Initial response time for the first reply and Subsequent response time for the rest. An overdue notification is attached to them: who receives it and with what text. In our standard setup on the <a href=\"/bitrix-messengers\">Bitrix24 messengers</a> page, the manager is notified if a message has no reply for 15 minutes.</p>\n<p>The same figures appear in the conversations section: initial, average and maximum response time for each rep. They fit well into a separate screen, as in our news on <a href=\"/news/tri-dashborda-rukovoditelya-prodazh\">three dashboards a head of sales opens</a>. Then the team meeting looks at which hours and which reps leave leads waiting longest.</p>\n<h2>The 24-hour window must not be missed</h2>\n<p>The WhatsApp Business Platform has its own rule: you can reply in free text within 24 hours of the last client message. If the rep replies later, the only way to write first is an approved template, which is an extra step and a paid message. So a slow reply on WhatsApp costs not just the client but money too. How the window, templates and pricing work is covered in the guide on <a href=\"/journal/whatsapp-business-api-vs-whatsapp-web\">WhatsApp Business API versus WhatsApp Web</a>.</p>\n<h2>A CRM rule is the backup if the channel slips</h2>\n<p>The Open Channel handles the chat, while the deal lives in the CRM. So the second safety net is an automation rule: a dated contact activity on the first lead stage and a delayed check if the lead has not moved by then. How to set it up is covered in the guide to the <a href=\"/journal/bitrix24-first-automation-rules\">first 5 Bitrix24 automation rules</a>. If you want an agent to reply when the rep is silent, the <a href=\"/ai-agents/rop\">AI sales manager</a> does exactly that: after 15 minutes of silence it picks up the chat and sets a task for the owner.</p>\n<h2>What the setup costs</h2>\n<p>Connecting WhatsApp or another messenger to Bitrix24 costs AED 500; the provider subscription and paid templates are billed separately. Setting up the queue, working hours, auto-replies and KPIs on a channel that is already connected is billed by the hour: AED 200 an hour, or within a support plan from AED 1,250 a month. One AI agent starts from AED 5,000. All prices are on the <a href=\"/ceny\">pricing</a> page.</p>\n<h2>Illustrative example: a real estate agency with 8 brokers</h2>\n<p>Picture a Dubai agency that gets WhatsApp leads from ads, including evenings and weekends. We set an Evenly queue with a short forwarding time and the online check. Outside working hours the client gets an auto-reply in English or Russian asking for area, budget and timing. The first response target is 15 minutes, with an overdue notification to the senior broker. After a month the manager reviews first response time by broker and by hour and decides whether a night agent is needed or a duty rota is enough.</p>",
+  "mid": [
+   "We will check how fast your team answers on WhatsApp",
+   "Queue, working hours, auto-replies and a first response target in your Open Channel. WhatsApp connection AED 500",
+   "Check my channel"
+  ],
+  "faq": [
+   [
+    "How do I see first response time for each rep in Bitrix24?",
+    "Turn on the Initial response time target in the Open Channel and check the conversations section: it shows initial, average and maximum response time for each rep."
+   ],
+   [
+    "What happens if a rep does not reply on WhatsApp?",
+    "After the set time the chat moves to the next rep in the queue; the interval can be anywhere from 1 minute to 12 hours. You can also notify the manager when a reply is overdue."
+   ],
+   [
+    "How do we handle messages at night and at weekends?",
+    "The Worktime tab sets business hours, weekends, holidays and the auto-reply text. If you get many night enquiries, an AI agent can back up the auto-reply and qualify the client."
+   ],
+   [
+    "Why does replying within a day matter on WhatsApp?",
+    "You can reply in free text for 24 hours after the last client message. After that, the only way to write first is an approved template, and template messages are paid."
+   ],
+   [
+    "How much does WhatsApp setup in Bitrix24 cost?",
+    "Connecting WhatsApp costs AED 500, with the provider subscription billed separately. Queue, auto-reply and KPI setup is AED 200 an hour, or within a support plan from AED 1,250 a month."
+   ]
+  ],
+  "cta": [
+   "Set up WhatsApp so you answer first",
+   "Tell us how many WhatsApp leads you get a day, how many people are on the channel and how you cover nights. We will suggest a queue and auto-reply setup"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-business-api-vs-whatsapp-web",
+    "WhatsApp Business API or WhatsApp Web in your CRM"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "First 5 automation rules for a UAE sales team in Bitrix24"
+   ],
+   [
+    "/journal/ai-sales-assistant",
+    "AI sales assistant: what it does and what it costs"
+   ]
+  ]
+ }
+}

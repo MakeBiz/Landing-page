@@ -3665,8 +3665,28 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 31 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
-Training Bitrix24 Real estate Calls Documents Analytics AI agents Automation Messaging Licences
+The MakeBiz Technologies journal has 33 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+Messaging Automation Training Bitrix24 Real estate Calls Documents Analytics AI agents Licences
+## Messaging
+### Lead response speed: how to answer first in WhatsApp
+How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
+1 December 2026 · 7 min
+### WhatsApp Business API or WhatsApp Web in your CRM
+WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
+10 November 2026 · 7 min
+## Automation
+### First 5 automation rules for a UAE sales team in Bitrix24
+Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.
+1 December 2026 · 8 min
+### Sales automation: from lead to payment
+Sales automation in the UAE: CRM rules, an AI agent and AED invoices with 5% VAT from your accounting system. Bitrix24 setup from AED 10,000, live from 14 days.
+11 November 2026 · 7 min
+### RPA or AI agents: which to choose for automation
+RPA or AI agents compared by task type: where a rule-based bot is enough, where you need an agent, and where both. One AI agent from AED 5,000.
+11 November 2026 · 7 min
+### Procurement automation: from purchase request to supplier choice
+Procurement automation for a UAE company: six stages from purchase request to supplier choice and where an AI agent fits. One agent, AED 5,000 one-off.
+11 November 2026 · 8 min
 ## Training
 ### Onboarding sales staff to CRM in two weeks
 How to get a new sales rep working in Bitrix24 in 10 working days: the plan, the CRM policy and checks in CRM data. Training at AED 200 an hour.
@@ -3752,24 +3772,116 @@ Where a business process needs an AI agent, where CRM automation will do and whe
 ### AI adoption plan for a company: the first 90 days
 A 90-day AI adoption plan for a UAE company: process, owner, data, access and a pilot. One-agent pilot AED 5,000 plus AED 500 a month for support.
 11 November 2026 · 7 min
-## Automation
-### Sales automation: from lead to payment
-Sales automation in the UAE: CRM rules, an AI agent and AED invoices with 5% VAT from your accounting system. Bitrix24 setup from AED 10,000, live from 14 days.
-11 November 2026 · 7 min
-### RPA or AI agents: which to choose for automation
-RPA or AI agents compared by task type: where a rule-based bot is enough, where you need an agent, and where both. One AI agent from AED 5,000.
-11 November 2026 · 7 min
-### Procurement automation: from purchase request to supplier choice
-Procurement automation for a UAE company: six stages from purchase request to supplier choice and where an AI agent fits. One agent, AED 5,000 one-off.
-11 November 2026 · 8 min
-## Messaging
-### WhatsApp Business API or WhatsApp Web in your CRM
-WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
-10 November 2026 · 7 min
 ## Licences
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/whatsapp-lead-response-time
+Title: Lead response speed in WhatsApp with Bitrix24 | MakeBiz
+
+Journal · Messaging
+# Lead response speed: how to answer first in WhatsApp
+In the UAE a client often messages several companies on WhatsApp at once and tends to buy from whoever replies first. Response speed depends less on how hard reps try and more on how the channel that brings in messages is set up.
+To answer WhatsApp leads first, set up the Bitrix24 Open Channel with a queue that forwards the chat to the next rep (anywhere from 1 minute to 12 hours), working hours with an auto-reply, and a first response target with a notification to the manager. In our standard setup the notification fires if there is no reply within 15 minutes. At MakeBiz Technologies, connecting WhatsApp to Bitrix24 costs AED 500, and channel setup is AED 200 an hour.
+MakeBiz Technologies · 1 December 2026 · 7 min read
+## Open Channel settings decide how fast you reply
+When your company WhatsApp is connected to Bitrix24, every client message lands in an Open Channel of the Contact Center. From there a few settings decide everything: who gets the chat, how long it waits, what the client sees at night and who learns about a delay. Out of the box these settings make the channel work, not make you answer first. Below are the settings we check in every portal, named as in the English interface.
+| Setting | Where in the Open Channel | What we set | Why
+| Queue type | Queue | Evenly or Exactly as enqueued | Every chat has one owner
+| Time before forwarding | Queue | Between 1 minute and 12 hours, to fit your flow | A silent rep does not hold the client
+| Online check | Queue | On | Chats skip people on leave or not yet at work
+| Working hours and auto-reply | Worktime | Dubai time zone, weekends, holidays, reply text | At night the client gets an answer and a clear time
+| Greeting | Auto Actions | Send greetings on the first message | The client sees the message was received
+| First response KPI | KPI | Initial response time and an overdue notification | The manager learns about delays at once
+Settings per the Bitrix24 help articles "Configure the agent queue in Open Channels", "Create and configure Open Channels" and "Open Channel settings", checked 1 December 2026. The number of Open Channels and some tools depend on the plan.
+## The queue gives the chat to someone who will answer
+The queue has three modes: Evenly shares chats equally, Exactly as enqueued follows the list strictly, and To everybody shows the message to everyone at once. The last one looks fastest, but everyone counts on a colleague and the chat has no owner. For sales teams we usually pick one of the first two.
+The key speed setting here is Idle time before forwarding to next agent in queue: how long a chat waits for a reply before it moves to the next person. The Bitrix24 help allows anything from 1 minute to 12 hours. Next to it, turn on the online check, so chats do not go to someone on leave or not yet clocked in when the portal tracks working time. A cap on simultaneous chats per rep stops leads piling up with the busiest person.
+## Working hours and auto-replies cover nights and weekends
+The Worktime tab sets the time zone, business hours, weekends and holidays. The off-hours auto-reply text lives here too. A good auto-reply is not we will call you back; it is specific: when a rep will reply and what the client can send in advance, such as area and budget for property or an item list for a supply order.
+The greeting on the first message (Send greetings) and the reply for when no rep is free during working hours are set separately. We write these texts in English and Russian, and in Arabic when needed. If you get many night enquiries, the auto-reply can be backed by an AI agent that asks qualifying questions and creates the lead, as described in our news on an AI agent on WhatsApp .
+### We will check how fast your team answers on WhatsApp
+Queue, working hours, auto-replies and a first response target in your Open Channel. WhatsApp connection AED 500
+Check my channel
+## A first response KPI makes delays visible
+The Open Channel quality settings have two targets: Initial response time for the first reply and Subsequent response time for the rest. An overdue notification is attached to them: who receives it and with what text. In our standard setup on the Bitrix24 messengers page, the manager is notified if a message has no reply for 15 minutes.
+The same figures appear in the conversations section: initial, average and maximum response time for each rep. They fit well into a separate screen, as in our news on three dashboards a head of sales opens . Then the team meeting looks at which hours and which reps leave leads waiting longest.
+## The 24-hour window must not be missed
+The WhatsApp Business Platform has its own rule: you can reply in free text within 24 hours of the last client message. If the rep replies later, the only way to write first is an approved template, which is an extra step and a paid message. So a slow reply on WhatsApp costs not just the client but money too. How the window, templates and pricing work is covered in the guide on WhatsApp Business API versus WhatsApp Web .
+## A CRM rule is the backup if the channel slips
+The Open Channel handles the chat, while the deal lives in the CRM. So the second safety net is an automation rule: a dated contact activity on the first lead stage and a delayed check if the lead has not moved by then. How to set it up is covered in the guide to the first 5 Bitrix24 automation rules . If you want an agent to reply when the rep is silent, the AI sales manager does exactly that: after 15 minutes of silence it picks up the chat and sets a task for the owner.
+## What the setup costs
+Connecting WhatsApp or another messenger to Bitrix24 costs AED 500; the provider subscription and paid templates are billed separately. Setting up the queue, working hours, auto-replies and KPIs on a channel that is already connected is billed by the hour: AED 200 an hour, or within a support plan from AED 1,250 a month. One AI agent starts from AED 5,000. All prices are on the pricing page.
+## Illustrative example: a real estate agency with 8 brokers
+Picture a Dubai agency that gets WhatsApp leads from ads, including evenings and weekends. We set an Evenly queue with a short forwarding time and the online check. Outside working hours the client gets an auto-reply in English or Russian asking for area, budget and timing. The first response target is 15 minutes, with an overdue notification to the senior broker. After a month the manager reviews first response time by broker and by hour and decides whether a night agent is needed or a duty rota is enough.
+## Questions and answers
+**How do I see first response time for each rep in Bitrix24?**
+Turn on the Initial response time target in the Open Channel and check the conversations section: it shows initial, average and maximum response time for each rep.
+**What happens if a rep does not reply on WhatsApp?**
+After the set time the chat moves to the next rep in the queue; the interval can be anywhere from 1 minute to 12 hours. You can also notify the manager when a reply is overdue.
+**How do we handle messages at night and at weekends?**
+The Worktime tab sets business hours, weekends, holidays and the auto-reply text. If you get many night enquiries, an AI agent can back up the auto-reply and qualify the client.
+**Why does replying within a day matter on WhatsApp?**
+You can reply in free text for 24 hours after the last client message. After that, the only way to write first is an approved template, and template messages are paid.
+**How much does WhatsApp setup in Bitrix24 cost?**
+Connecting WhatsApp costs AED 500, with the provider subscription billed separately. Queue, auto-reply and KPI setup is AED 200 an hour, or within a support plan from AED 1,250 a month.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/bitrix24-first-automation-rules
+Title: First 5 Bitrix24 automation rules for sales teams | MakeBiz
+
+Journal · Automation
+# First 5 automation rules for a UAE sales team in Bitrix24
+After a CRM goes live it is tempting to automate everything at once, and a month later nobody knows which rule does what. It works better to start with five rules that close the most common pipeline leaks and add more once these run smoothly.
+In the first month, a sales team in Bitrix24 needs 5 rules: lead distribution, a dated contact activity, a delayed check on stalled deals, a payment trigger and a repeat sale rule. All of them use built-in automation rules and triggers with no coding. At MakeBiz Technologies, core automation is part of a standard setup from AED 10,000; in a live portal the rules are set up at AED 200 an hour or within a support plan from AED 1,250 a month.
+MakeBiz Technologies · 1 December 2026 · 8 min read
+## Five rules close the first leaks in your pipeline
+In the first month after a CRM goes live, money leaks in the same places: a lead with no owner, a forgotten callback, a deal stuck on one stage, an unmarked payment, a client who vanishes after the first purchase. Each gap is closed by one Bitrix24 automation rule or trigger, named below as in the English interface.
+| # | Rule | Where it goes | When it runs | What it fixes
+| 1 | Change responsible person | First lead or deal stage | Immediately on arrival | Leads with no owner
+| 2 | Plan activity for the rep | The same first stage | Immediately, with a deadline | Forgotten first contact
+| 3 | Delayed Plan activity for the manager | Working stages: quote, negotiation | After a set time if the deal has not moved | Stalled deals
+| 4 | Invoice payment trigger | The Paid stage | When the client pays the invoice | Manual payment updates
+| 5 | Create repeat lead or Copy deal | The won stage | Delayed, after a period you choose | Missed repeat sales
+Rule and setting names per the Bitrix24 help articles "Automation rules in CRM", "Triggers in CRM", "Automation rules: Manage workflow items" and "Automation rules: Repeat sales" (updated 5-6 October 2026), checked 1 December 2026. Availability of rules and triggers depends on the plan; check it on the Bitrix24 pricing page.
+## Lead distribution comes first
+The Change responsible person rule sits on the first lead or deal stage. It offers three distribution modes: In random order, First available and In specified order. Sales teams usually pick First available or a fixed order. Turn on Skip absent employees and Skip clocked out employees from day one, so leads never go to someone on leave or off shift. The second one needs working time tracking in the portal.
+For WhatsApp leads, chat distribution is also set in the Open Channel; see the Bitrix24 messengers page.
+## Every new lead gets an activity with a deadline
+The second rule, Plan activity, gives the owner a contact the client activity with a specific deadline. For inbound leads from ads the deadline is usually the same working day; for trade show leads a day or two is fine. With Auto complete activity when entity moves to a different stage, the activity closes itself once the rep moves the lead on.
+The point is the report, not the reminder: when every lead has a dated activity, the manager sees overdue activities per rep. Why reports drift from reality without these activities is covered in the guide on why CRM reports lie .
+### We will set up your first five automation rules
+Distribution, deadlines, deal control, payments and repeat sales built around your stages. AED 200 an hour or within a support plan
+Discuss the setup
+## A delayed rule catches deals that stopped moving
+The third rule relies on one Bitrix24 behaviour: when a deal moves to another stage, all its pending rules on the previous stage stop. So you can put a Plan activity rule on the Quote sent stage with a delayed start, for example after five working days, and make the sales manager responsible. If the deal moves within that time, the rule never runs. If it stays put, the manager gets an activity to look into it.
+Match the waiting time to your sales cycle: a week for B2B deals with long approvals, a day for a retail enquiry. The Condition field can limit the rule to deals above a set amount, so the manager only hears about large clients.
+## Payment moves the deal without the rep
+The fourth rule is a trigger, not an automation rule. Rules perform an action when a deal reaches a stage. Triggers work the other way round: they watch for a client action, such as an invoice payment, an incoming call or a click on an email link, and move the deal to the right stage. The payment trigger sits on the Paid stage: the client pays an invoice issued from the CRM and the deal moves by itself. The Allow moving back to previous stage option is usually left off for payments.
+If invoices in AED with 5% VAT come from your accounting system rather than the CRM, an integration brings the payment into the deal. Its price is on the pricing page, and the full chain from enquiry to payment is covered in the guide to sales automation .
+## The repeat sale is planned on the day of the first one
+The fifth rule goes on the won stage. Create repeat lead creates a new lead for the same client, and Copy deal copies the deal into a pipeline and stage you choose. Both can run with a delay: the Bitrix24 help gives an example with a six-month postponement. For consumables, renewals or annual maintenance this is a ready reason to get back to the client.
+## Three mistakes that stop rules from working
+First, rules set up before the team agrees on stages: if Negotiation means different things to different reps, the rule fires in the wrong place. Second, chains nobody checks. The automation tab of each deal shows a green tick when a rule ran, an attention icon on an error and a spinning circle while it waits; check them daily in week one. Third, asking a rule to hold a conversation. A rule runs if X then Y and cannot answer a client or tell why a deal stalled. Where the line sits is explained in our news on AI agents versus automation rules .
+## What the setup costs
+Core automation rules are part of a standard Bitrix24 setup from AED 10,000, with launch from 14 days. If your portal is already running, the five rules in this guide are set up in hours: AED 200 an hour, or within a support plan from AED 1,250 a month for 5 hours. A separate session on automation rules for your portal admin is part of our Bitrix24 training .
+## Illustrative example: a distributor with 10 reps
+Picture a Dubai trading company with leads from its website and WhatsApp. Week one: First available distribution that skips absent staff, plus a same-day contact activity. Week two: a delayed check on Quote sent after five working days for larger deals. Week three: the payment trigger and a repeat lead six months after a won deal. The manager reviews rule statuses and overdue activities weekly before we add more.
+## Questions and answers
+**What is the difference between an automation rule and a trigger in Bitrix24?**
+A rule performs an action when a deal reaches a stage: it plans an activity, changes the owner or creates a lead. A trigger watches for a client action, such as an invoice payment or an incoming call, and moves the deal to a stage.
+**How many automation rules should we set up in the first month?**
+We start with five: distribution, a dated activity, a stalled deal check, payment and repeat sale. We add more once the statuses show these are working.
+**Do we need a developer to set up automation rules?**
+No, rules and triggers are configured in the Bitrix24 interface. Development is needed for integrations, for example to bring payments in from your accounting system.
+**Why did an automation rule not run?**
+Check the status on the automation tab of the deal: an attention icon shows an error, a spinning circle means it is waiting. A common cause is that the deal left the stage earlier, which stops the rule.
+**How much does automation setup cost?**
+Core automation is part of a standard Bitrix24 setup from AED 10,000. In a live portal it is AED 200 an hour, or within a support plan from AED 1,250 a month for 5 hours.
 
 ---
 
