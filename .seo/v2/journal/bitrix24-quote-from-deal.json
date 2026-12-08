@@ -1,0 +1,122 @@
+{
+ "slug": "bitrix24-quote-from-deal",
+ "date": "2026-12-08",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Коммерческое предложение из сделки в Битрикс24 | MakeBiz",
+  "desc": "Как отправить КП из сделки в Битрикс24 за 5 шагов: смета, шаблон DOCX, отправка в WhatsApp или email, роботы и счёт. Настройка 200 AED в час.",
+  "h1": "Как отправить коммерческое предложение из сделки в Битрикс24",
+  "crumb": "КП из сделки в Битрикс24",
+  "lead": "В ОАЭ клиент часто просит прислать предложение в WhatsApp сразу после первого разговора. Если КП собирают в Word вручную, оно уходит на следующий день, с ценами из старого файла и без следа в CRM.",
+  "answer": "В Битрикс24 коммерческое предложение (в английском интерфейсе Estimate) создаётся из сделки за 5 шагов: товары, контакт и компания переносятся сами, документ собирается по шаблону в DOCX или PDF и уходит клиенту по email, SMS, в открытую линию или ссылкой, а из принятого КП создаётся счёт. Сметы доступны с тарифа Standard. Настройка шаблона, каталога и роботов у MakeBiz Technologies стоит 200 AED в час.",
+  "body": "<h2>КП в Битрикс24 живёт рядом со сделкой, а не в папке менеджера</h2>\n<p>В Битрикс24 коммерческое предложение называется сметой, в английском интерфейсе Estimate. Это отдельный элемент CRM со своими стадиями, товарами, суммой и историей. Сделка остаётся главной: смета создаётся из неё, а всё, что происходит с документом, видно в ленте сделки и сметы.</p>\n<p>Разница с КП в Word простая. Когда менеджер собирает предложение вручную, цены берутся из прошлого файла, реквизиты из памяти, а отправленная версия живёт в его почте. Руководитель не видит, сколько предложений ушло за неделю и какие из них клиент открыл. В CRM каждое предложение привязано к клиенту, собрано из каталога и имеет стадию: черновик, отправлено, ждём ответа, принято.</p>\n<h2>Путь КП от сделки до счёта занимает пять шагов</h2>\n<p>Ниже весь путь предложения внутри Битрикс24, с названиями из английского интерфейса, и что нужно настроить заранее, чтобы менеджер проходил его за несколько минут.</p>\n<table><thead><tr><th>Шаг</th><th>Где в Битрикс24</th><th>Что происходит</th><th>Что настроить заранее</th></tr></thead><tbody>\n<tr><td><b>1. Создать смету из сделки</b></td><td>Кнопка Estimate в сделке или стрелка у кнопки создания</td><td>Товары, контакт и компания переносятся сами</td><td>Каталог товаров и услуг с ценами</td></tr>\n<tr><td><b>2. Собрать документ</b></td><td>Document, выбор шаблона</td><td>Документ готов в DOCX, PDF собирается чуть позже</td><td>Свой шаблон с реквизитами и условиями</td></tr>\n<tr><td><b>3. Отправить клиенту</b></td><td>Email, SMS, Open Channel, публичная ссылка</td><td>Клиент получает PDF или ссылку на документ</td><td>Почтовый ящик, SMS-провайдер, WhatsApp в открытой линии</td></tr>\n<tr><td><b>4. Отследить просмотр</b></td><td>Роботы и триггеры сметы</td><td>Смета переходит на стадию Awaiting feedback, когда клиент открыл письмо</td><td>Стадии смет и правила автоматизации</td></tr>\n<tr><td><b>5. Выставить счёт</b></td><td>Create a new deal or invoice</td><td>Счёт создаётся из сметы с теми же товарами</td><td>Шаблон счёта</td></tr>\n</tbody></table>\n<p class=\"note\">По справке Битрикс24 «Create and send an estimate», «Create a CRM element based on another element», «Document templates in CRM» и «Edit standard document templates in CRM», сверено 8 декабря 2026. Сметы и счета в списке тарифов bitrix24.ae начинаются с Standard, автоматизация продаж с Professional, сверено 8 декабря 2026.</p>\n<h2>Шаблон и каталог настраивают один раз</h2>\n<p>Шаблон документа в Битрикс24 это обычный файл DOCX с кодами полей вместо данных: имя ответственного, его телефон, описание товара, сумма. Стандартный шаблон скачивают, правят в Word или LibreOffice и загружают обратно, файл не больше 2 МБ. Загружать новые шаблоны можно только с компьютера, в мобильном приложении ими уже пользуются.</p>\n<p>В настройках шаблона стоит проверить несколько пунктов. «With signatures and stamp» добавляет печать и подпись вашей компании из реквизитов. «Item list» решает, что выводить в таблице: товары, услуги или всё вместе. «Bind to CRM sections» привязывает шаблон к нужной воронке, чтобы у продажи оборудования и у сервисного договора были разные КП. Нумерацию лучше включить автоматическую, тогда номер предложения не придумывают вручную. Для компании в ОАЭ обычно делают два шаблона, на английском и русском.</p>\n<p>Цены в КП берутся из каталога. Если каталог ведётся в AED, а часть клиентов покупает в долларах, заранее решают, в какой валюте считать выручку, об этом новость <a href=\"/news/vyruchka-v-aed-i-usd-v-bitrix24\">про AED и USD в одном Битрикс24</a>. Как показывать налог в предложении и счёте, решают вместе с бухгалтером, а что мы настраиваем в портале под VAT и электронные счета, описано на странице <a href=\"/bitrix-vat-einvoicing\">VAT и e-invoicing в Битрикс24</a>.</p>\n<!--cta-->\n<h2>В WhatsApp КП уходит через открытую линию или ссылку</h2>\n<p>Из сметы документ отправляют тремя способами: по email (клиент получает PDF), по SMS (клиент получает ссылку) или в чат открытой линии. Если WhatsApp компании подключён к Битрикс24, переписка с клиентом идёт как раз в открытой линии, и предложение уходит в тот же диалог, где клиент его попросил. Как устроено подключение, описано на странице <a href=\"/bitrix-messengers\">мессенджеров в Битрикс24</a>.</p>\n<p>Есть и публичная ссылка на документ. Справка Битрикс24 прямо предупреждает: открыть документ может любой, у кого есть ссылка. Поэтому ссылку отправляют лично клиенту, а не в общие группы. Менеджеры на выезде делают то же с телефона: в мобильном приложении можно создать смету, собрать документ по шаблону и отправить его, подробнее в статье <a href=\"/journal/bitrix24-mobile-app-field-sales\">про мобильное приложение для выездных продаж</a>.</p>\n<h2>Роботы напоминают о КП, на которое клиент молчит</h2>\n<p>Самая частая потеря после отправки КП: клиент не ответил, менеджер не перезвонил. В разделе смет есть свои правила автоматизации. Цепочка из справки Битрикс24 выглядит так: робот «Create document» собирает документ, робот «Send email to customer» отправляет его с вложением, триггер «Track email message view» переводит смету на стадию ожидания ответа, когда клиент открыл письмо. К этому добавляют дело менеджеру через пару дней, если смета не сдвинулась. Как ставить такие дела со сроком, разобрано в статье <a href=\"/journal/bitrix24-first-automation-rules\">про первые 5 роботов Битрикс24</a>.</p>\n<p>Две оговорки. Первая: автоматизация продаж в линейке Essentials начинается с тарифа Professional, сами сметы со Standard, сравнение тарифов на странице <a href=\"/bitrix-licenses\">лицензий</a>. Вторая: печать и подпись в шаблоне это картинки из реквизитов вашей компании, а не подпись клиента. Если нужно, чтобы клиент подписал документ, это отдельный инструмент электронной подписи, он есть в тарифах начиная со Standard.</p>\n<h2>Сколько стоит настройка</h2>\n<p>Шаблон счёта на английском и русском входит в стандартную настройку Битрикс24 от 10 000 AED. Если портал уже работает, шаблон КП, каталог, стадии смет и роботы настраиваются по часам: 200 AED за час или в пакете поддержки от 1 250 AED в месяц. Подключение WhatsApp к открытой линии стоит 500 AED, подписка провайдера отдельно. Лицензия Битрикс24 оплачивается вендору отдельно. Все цены на странице <a href=\"/ceny\">цен</a>.</p>\n<h2>Условный пример: поставщик оборудования на 6 менеджеров</h2>\n<p>Условная компания в Дубае продаёт оборудование для ресторанов, заявки приходят в WhatsApp. Раньше менеджер собирал КП в Word и отправлял на следующий день. Настраиваем каталог с ценами в AED, два шаблона КП, английский и русский, привязанные к воронке оборудования, и стадии смет. Менеджер создаёт смету из сделки, выбирает шаблон и отправляет PDF в тот же чат открытой линии, пока клиент ещё на связи. Если смета два дня стоит без ответа, робот ставит менеджеру дело позвонить. Руководитель видит в канбане смет, сколько предложений отправлено и сколько ждут ответа.</p>",
+  "mid": [
+   "Настроим КП, которое уходит из сделки за пару минут",
+   "Шаблон на английском и русском, каталог, стадии смет и роботы напоминаний в вашем портале. 200 AED в час или в пакете поддержки",
+   "Настроить КП"
+  ],
+  "faq": [
+   [
+    "Где в Битрикс24 коммерческое предложение?",
+    "В Битрикс24 КП называется сметой, в английском интерфейсе Estimate. Её создают из сделки кнопкой Estimate или в разделе CRM, Sales, Estimates."
+   ],
+   [
+    "Можно ли отправить КП из Битрикс24 в WhatsApp?",
+    "Да, если WhatsApp подключён к открытой линии: документ отправляют в чат открытой линии или отдельной ссылкой. По email клиент получает PDF, по SMS ссылку."
+   ],
+   [
+    "Как сделать свой шаблон КП в Битрикс24?",
+    "Скачать стандартный шаблон DOCX, поправить его в Word или LibreOffice с кодами полей и загрузить обратно с компьютера, размер до 2 МБ. В настройках шаблона выбирают печать и подпись, состав таблицы и воронку."
+   ],
+   [
+    "На каком тарифе Битрикс24 есть сметы?",
+    "По списку тарифов на bitrix24.ae сметы и счета есть начиная со Standard, автоматизация продаж с Professional, сверено 8 декабря 2026."
+   ],
+   [
+    "Подписывает ли клиент КП в Битрикс24?",
+    "Печать и подпись в шаблоне это изображения из реквизитов вашей компании. Чтобы клиент подписал документ, нужна электронная подпись, она есть в тарифах начиная со Standard."
+   ],
+   [
+    "Сколько стоит настройка КП в Битрикс24?",
+    "В работающем портале шаблон, каталог, стадии и роботы настраиваются по 200 AED в час или в пакете поддержки от 1 250 AED в месяц. Шаблон счёта входит в стандартную настройку от 10 000 AED."
+   ]
+  ],
+  "cta": [
+   "Настроим коммерческие предложения в вашем Битрикс24",
+   "Напишите, что вы продаёте, на каких языках отправляете КП и где общаетесь с клиентами. Предложим шаблон, каталог и роботы под вашу воронку"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "Первые 5 роботов Битрикс24 для отдела продаж в ОАЭ"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Скорость ответа на заявку в WhatsApp: как отвечать первым"
+   ],
+   [
+    "/journal/bitrix24-plan-10-25-50-users",
+    "Какой тариф Битрикс24 выбрать на 10, 25 или 50 пользователей"
+   ]
+  ]
+ },
+ "en": {
+  "title": "How to send a quote from a Bitrix24 deal | MakeBiz",
+  "desc": "Send a quote from a Bitrix24 deal in 5 steps: estimate, DOCX template, sending via WhatsApp or email, automation rules and invoice. Setup at AED 200 an hour.",
+  "h1": "How to send a quote from a deal in Bitrix24",
+  "crumb": "Quote from a Bitrix24 deal",
+  "lead": "In the UAE a client often asks for a proposal on WhatsApp right after the first call. If quotes are built in Word by hand, they go out the next day, with prices from an old file and no trace in the CRM.",
+  "answer": "In Bitrix24 a quote, called an Estimate in the English interface, is created from a deal in 5 steps: products, contact and company carry over automatically, the document is generated from a template as DOCX or PDF and goes to the client by email, SMS, an Open Channel chat or a link, and an accepted quote turns into an invoice. Estimates are available from the Standard plan. At MakeBiz Technologies, setting up the template, catalog and automation costs AED 200 an hour.",
+  "body": "<h2>A quote in Bitrix24 sits next to the deal, not in a rep folder</h2>\n<p>In the English interface of Bitrix24 a quote is called an Estimate. It is a separate CRM item with its own stages, products, amount and history. It is created from the deal, and everything that happens to the document shows up in both timelines.</p>\n<p>When a rep builds a proposal in Word, prices come from an old file and the version that was sent lives in one mailbox. The manager cannot see how many quotes went out or which ones the client opened. In the CRM every quote is tied to a client, built from the product catalog and has a stage: draft, sent, awaiting feedback, accepted.</p>\n<h2>A quote goes from deal to invoice in five steps</h2>\n<p>Here is the full path of a quote inside Bitrix24 and what to set up in advance so a rep gets through it in minutes.</p>\n<table><thead><tr><th>Step</th><th>Where in Bitrix24</th><th>What happens</th><th>What to set up first</th></tr></thead><tbody>\n<tr><td><b>1. Create an estimate from the deal</b></td><td>Estimate button in the deal, or the arrow next to the create button</td><td>Products, contact and company carry over automatically</td><td>Product and service catalog with prices</td></tr>\n<tr><td><b>2. Generate the document</b></td><td>Document, then pick a template</td><td>The DOCX is ready at once, the PDF follows shortly</td><td>Your own template with company details and terms</td></tr>\n<tr><td><b>3. Send it to the client</b></td><td>Email, SMS, Open Channel, public link</td><td>The client gets a PDF or a link to the document</td><td>Mailbox, SMS provider, WhatsApp in an Open Channel</td></tr>\n<tr><td><b>4. Track the view</b></td><td>Estimate automation rules and triggers</td><td>The estimate moves to Awaiting feedback when the client opens the email</td><td>Estimate stages and automation rules</td></tr>\n<tr><td><b>5. Issue the invoice</b></td><td>Create a new deal or invoice</td><td>The invoice is created from the estimate with the same products</td><td>Invoice template</td></tr>\n</tbody></table>\n<p class=\"note\">Based on the Bitrix24 Helpdesk articles Create and send an estimate, Create a CRM element based on another element, Document templates in CRM and Edit standard document templates in CRM, checked on 8 December 2026. On the bitrix24.ae plan list, invoices and estimates start from Standard and sales automation from Professional, checked on 8 December 2026.</p>\n<h2>Templates and the catalog are set up once</h2>\n<p>A Bitrix24 document template is a DOCX file with field codes in place of data. You download the standard template, edit it in Word or LibreOffice and upload it back, with a 2 MB size limit. New templates can only be uploaded from a computer.</p>\n<p>A few template settings are worth checking. With signatures and stamp adds your company stamp and signature from your company details. Item list sets what the table shows. Bind to CRM sections links the template to a specific pipeline, so an equipment sale and a service contract get different quotes. Turn on automatic numbering. A UAE company usually keeps two templates, in English and in Russian.</p>\n<p>Prices in the quote come from the catalog. If the catalog is in AED and some clients buy in dollars, decide up front which currency revenue is counted in, as explained in our news piece <a href=\"/news/vyruchka-v-aed-i-usd-v-bitrix24\">on AED and USD in one Bitrix24</a>. How tax is shown on quotes and invoices is a decision to make with your accountant, and what we set up in the portal for VAT and electronic invoicing is described on the <a href=\"/bitrix-vat-einvoicing\">VAT and e-invoicing in Bitrix24 page</a>.</p>\n<!--cta-->\n<h2>On WhatsApp the quote goes through an Open Channel or a link</h2>\n<p>From the estimate the document can be sent three ways: by email, where the client receives a PDF, by SMS, where the client receives a link, or into an Open Channel chat. With WhatsApp connected to Bitrix24, the quote lands in the same Open Channel chat where the client asked for it. See the <a href=\"/bitrix-messengers\">messaging in Bitrix24 page</a> for the connection.</p>\n<p>There is also a public link to the document. The Bitrix24 Helpdesk warns plainly that anyone with the link can view the document, so send the link to the client directly and never to group chats. Reps in the field can do all of this from the mobile app, see our guide <a href=\"/journal/bitrix24-mobile-app-field-sales\">on the Bitrix24 mobile app for field sales</a>.</p>\n<h2>Automation rules chase quotes the client ignores</h2>\n<p>The usual loss: the client does not reply and the rep does not follow up. Estimates have their own automation rules. The chain from the Bitrix24 Helpdesk works like this: the Create document rule builds the document, the Send email to customer rule sends it as an attachment, and the Track email message view trigger moves the estimate to the awaiting feedback stage once the client opens the email. We add a follow-up activity for the rep if the estimate has not moved in two days, as in our guide <a href=\"/journal/bitrix24-first-automation-rules\">on the first 5 automation rules in Bitrix24</a>.</p>\n<p>Two caveats. First, in the Essentials line sales automation starts with the Professional plan, while estimates themselves start with Standard; compare plans on the <a href=\"/bitrix-licenses\">licences page</a>. Second, the stamp and signature in the template are images from your own company details, not the client signature. Client signing is a separate e-signature tool, listed from Standard upwards.</p>\n<h2>What the setup costs</h2>\n<p>An invoice template in English and Russian is part of the standard Bitrix24 setup, from AED 10,000. If your portal is already running, the quote template, catalog, estimate stages and automation rules are set up by the hour: AED 200 an hour, or within a support package from AED 1,250 a month. Connecting WhatsApp to an Open Channel costs AED 500, with the provider subscription paid separately. All prices are on the <a href=\"/ceny\">pricing page</a>.</p>\n<h2>Example: an equipment supplier with 6 sales reps</h2>\n<p>A hypothetical Dubai restaurant equipment supplier gets leads on WhatsApp. We set up a catalog with AED prices, two quote templates in English and Russian bound to the equipment pipeline, and estimate stages. A rep creates an estimate from the deal, picks a template and sends the PDF into the same Open Channel chat while the client is still online. If an estimate sits for two days without a reply, an automation rule gives the rep a call activity. The manager sees in the estimates Kanban how many quotes are waiting for an answer.</p>",
+  "mid": [
+   "We will set up quotes that leave the deal in two minutes",
+   "Templates in English and Russian, a catalog, estimate stages and follow-up rules in your portal. AED 200 an hour or within a support package",
+   "Set up my quotes"
+  ],
+  "faq": [
+   [
+    "Where are quotes in Bitrix24?",
+    "In the English interface of Bitrix24 a quote is called an Estimate. You create it from a deal with the Estimate button or under CRM, Sales, Estimates."
+   ],
+   [
+    "Can I send a Bitrix24 quote on WhatsApp?",
+    "Yes, if WhatsApp is connected to an Open Channel: the document goes into the Open Channel chat or as a separate link. By email the client gets a PDF, by SMS a link."
+   ],
+   [
+    "How do I make my own quote template in Bitrix24?",
+    "Download the standard DOCX template, edit it in Word or LibreOffice using field codes and upload it back from a computer, up to 2 MB. Template settings cover the stamp and signature, the item table and the pipeline."
+   ],
+   [
+    "Which Bitrix24 plan includes estimates?",
+    "On the bitrix24.ae plan list, estimates and invoices start from Standard and sales automation from Professional, checked on 8 December 2026."
+   ],
+   [
+    "Does the client sign the quote in Bitrix24?",
+    "The stamp and signature in the template are images from your own company details. For the client to sign, you need e-signature, which is listed on plans from Standard upwards."
+   ],
+   [
+    "How much does quote setup in Bitrix24 cost?",
+    "In a running portal the template, catalog, stages and automation rules are set up at AED 200 an hour or within a support package from AED 1,250 a month. An invoice template is part of the standard setup from AED 10,000."
+   ]
+  ],
+  "cta": [
+   "Let us set up quotes in your Bitrix24",
+   "Tell us what you sell, which languages your quotes go out in and where you talk to clients. We will suggest a template, catalog and automation rules for your pipeline"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "First 5 automation rules for a UAE sales team in Bitrix24"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Lead response speed: how to answer first in WhatsApp"
+   ],
+   [
+    "/journal/bitrix24-plan-10-25-50-users",
+    "Which Bitrix24 plan for 10, 25 or 50 users"
+   ]
+  ]
+ }
+}

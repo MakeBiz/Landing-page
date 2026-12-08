@@ -63,6 +63,8 @@ Key facts:
 ## Journal: guides for UAE companies
 
 - [MakeBiz Journal](https://makebiztechnologies.com/en/journal): guides on Bitrix24 and CRM in the UAE, each with a short answer, a table and AED prices (Russian version: https://makebiztechnologies.com/journal)
+- [Owner dashboard: what to track every week](https://makebiztechnologies.com/en/journal/owner-dashboard-weekly-metrics): An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
+- [How to send a quote from a Bitrix24 deal](https://makebiztechnologies.com/en/journal/bitrix24-quote-from-deal): Send a quote from a Bitrix24 deal in 5 steps: estimate, DOCX template, sending via WhatsApp or email, automation rules and invoice. Setup at AED 200 an hour.
 - [Lead response speed in WhatsApp with Bitrix24](https://makebiztechnologies.com/en/journal/whatsapp-lead-response-time): How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
 - [First 5 Bitrix24 automation rules for sales teams](https://makebiztechnologies.com/en/journal/bitrix24-first-automation-rules): Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.
 - [Onboarding sales staff to CRM in two weeks](https://makebiztechnologies.com/en/journal/crm-onboarding-sales-staff-two-weeks): How to get a new sales rep working in Bitrix24 in 10 working days: the plan, the CRM policy and checks in CRM data. Training at AED 200 an hour.

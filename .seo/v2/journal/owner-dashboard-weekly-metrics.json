@@ -1,0 +1,114 @@
+{
+ "slug": "owner-dashboard-weekly-metrics",
+ "date": "2026-12-08",
+ "rubric_ru": "Аналитика",
+ "rubric_en": "Analytics",
+ "ru": {
+  "title": "Дашборд собственника: что смотреть каждую неделю | MakeBiz",
+  "desc": "Экран собственника из 5 блоков: выручка и темп, покрытие плана, дебиторка, клиенты ABC, окупаемость рекламы. MakeBiz BI от 300 AED в месяц, 14 дней бесплатно.",
+  "h1": "Дашборд собственника: что смотреть каждую неделю",
+  "crumb": "Дашборд собственника",
+  "lead": "Собственнику не нужны двенадцать отчётов отдела продаж. Раз в неделю ему нужны ответы на несколько вопросов о деньгах, и чем дольше их собирают вручную, тем позже принимаются решения.",
+  "answer": "Собственнику компании в ОАЭ раз в неделю достаточно одного экрана из пяти блоков: выручка и темп месяца, покрытие плана открытыми сделками, оплаты и дебиторка, клиенты, которые выросли или ушли, и окупаемость рекламы. В MakeBiz BI такой экран строится на данных Битрикс24 и учётной системы: тарифы 300, 700 и 1 000 AED в месяц, первые 14 дней бесплатно.",
+  "body": "<h2>Неделя собственника отличается от дня руководителя продаж</h2>\n<p>Руководитель отдела продаж открывает дашборд каждый день: смотрит, кто не взял заявку, какие сделки встали и успевает ли отдел за темпом месяца. Об этих трёх экранах мы писали в новости <a href=\"/news/tri-dashborda-rukovoditelya-prodazh\">о дашбордах руководителя продаж</a>. Собственнику такая детализация не нужна. Ему раз в неделю нужно понять другое: сколько денег пришло, хватит ли сделок на план, кто нам должен, какие клиенты растут и куда уходит рекламный бюджет.</p>\n<p>Если эти ответы собирают вручную, каждый понедельник кто-то сводит таблицы из CRM, бухгалтерии и рекламных кабинетов. Цифры приходят с опозданием на неделю, а спор на совещании идёт о том, чья таблица правильная. Экран собственника нужен, чтобы этот спор закончился: одни данные, одни определения, обновление без участия людей.</p>\n<h2>Пять вопросов закрывает один экран</h2>\n<p>Мы собираем экран собственника из пяти блоков. Каждый отвечает на один вопрос и опирается на свой источник данных. Ниже, что входит в каждый блок и с какого тарифа MakeBiz BI он доступен.</p>\n<table><thead><tr><th>Вопрос собственника</th><th>Что показывает блок</th><th>Откуда данные</th><th>Тариф MakeBiz BI</th></tr></thead><tbody>\n<tr><td><b>Сколько заработали и успеваем ли</b></td><td>Выручка, заявки, сделки и звонки к прошлому месяцу, кварталу и году, темп месяца</td><td>Битрикс24: CRM и телефония</td><td>Базовый, 300 AED в месяц</td></tr>\n<tr><td><b>Хватит ли сделок на план</b></td><td>Прогноз месяца и квартала, зависшие сделки</td><td>Битрикс24: открытые сделки и история закрытий</td><td>Стандарт, 700 AED в месяц</td></tr>\n<tr><td><b>Какие клиенты растут и какие уходят</b></td><td>ABC-анализ клиентов и товаров, кто вырос и кто ушёл</td><td>Битрикс24: сделки и товары</td><td>Стандарт, 700 AED в месяц</td></tr>\n<tr><td><b>Где деньги, которые нам должны</b></td><td>Оплаты и дебиторка</td><td>Учётная система: Zoho Books, QuickBooks, Odoo</td><td>Профи, учётная система подключается по запросу за отдельную плату</td></tr>\n<tr><td><b>Какая реклама приносит деньги</b></td><td>Сквозная аналитика от рекламы до оплаты по UTM из CRM, расходы на рекламу</td><td>CRM и расходы, рекламные кабинеты по запросу</td><td>Профи, 1 000 AED в месяц</td></tr>\n</tbody></table>\n<p class=\"note\">Состав тарифов по странице BI-аналитики сайта, цены без VAT и действуют до 31 декабря 2026 года, сверено 8 декабря 2026.</p>\n<p>Не обязательно включать все пять блоков сразу. Если учёт ещё не связан с CRM, начинают с первых трёх: они строятся только на данных Битрикс24. Блок денег добавляют, когда сделки и оплаты научились встречаться в одной системе.</p>\n<h2>Выручку считают по оплатам, а не по закрытым сделкам</h2>\n<p>Самая частая ошибка экрана собственника: выручкой называют сумму сделок на стадии «Успешно». Но менеджер закрывает сделку, когда клиент сказал «да», а деньги приходят через две недели, частями или не приходят совсем. Пока оплата живёт только в бухгалтерии, дашборд показывает обещания, а не деньги.</p>\n<p>Поэтому для блока денег CRM связывают с учётной системой. Тогда оплата из Zoho Books, QuickBooks или Odoo сама попадает в сделку, а дебиторка видна по клиентам и менеджерам. Как устроена такая связка и что передаётся в обе стороны, описано на странице <a href=\"/bitrix-integrations\">интеграций с учётом</a>. Если сделки идут в AED и USD, заранее решают, в какой валюте считать выручку, иначе отчёт пересчитывает доллары по курсу на день просмотра. Подробно в новости <a href=\"/news/vyruchka-v-aed-i-usd-v-bitrix24\">про AED и USD в одном Битрикс24</a>.</p>\n<!--cta-->\n<h2>Покрытие плана видно за две недели до конца месяца</h2>\n<p>Итог месяца собственник узнаёт, когда поправить уже ничего нельзя. Полезнее другой показатель: покрытие плана. Это остаток плана до конца месяца в сравнении с суммой открытых сделок, взвешенной по вероятности стадий. Если покрытие меньше единицы, сделок не хватит, даже если все менеджеры отработают идеально, и решение нужно сейчас: добавить рекламу, подключить повторные продажи или пересмотреть план.</p>\n<p>Вероятность стадии берут из истории закрытий, а не из головы руководителя продаж, а дату оплаты сдвигают на средний цикл сделки. Как это считается, разобрано в статье <a href=\"/journal/sales-forecasting-crm\">про прогноз продаж по данным CRM</a>. На экране собственника достаточно одной строки: план, факт, прогноз и разница.</p>\n<h2>Дебиторка и уходящие клиенты требуют решения собственника</h2>\n<p>Два блока экрана касаются вопросов, которые отдел продаж сам не решит. Первый: дебиторка. Когда видно, какой клиент сколько должен и сколько дней просрочки, собственник решает, отгружать ли дальше, давать ли новые условия и кому из менеджеров поручить разговор. Без этого блока долги всплывают в конце квартала.</p>\n<p>Второй: ABC-анализ клиентов. Он показывает, какие клиенты дают основную выручку, кто из них вырос, а кто перестал покупать. Для торговых и сервисных компаний в ОАЭ это часто важнее новых лидов: потеря одного крупного клиента стоит дороже месяца рекламы. Когда клиент из группы A пропал на месяц, это повод для звонка собственника, а не строка в отчёте.</p>\n<h2>С чего начать и сколько это стоит</h2>\n<p>Экран показывает правду, только если в CRM чистые данные: нет дублей, у сделок заполнены сумма и источник, стадии значат одно и то же для всех. Если отчёты Битрикс24 уже сейчас вызывают споры, начинают с наведения порядка, причины разобраны в статье <a href=\"/journal/bitrix24-crm-analytics\">почему отчёты CRM врут</a>, а проверку портала делаем в рамках <a href=\"/bitrix-audit\">аудита Битрикс24</a>.</p>\n<p>Сам кабинет MakeBiz BI стоит 300, 700 или 1 000 AED в месяц. При оплате за 6 месяцев скидка 10%, за год 20%. Первые 14 дней бесплатно на любом тарифе, причём на пробный период подключается Профи целиком: за две недели видно, какие блоки собственник открывает, а какие нет. Связка с учётной системой считается отдельно, от 10 000 AED, час доработок 200 AED. Тарифы подробно на странице <a href=\"/bi-analitika\">BI-аналитики</a>, все цены на странице <a href=\"/ceny\">цен</a>.</p>\n<h2>Условный пример: торговая компания на 12 человек</h2>\n<p>Условный дистрибьютор в Дубае: 6 менеджеров, учёт в Zoho Books, сделки в AED и USD. Собственник каждый понедельник получал от бухгалтера таблицу и спорил с руководителем продаж о цифрах. Подключаем Битрикс24 к MakeBiz BI, связываем оплаты из учёта со сделками и фиксируем сумму в AED на дату оплаты. Экран собственника состоит из пяти блоков таблицы выше. В понедельник утром собственник тратит 10 минут: видит, что покрытие плана 0,8, двое клиентов группы A не покупали месяц, а дебиторка выросла у одного менеджера. На совещании обсуждают эти три вопроса, а не то, чья таблица верная.</p>",
+  "mid": [
+   "Соберём экран собственника на ваших данных",
+   "Подключим Битрикс24 к MakeBiz BI и покажем пять блоков на ваших цифрах. Первые 14 дней бесплатно на полном тарифе Профи",
+   "Попробовать 14 дней"
+  ],
+  "faq": [
+   [
+    "Какие показатели собственник должен смотреть каждую неделю?",
+    "Выручку и темп месяца, покрытие плана открытыми сделками, оплаты и дебиторку, рост и уход ключевых клиентов и окупаемость рекламы. Ежедневные показатели отдела продаж остаются у руководителя продаж."
+   ],
+   [
+    "Чем дашборд собственника отличается от дашборда руководителя продаж?",
+    "Руководитель продаж каждый день смотрит заявки, скорость ответа и зависшие сделки. Собственник раз в неделю смотрит деньги: оплаты, долги клиентов, покрытие плана и отдачу от рекламы."
+   ],
+   [
+    "Можно ли видеть дебиторку в дашборде по Битрикс24?",
+    "Да, если CRM связана с учётной системой, например Zoho Books, QuickBooks или Odoo. В MakeBiz BI учётные системы подключаются на тарифе Профи по запросу за отдельную плату."
+   ],
+   [
+    "Сколько стоит дашборд собственника в MakeBiz BI?",
+    "Тарифы 300, 700 и 1 000 AED в месяц, при оплате за год скидка 20%. Блоки денег и рекламы входят в Профи за 1 000 AED, интеграция с учётом считается отдельно, от 10 000 AED."
+   ],
+   [
+    "Можно ли попробовать до оплаты?",
+    "Да, первые 14 дней бесплатно на любом тарифе, и на пробный период подключается полный Профи. За это время видно, какие блоки действительно нужны."
+   ]
+  ],
+  "cta": [
+   "Покажем вашу неделю на одном экране",
+   "Напишите, где сейчас живут продажи, оплаты и реклама. Предложим тариф MakeBiz BI и подключение учёта, если оно нужно"
+  ],
+  "related": [
+   [
+    "/journal/sales-forecasting-crm",
+    "Прогноз продаж по данным CRM"
+   ],
+   [
+    "/journal/bi-implementation",
+    "Внедрение BI-аналитики: этапы, сроки и роли"
+   ],
+   [
+    "/journal/full-funnel-analytics",
+    "Сквозная аналитика: от рекламы до оплаты"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Owner dashboard: what to track every week | MakeBiz",
+  "desc": "An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.",
+  "h1": "Owner dashboard: what to track every week",
+  "crumb": "Owner dashboard",
+  "lead": "An owner does not need the twelve reports a sales team runs on. Once a week the owner needs a few answers about money, and the longer they take to assemble by hand, the later decisions get made.",
+  "answer": "For a company owner in the UAE, one weekly screen with five blocks is enough: revenue and monthly pace, pipeline coverage of the target, payments and receivables, clients who grew or left, and advertising payback. MakeBiz BI builds this screen on Bitrix24 and accounting data, with plans at AED 300, 700 and 1,000 a month and the first 14 days free.",
+  "body": "<h2>An owner looks at the week, a sales manager looks at the day</h2>\n<p>A head of sales opens the dashboard every day: who has not picked up a lead, which deals are stuck, whether the team is on pace for the month. We covered those three screens in our news piece <a href=\"/news/tri-dashborda-rukovoditelya-prodazh\">on the dashboards a sales manager checks</a>. An owner does not need that level of detail. Once a week the owner needs different answers: how much money came in, whether the pipeline covers the target, who owes us, which clients are growing and where the ad budget goes.</p>\n<p>Assembled by hand, these answers cost someone every Monday and arrive a week late, and the meeting turns into an argument about whose spreadsheet is right. An owner dashboard ends that argument: one data set, one set of definitions, updates without anyone in the loop.</p>\n<h2>One screen answers five questions</h2>\n<p>We build the owner screen from five blocks. Each block answers one question and draws on its own data source. Here is what each block shows and which MakeBiz BI plan includes it.</p>\n<table><thead><tr><th>Owner question</th><th>What the block shows</th><th>Data source</th><th>MakeBiz BI plan</th></tr></thead><tbody>\n<tr><td><b>How much did we make, are we on pace</b></td><td>Revenue, leads, deals and calls against last month, quarter and year, monthly pace</td><td>Bitrix24: CRM and telephony</td><td>Basic, AED 300 a month</td></tr>\n<tr><td><b>Will the pipeline cover the target</b></td><td>Month and quarter forecast, stalled deals</td><td>Bitrix24: open deals and win history</td><td>Standard, AED 700 a month</td></tr>\n<tr><td><b>Which clients grow and which leave</b></td><td>ABC analysis of clients and products, who grew and who churned</td><td>Bitrix24: deals and products</td><td>Standard, AED 700 a month</td></tr>\n<tr><td><b>Where is the money owed to us</b></td><td>Payments and receivables</td><td>Accounting: Zoho Books, QuickBooks, Odoo</td><td>Pro, accounting connected on request for an extra fee</td></tr>\n<tr><td><b>Which ads bring in money</b></td><td>End-to-end analytics from ad to payment using CRM UTM tags, ad spend</td><td>CRM and spend, ad accounts on request</td><td>Pro, AED 1,000 a month</td></tr>\n</tbody></table>\n<p class=\"note\">Plan contents as listed on the BI analytics page of this site. Prices exclude VAT and are valid until 31 December 2026, checked on 8 December 2026.</p>\n<p>You do not need all five blocks at once. Without an accounting connection, start with the first three: they run on Bitrix24 data alone.</p>\n<h2>Revenue means payments, not closed deals</h2>\n<p>The most common mistake on an owner dashboard is calling the total of won deals revenue. A rep closes a deal when the client says yes, while the money may arrive weeks later or not at all. As long as payments live only in accounting, the dashboard shows promises, not cash.</p>\n<p>That is why the money block needs the CRM connected to accounting. A payment recorded in Zoho Books, QuickBooks or Odoo then lands in the deal by itself, and receivables show up by client and by rep. How the connection works and what flows in each direction is described on the <a href=\"/bitrix-integrations\">accounting integrations page</a>. If you sell in both AED and USD, decide up front which currency revenue is counted in, otherwise reports convert dollars at the rate on the day you open them. More in our news piece <a href=\"/news/vyruchka-v-aed-i-usd-v-bitrix24\">on AED and USD in one Bitrix24</a>.</p>\n<!--cta-->\n<h2>Pipeline coverage shows a gap two weeks before month end</h2>\n<p>An owner learns the monthly result when nothing can be fixed any more. Pipeline coverage is more useful. It compares what is left of the monthly target with the total of open deals weighted by stage probability. If coverage is below one, there are not enough deals even if every rep performs perfectly, and the decision has to be made now: more advertising, a push on repeat sales or a revised target.</p>\n<p>Stage probability comes from win history rather than a guess by the head of sales, and the payment date is shifted by the average sales cycle. The method is explained in our guide <a href=\"/journal/sales-forecasting-crm\">on sales forecasting from CRM data</a>. On the owner screen one line is enough: target, actual, forecast and the gap.</p>\n<h2>Receivables and churning clients need an owner decision</h2>\n<p>Two blocks deal with questions the sales team cannot settle alone. The first is receivables. When you see which client owes how much and for how many days, you decide whether to keep shipping, whether to change terms and which rep should have the conversation. Without this block, debts surface at the end of the quarter.</p>\n<p>The second is ABC analysis of clients. It shows which clients bring most of the revenue, which of them grew and which stopped buying. For trading and service companies in the UAE this often matters more than new leads: losing one large client costs more than a month of advertising. When a group A client goes quiet for a month, that is a reason for the owner to call, not a line in a report.</p>\n<h2>Where to start and what it costs</h2>\n<p>The screen tells the truth only if the CRM data is clean: no duplicates, every deal has an amount and a source, and every stage means the same thing for everyone. If Bitrix24 reports already cause arguments, start by fixing the data. The causes are covered in our guide <a href=\"/journal/bitrix24-crm-analytics\">on why CRM reports lie</a>, and we check the portal as part of a <a href=\"/bitrix-audit\">Bitrix24 audit</a>.</p>\n<p>The MakeBiz BI workspace costs AED 300, 700 or 1,000 a month. Paying for 6 months gives a 10% discount, paying for a year gives 20%. The first 14 days are free on any plan, and the trial runs on the full Pro plan, so in two weeks you see which blocks the owner actually opens. Connecting an accounting system is priced separately, from AED 10,000, and extra work is AED 200 an hour. Plan details are on the <a href=\"/bi-analitika\">BI analytics page</a>, all prices on the <a href=\"/ceny\">pricing page</a>.</p>\n<h2>Example: a trading company with 12 people</h2>\n<p>Take a hypothetical distributor in Dubai: 6 sales reps, accounting in Zoho Books, deals in AED and USD. We connect Bitrix24 to MakeBiz BI, link payments from accounting to deals and record the AED amount on the payment date. The owner screen has the five blocks from the table above. On Monday morning the owner spends 10 minutes on it and sees that pipeline coverage is 0.8, two group A clients have not bought for a month, and receivables have grown for one rep. The meeting covers those three issues instead of whose spreadsheet is right.</p>",
+  "mid": [
+   "We will build an owner screen on your data",
+   "We connect your Bitrix24 to MakeBiz BI and show the five blocks on your own numbers. The first 14 days are free on the full Pro plan",
+   "Start a 14 day trial"
+  ],
+  "faq": [
+   [
+    "Which metrics should an owner check every week?",
+    "Revenue and monthly pace, pipeline coverage of the target, payments and receivables, growth and churn of key clients, and advertising payback. Daily sales team metrics stay with the head of sales."
+   ],
+   [
+    "How is an owner dashboard different from a sales manager dashboard?",
+    "A head of sales checks leads, response speed and stalled deals every day. An owner checks money once a week: payments, client debts, pipeline coverage and return on advertising."
+   ],
+   [
+    "Can a Bitrix24 dashboard show receivables?",
+    "Yes, if the CRM is connected to an accounting system such as Zoho Books, QuickBooks or Odoo. In MakeBiz BI accounting systems are connected on the Pro plan on request for an extra fee."
+   ],
+   [
+    "How much does an owner dashboard in MakeBiz BI cost?",
+    "Plans are AED 300, 700 and 1,000 a month, with 20% off for annual payment. The money and advertising blocks are part of Pro at AED 1,000, and the accounting integration is priced separately, from AED 10,000."
+   ],
+   [
+    "Can I try it before paying?",
+    "Yes, the first 14 days are free on any plan, and the trial runs on the full Pro plan. That is enough time to see which blocks you actually use."
+   ]
+  ],
+  "cta": [
+   "See your week on one screen",
+   "Tell us where your sales, payments and advertising data live today. We will suggest a MakeBiz BI plan and an accounting connection if you need one"
+  ],
+  "related": [
+   [
+    "/journal/sales-forecasting-crm",
+    "Sales forecasting from CRM data"
+   ],
+   [
+    "/journal/bi-implementation",
+    "BI implementation: stages, timeline and roles"
+   ],
+   [
+    "/journal/full-funnel-analytics",
+    "End-to-end marketing analytics: from ad click to payment"
+   ]
+  ]
+ }
+}

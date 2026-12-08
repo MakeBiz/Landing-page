@@ -3665,33 +3665,28 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 33 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
-Messaging Automation Training Bitrix24 Real estate Calls Documents Analytics AI agents Licences
-## Messaging
-### Lead response speed: how to answer first in WhatsApp
-How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
-1 December 2026 · 7 min
-### WhatsApp Business API or WhatsApp Web in your CRM
-WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
-10 November 2026 · 7 min
-## Automation
-### First 5 automation rules for a UAE sales team in Bitrix24
-Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.
-1 December 2026 · 8 min
-### Sales automation: from lead to payment
-Sales automation in the UAE: CRM rules, an AI agent and AED invoices with 5% VAT from your accounting system. Bitrix24 setup from AED 10,000, live from 14 days.
+The MakeBiz Technologies journal has 35 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+Analytics Bitrix24 Messaging Automation Training Real estate Calls Documents AI agents Licences
+## Analytics
+### Owner dashboard: what to track every week
+An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
+8 December 2026 · 8 min
+### Sales forecasting from CRM data
+Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
 11 November 2026 · 7 min
-### RPA or AI agents: which to choose for automation
-RPA or AI agents compared by task type: where a rule-based bot is enough, where you need an agent, and where both. One AI agent from AED 5,000.
+### End-to-end marketing analytics: from ad click to payment
+End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
 11 November 2026 · 7 min
-### Procurement automation: from purchase request to supplier choice
-Procurement automation for a UAE company: six stages from purchase request to supplier choice and where an AI agent fits. One agent, AED 5,000 one-off.
-11 November 2026 · 8 min
-## Training
-### Onboarding sales staff to CRM in two weeks
-How to get a new sales rep working in Bitrix24 in 10 working days: the plan, the CRM policy and checks in CRM data. Training at AED 200 an hour.
-24 November 2026 · 7 min
+### Why CRM reports lie and how to fix them
+Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
+11 November 2026 · 7 min
+### BI implementation: stages, timeline and roles
+BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
+11 November 2026 · 7 min
 ## Bitrix24
+### How to send a quote from a deal in Bitrix24
+Send a quote from a Bitrix24 deal in 5 steps: estimate, DOCX template, sending via WhatsApp or email, automation rules and invoice. Setup at AED 200 an hour.
+8 December 2026 · 8 min
 ### Bitrix24 mobile app for field sales in the UAE
 The Bitrix24 mobile app for field sales reps in the UAE: what it does, what to set up in the portal and what it costs. The app is free, plans from AED 180.
 24 November 2026 · 7 min
@@ -3719,6 +3714,30 @@ CRM for a UAE car service centre: bay bookings, vehicle history, WhatsApp servic
 ### How to choose a Bitrix24 partner in the UAE
 Choosing a Bitrix24 partner in the UAE: vendor directory listing, contract and AED invoices, a fixed estimate, access ownership, support. 8 checks and a table.
 10 November 2026 · 7 min
+## Messaging
+### Lead response speed: how to answer first in WhatsApp
+How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
+1 December 2026 · 7 min
+### WhatsApp Business API or WhatsApp Web in your CRM
+WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
+10 November 2026 · 7 min
+## Automation
+### First 5 automation rules for a UAE sales team in Bitrix24
+Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.
+1 December 2026 · 8 min
+### Sales automation: from lead to payment
+Sales automation in the UAE: CRM rules, an AI agent and AED invoices with 5% VAT from your accounting system. Bitrix24 setup from AED 10,000, live from 14 days.
+11 November 2026 · 7 min
+### RPA or AI agents: which to choose for automation
+RPA or AI agents compared by task type: where a rule-based bot is enough, where you need an agent, and where both. One AI agent from AED 5,000.
+11 November 2026 · 7 min
+### Procurement automation: from purchase request to supplier choice
+Procurement automation for a UAE company: six stages from purchase request to supplier choice and where an AI agent fits. One agent, AED 5,000 one-off.
+11 November 2026 · 8 min
+## Training
+### Onboarding sales staff to CRM in two weeks
+How to get a new sales rep working in Bitrix24 in 10 working days: the plan, the CRM policy and checks in CRM data. Training at AED 200 an hour.
+24 November 2026 · 7 min
 ## Real estate
 ### Sales pipeline stages for Dubai brokers: off-plan and secondary
 Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documents, DLD deadlines. Off-plan goes into Oqood within 90 days. Setup from AED 10,000.
@@ -3733,19 +3752,6 @@ How to compare supplier quotes in the UAE: a 9-column template, criteria weights
 11 November 2026 · 7 min
 ### AI invoice and document recognition: what it does and where it stops
 AI recognition for invoices, quotes and price lists: OCR versus Document AI, PDFs and scans, where a person stays in the loop. One agent AED 5,000, free demo.
-11 November 2026 · 7 min
-## Analytics
-### Sales forecasting from CRM data
-Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
-11 November 2026 · 7 min
-### End-to-end marketing analytics: from ad click to payment
-End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
-11 November 2026 · 7 min
-### Why CRM reports lie and how to fix them
-Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
-11 November 2026 · 7 min
-### BI implementation: stages, timeline and roles
-BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
 11 November 2026 · 7 min
 ## AI agents
 ### Sales call analysis: what to check and how to coach
@@ -3776,6 +3782,111 @@ A 90-day AI adoption plan for a UAE company: process, owner, data, access and a 
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/owner-dashboard-weekly-metrics
+Title: Owner dashboard: what to track every week | MakeBiz
+
+Journal · Analytics
+# Owner dashboard: what to track every week
+An owner does not need the twelve reports a sales team runs on. Once a week the owner needs a few answers about money, and the longer they take to assemble by hand, the later decisions get made.
+For a company owner in the UAE, one weekly screen with five blocks is enough: revenue and monthly pace, pipeline coverage of the target, payments and receivables, clients who grew or left, and advertising payback. MakeBiz BI builds this screen on Bitrix24 and accounting data, with plans at AED 300, 700 and 1,000 a month and the first 14 days free.
+MakeBiz Technologies · 8 December 2026 · 8 min read
+## An owner looks at the week, a sales manager looks at the day
+A head of sales opens the dashboard every day: who has not picked up a lead, which deals are stuck, whether the team is on pace for the month. We covered those three screens in our news piece on the dashboards a sales manager checks . An owner does not need that level of detail. Once a week the owner needs different answers: how much money came in, whether the pipeline covers the target, who owes us, which clients are growing and where the ad budget goes.
+Assembled by hand, these answers cost someone every Monday and arrive a week late, and the meeting turns into an argument about whose spreadsheet is right. An owner dashboard ends that argument: one data set, one set of definitions, updates without anyone in the loop.
+## One screen answers five questions
+We build the owner screen from five blocks. Each block answers one question and draws on its own data source. Here is what each block shows and which MakeBiz BI plan includes it.
+| Owner question | What the block shows | Data source | MakeBiz BI plan
+| How much did we make, are we on pace | Revenue, leads, deals and calls against last month, quarter and year, monthly pace | Bitrix24: CRM and telephony | Basic, AED 300 a month
+| Will the pipeline cover the target | Month and quarter forecast, stalled deals | Bitrix24: open deals and win history | Standard, AED 700 a month
+| Which clients grow and which leave | ABC analysis of clients and products, who grew and who churned | Bitrix24: deals and products | Standard, AED 700 a month
+| Where is the money owed to us | Payments and receivables | Accounting: Zoho Books, QuickBooks, Odoo | Pro, accounting connected on request for an extra fee
+| Which ads bring in money | End-to-end analytics from ad to payment using CRM UTM tags, ad spend | CRM and spend, ad accounts on request | Pro, AED 1,000 a month
+Plan contents as listed on the BI analytics page of this site. Prices exclude VAT and are valid until 31 December 2026, checked on 8 December 2026.
+You do not need all five blocks at once. Without an accounting connection, start with the first three: they run on Bitrix24 data alone.
+## Revenue means payments, not closed deals
+The most common mistake on an owner dashboard is calling the total of won deals revenue. A rep closes a deal when the client says yes, while the money may arrive weeks later or not at all. As long as payments live only in accounting, the dashboard shows promises, not cash.
+That is why the money block needs the CRM connected to accounting. A payment recorded in Zoho Books, QuickBooks or Odoo then lands in the deal by itself, and receivables show up by client and by rep. How the connection works and what flows in each direction is described on the accounting integrations page . If you sell in both AED and USD, decide up front which currency revenue is counted in, otherwise reports convert dollars at the rate on the day you open them. More in our news piece on AED and USD in one Bitrix24 .
+### We will build an owner screen on your data
+We connect your Bitrix24 to MakeBiz BI and show the five blocks on your own numbers. The first 14 days are free on the full Pro plan
+Start a 14 day trial
+## Pipeline coverage shows a gap two weeks before month end
+An owner learns the monthly result when nothing can be fixed any more. Pipeline coverage is more useful. It compares what is left of the monthly target with the total of open deals weighted by stage probability. If coverage is below one, there are not enough deals even if every rep performs perfectly, and the decision has to be made now: more advertising, a push on repeat sales or a revised target.
+Stage probability comes from win history rather than a guess by the head of sales, and the payment date is shifted by the average sales cycle. The method is explained in our guide on sales forecasting from CRM data . On the owner screen one line is enough: target, actual, forecast and the gap.
+## Receivables and churning clients need an owner decision
+Two blocks deal with questions the sales team cannot settle alone. The first is receivables. When you see which client owes how much and for how many days, you decide whether to keep shipping, whether to change terms and which rep should have the conversation. Without this block, debts surface at the end of the quarter.
+The second is ABC analysis of clients. It shows which clients bring most of the revenue, which of them grew and which stopped buying. For trading and service companies in the UAE this often matters more than new leads: losing one large client costs more than a month of advertising. When a group A client goes quiet for a month, that is a reason for the owner to call, not a line in a report.
+## Where to start and what it costs
+The screen tells the truth only if the CRM data is clean: no duplicates, every deal has an amount and a source, and every stage means the same thing for everyone. If Bitrix24 reports already cause arguments, start by fixing the data. The causes are covered in our guide on why CRM reports lie , and we check the portal as part of a Bitrix24 audit .
+The MakeBiz BI workspace costs AED 300, 700 or 1,000 a month. Paying for 6 months gives a 10% discount, paying for a year gives 20%. The first 14 days are free on any plan, and the trial runs on the full Pro plan, so in two weeks you see which blocks the owner actually opens. Connecting an accounting system is priced separately, from AED 10,000, and extra work is AED 200 an hour. Plan details are on the BI analytics page , all prices on the pricing page .
+## Example: a trading company with 12 people
+Take a hypothetical distributor in Dubai: 6 sales reps, accounting in Zoho Books, deals in AED and USD. We connect Bitrix24 to MakeBiz BI, link payments from accounting to deals and record the AED amount on the payment date. The owner screen has the five blocks from the table above. On Monday morning the owner spends 10 minutes on it and sees that pipeline coverage is 0.8, two group A clients have not bought for a month, and receivables have grown for one rep. The meeting covers those three issues instead of whose spreadsheet is right.
+## Questions and answers
+**Which metrics should an owner check every week?**
+Revenue and monthly pace, pipeline coverage of the target, payments and receivables, growth and churn of key clients, and advertising payback. Daily sales team metrics stay with the head of sales.
+**How is an owner dashboard different from a sales manager dashboard?**
+A head of sales checks leads, response speed and stalled deals every day. An owner checks money once a week: payments, client debts, pipeline coverage and return on advertising.
+**Can a Bitrix24 dashboard show receivables?**
+Yes, if the CRM is connected to an accounting system such as Zoho Books, QuickBooks or Odoo. In MakeBiz BI accounting systems are connected on the Pro plan on request for an extra fee.
+**How much does an owner dashboard in MakeBiz BI cost?**
+Plans are AED 300, 700 and 1,000 a month, with 20% off for annual payment. The money and advertising blocks are part of Pro at AED 1,000, and the accounting integration is priced separately, from AED 10,000.
+**Can I try it before paying?**
+Yes, the first 14 days are free on any plan, and the trial runs on the full Pro plan. That is enough time to see which blocks you actually use.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/bitrix24-quote-from-deal
+Title: How to send a quote from a Bitrix24 deal | MakeBiz
+
+Journal · Bitrix24
+# How to send a quote from a deal in Bitrix24
+In the UAE a client often asks for a proposal on WhatsApp right after the first call. If quotes are built in Word by hand, they go out the next day, with prices from an old file and no trace in the CRM.
+In Bitrix24 a quote, called an Estimate in the English interface, is created from a deal in 5 steps: products, contact and company carry over automatically, the document is generated from a template as DOCX or PDF and goes to the client by email, SMS, an Open Channel chat or a link, and an accepted quote turns into an invoice. Estimates are available from the Standard plan. At MakeBiz Technologies, setting up the template, catalog and automation costs AED 200 an hour.
+MakeBiz Technologies · 8 December 2026 · 8 min read
+## A quote in Bitrix24 sits next to the deal, not in a rep folder
+In the English interface of Bitrix24 a quote is called an Estimate. It is a separate CRM item with its own stages, products, amount and history. It is created from the deal, and everything that happens to the document shows up in both timelines.
+When a rep builds a proposal in Word, prices come from an old file and the version that was sent lives in one mailbox. The manager cannot see how many quotes went out or which ones the client opened. In the CRM every quote is tied to a client, built from the product catalog and has a stage: draft, sent, awaiting feedback, accepted.
+## A quote goes from deal to invoice in five steps
+Here is the full path of a quote inside Bitrix24 and what to set up in advance so a rep gets through it in minutes.
+| Step | Where in Bitrix24 | What happens | What to set up first
+| 1. Create an estimate from the deal | Estimate button in the deal, or the arrow next to the create button | Products, contact and company carry over automatically | Product and service catalog with prices
+| 2. Generate the document | Document, then pick a template | The DOCX is ready at once, the PDF follows shortly | Your own template with company details and terms
+| 3. Send it to the client | Email, SMS, Open Channel, public link | The client gets a PDF or a link to the document | Mailbox, SMS provider, WhatsApp in an Open Channel
+| 4. Track the view | Estimate automation rules and triggers | The estimate moves to Awaiting feedback when the client opens the email | Estimate stages and automation rules
+| 5. Issue the invoice | Create a new deal or invoice | The invoice is created from the estimate with the same products | Invoice template
+Based on the Bitrix24 Helpdesk articles Create and send an estimate, Create a CRM element based on another element, Document templates in CRM and Edit standard document templates in CRM, checked on 8 December 2026. On the bitrix24.ae plan list, invoices and estimates start from Standard and sales automation from Professional, checked on 8 December 2026.
+## Templates and the catalog are set up once
+A Bitrix24 document template is a DOCX file with field codes in place of data. You download the standard template, edit it in Word or LibreOffice and upload it back, with a 2 MB size limit. New templates can only be uploaded from a computer.
+A few template settings are worth checking. With signatures and stamp adds your company stamp and signature from your company details. Item list sets what the table shows. Bind to CRM sections links the template to a specific pipeline, so an equipment sale and a service contract get different quotes. Turn on automatic numbering. A UAE company usually keeps two templates, in English and in Russian.
+Prices in the quote come from the catalog. If the catalog is in AED and some clients buy in dollars, decide up front which currency revenue is counted in, as explained in our news piece on AED and USD in one Bitrix24 . How tax is shown on quotes and invoices is a decision to make with your accountant, and what we set up in the portal for VAT and electronic invoicing is described on the VAT and e-invoicing in Bitrix24 page .
+### We will set up quotes that leave the deal in two minutes
+Templates in English and Russian, a catalog, estimate stages and follow-up rules in your portal. AED 200 an hour or within a support package
+Set up my quotes
+## On WhatsApp the quote goes through an Open Channel or a link
+From the estimate the document can be sent three ways: by email, where the client receives a PDF, by SMS, where the client receives a link, or into an Open Channel chat. With WhatsApp connected to Bitrix24, the quote lands in the same Open Channel chat where the client asked for it. See the messaging in Bitrix24 page for the connection.
+There is also a public link to the document. The Bitrix24 Helpdesk warns plainly that anyone with the link can view the document, so send the link to the client directly and never to group chats. Reps in the field can do all of this from the mobile app, see our guide on the Bitrix24 mobile app for field sales .
+## Automation rules chase quotes the client ignores
+The usual loss: the client does not reply and the rep does not follow up. Estimates have their own automation rules. The chain from the Bitrix24 Helpdesk works like this: the Create document rule builds the document, the Send email to customer rule sends it as an attachment, and the Track email message view trigger moves the estimate to the awaiting feedback stage once the client opens the email. We add a follow-up activity for the rep if the estimate has not moved in two days, as in our guide on the first 5 automation rules in Bitrix24 .
+Two caveats. First, in the Essentials line sales automation starts with the Professional plan, while estimates themselves start with Standard; compare plans on the licences page . Second, the stamp and signature in the template are images from your own company details, not the client signature. Client signing is a separate e-signature tool, listed from Standard upwards.
+## What the setup costs
+An invoice template in English and Russian is part of the standard Bitrix24 setup, from AED 10,000. If your portal is already running, the quote template, catalog, estimate stages and automation rules are set up by the hour: AED 200 an hour, or within a support package from AED 1,250 a month. Connecting WhatsApp to an Open Channel costs AED 500, with the provider subscription paid separately. All prices are on the pricing page .
+## Example: an equipment supplier with 6 sales reps
+A hypothetical Dubai restaurant equipment supplier gets leads on WhatsApp. We set up a catalog with AED prices, two quote templates in English and Russian bound to the equipment pipeline, and estimate stages. A rep creates an estimate from the deal, picks a template and sends the PDF into the same Open Channel chat while the client is still online. If an estimate sits for two days without a reply, an automation rule gives the rep a call activity. The manager sees in the estimates Kanban how many quotes are waiting for an answer.
+## Questions and answers
+**Where are quotes in Bitrix24?**
+In the English interface of Bitrix24 a quote is called an Estimate. You create it from a deal with the Estimate button or under CRM, Sales, Estimates.
+**Can I send a Bitrix24 quote on WhatsApp?**
+Yes, if WhatsApp is connected to an Open Channel: the document goes into the Open Channel chat or as a separate link. By email the client gets a PDF, by SMS a link.
+**How do I make my own quote template in Bitrix24?**
+Download the standard DOCX template, edit it in Word or LibreOffice using field codes and upload it back from a computer, up to 2 MB. Template settings cover the stamp and signature, the item table and the pipeline.
+**Which Bitrix24 plan includes estimates?**
+On the bitrix24.ae plan list, estimates and invoices start from Standard and sales automation from Professional, checked on 8 December 2026.
+**Does the client sign the quote in Bitrix24?**
+The stamp and signature in the template are images from your own company details. For the client to sign, you need e-signature, which is listed on plans from Standard upwards.
+**How much does quote setup in Bitrix24 cost?**
+In a running portal the template, catalog, stages and automation rules are set up at AED 200 an hour or within a support package from AED 1,250 a month. An invoice template is part of the standard setup from AED 10,000.
 
 ---
 
