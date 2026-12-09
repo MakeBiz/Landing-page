@@ -48,6 +48,11 @@ Key facts:
 - [CRM for property management](https://makebiztechnologies.com/en/bitrix-property-management): Units, tenants, maintenance
 - [CRM for facility management](https://makebiztechnologies.com/en/bitrix-facility-management): Contracts, visits, technicians
 - [CRM for IT companies](https://makebiztechnologies.com/en/bitrix-it-services): Renewals, support, projects
+- [CRM for accounting firms](https://makebiztechnologies.com/en/bitrix-accounting-firms): Retainers, deadlines, documents
+- [CRM for consulting firms](https://makebiztechnologies.com/en/bitrix-consulting): Proposals, projects, hours
+- [CRM for manufacturers](https://makebiztechnologies.com/en/bitrix-manufacturing): RFQs, dealers, orders
+- [CRM for solar companies](https://makebiztechnologies.com/en/bitrix-solar): Surveys, installs, maintenance
+- [CRM for security systems](https://makebiztechnologies.com/en/bitrix-security-systems): Quotes, installs, service calls
 
 ## Bitrix24 solutions for the UAE
 

@@ -741,3 +741,222 @@ la_page(dict(path='/bitrix-it-services', slug='bitrix-it-services', crumb='CRM f
     svc=('CRM for IT companies', 'Bitrix24 implementation for IT companies, integrators and software resellers in the UAE', 10000)))
 
 UPDATED, UPDATED_ISO = _LA_UPD3
+
+# ================================================================ Wave 4 (09.12.2026), EN
+# Sources and prices: see the RU block in landings_ae.py (Google results 09.12.2026, /ceny, bitrix24.ae/prices checked 09.12.2026)
+LA_DATE4 = 'December 9, 2026'
+_LA_UPD4 = (UPDATED, UPDATED_ISO)
+UPDATED, UPDATED_ISO = LA_DATE4, '2026-12-09'
+
+def la4_tbl(rows, extra_note=''):
+    return la_tbl(['Work', 'Price', 'Terms'], rows, 'Prices as of ' + LA_DATE4 + ', excluding VAT' + extra_note + '. All prices on the ' + LA('/ceny', 'pricing page'))
+LA4_PLANS = 'Per bitrix24.ae plans as of ' + LA_DATE4 + ': '
+LA4_INT = ('Accounting system integration', 'from AED 10,000', 'Zoho Books, QuickBooks, Odoo')
+LA4_REST = 'An exchange with a cloud portal needs a Vibe+ plan, since REST API was switched off in Essentials on November 30, see our ' + LA('/news/bitrix24-essentials-30-noyabrya-rest-api', 'REST API news')
+
+# ---------------------------------------------------------------- 17. Accounting firms
+la_page(dict(path='/bitrix-accounting-firms', slug='bitrix-accounting-firms', crumb='CRM for accounting firms',
+    title='CRM for accounting firms in the UAE on Bitrix24 | MakeBiz',
+    desc='CRM for accounting, audit and tax firms in the UAE on Bitrix24: retainer clients, period tasks, document collection, invoices. Setup from AED 10,000.',
+    eyebrow='CRM · accounting and audit', h1='CRM for an <span>accounting firm</span>',
+    lead='Retainer clients, period tasks and documents in one system',
+    answer='MakeBiz Technologies sets up CRM for accounting, audit and tax firms in the UAE on Bitrix24: new client enquiries, service agreements, recurring tasks per client and period, document collection over WhatsApp and email, and retainer invoices. Standard setup from AED 10,000, WhatsApp AED 500, processes for your practice AED 200 per hour. Prices as of ' + LA_DATE4 + '.',
+    cta='Discuss a practice CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 500', 'WhatsApp'), ('AED 200/hr', 'practice processes'), ('Partner', 'Bitrix24')],
+    alt='CRM for an accounting firm',
+    sections=[
+        section('What we set up for an accounting firm', '', cards([
+            ('New clients', 'Website, WhatsApp and referrals, retainer price and agreement'),
+            ('Client onboarding', 'Document checklist, ledger access, an assigned accountant'),
+            ('Period tasks', 'Month-end close and reporting open on their own per client'),
+            ('Document collection', 'A WhatsApp request, files attached to the client record'),
+            ('Retainer invoices', 'Recurring invoices, debt visible in the record'),
+            ('Team workload', 'Clients and tasks per accountant this week'),
+        ], 3)),
+        section('Where a practice loses time and money', '', cards([
+            ('Documents on the last day', 'Statements arrive the day before the deadline'),
+            ('Deadlines in someone head', 'An accountant is on leave and nobody remembers the filing'),
+            ('Work beyond the retainer', 'Extra tasks are done for free'),
+            ('Unpaid retainer', 'A client is served for a third month without paying'),
+        ], 2)),
+        section('Plan, accounting and data', '', la2_card(LA4_PLANS + 'a practice usually needs Standard with invoices and e-signature, while task automation and time tracking come with Professional. Your team sets filing dates, the CRM reminds. Client data for tax is covered in our news on ' + LA('/news/dannye-crm-dlya-korporativnogo-naloga-oae', 'corporate tax data') + ', the ledger exchange is an ' + LA('/bitrix-integrations', 'accounting integration') + '. ' + LA4_REST), tone='tint'),
+        section('Example: a practice with 6 accountants', '', la2_card('An illustration, not a case. 6 accountants and about 100 retainer clients. Setup AED 10,000, WhatsApp AED 500. Onboarding, period tasks and invoices at, say, 20 hours (AED 4,000): AED 14,500 one-off. Licence: Professional for 100 users AED 731 a month billed annually.')),
+    ],
+    table_title='What an accounting firm CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la4_tbl([LA2_SETUP, LA2_HOUR('Onboarding, period tasks, invoices'), LA2_WA, LA4_INT, LA2_SUP, LA2_LIC]),
+    mid=('We show how the CRM runs practice clients', 'Tell us how many clients you have, we show the scheme and the price', 'Book a demo'),
+    cases=['performia-crm', 'cdek-b2b', 'unilin-crm'],
+    faq=[
+        ('Does Bitrix24 work for an accounting firm?', 'Yes. New clients run in a pipeline, service in a separate process, period tasks open automatically.'),
+        ('How much does an accounting firm CRM cost in the UAE?', 'Standard setup from AED 10,000, WhatsApp AED 500, practice processes AED 200 per hour after a survey. The Bitrix24 licence is separate, from AED 180 a month.'),
+        ('Can the CRM connect to Zoho Books or QuickBooks?', 'Yes, accounting system integration starts at AED 10,000. A cloud portal needs a Vibe+ plan with REST API.'),
+        ('Will the CRM count work beyond the retainer?', 'Yes, extra tasks are marked separately, and Professional tracks task time for the invoice.'),
+    ],
+    form=('Let us discuss your practice CRM', 'Tell us how many accountants and retainer clients you have. We reply within a business day'),
+    svc=('CRM for accounting firms', 'Bitrix24 implementation for accounting, audit and tax firms in the UAE', 10000)))
+
+# ---------------------------------------------------------------- 18. Consulting
+la_page(dict(path='/bitrix-consulting', slug='bitrix-consulting', crumb='CRM for consulting firms',
+    title='CRM for consulting firms in Dubai on Bitrix24 | MakeBiz',
+    desc='CRM for consulting firms in Dubai on Bitrix24: referrals, proposals, projects, hours against budget, milestone invoices. Setup from AED 10,000.',
+    eyebrow='CRM · consulting', h1='CRM for a <span>consulting firm</span>',
+    lead='From the first meeting to a paid milestone in one system',
+    answer='MakeBiz Technologies sets up CRM for management, finance and IT consultants in Dubai on Bitrix24: enquiries and referrals, proposals from templates, projects with milestones, team hours against budget and milestone invoices. Standard setup from AED 10,000, processes for your practice AED 200 per hour, BI reports from AED 300 a month. Prices as of ' + LA_DATE4 + '.',
+    cta='Discuss a consulting CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 200/hr', 'projects and hours'), ('from AED 300/mo', 'BI reports'), ('Partner', 'Bitrix24')],
+    alt='CRM for a consulting firm',
+    sections=[
+        section('What we set up for consulting', '', cards([
+            ('Enquiries and referrals', 'Website, LinkedIn, partner or referral as the source'),
+            ('Proposals', 'A proposal from a template in the deal, versions and approval'),
+            ('Projects by milestone', 'A signed deal becomes a project with milestones'),
+            ('Hours and budget', 'Consultants log time, the manager sees an overrun early'),
+            ('Milestone invoices', 'An invoice per closed milestone, payment control in the client record'),
+            ('Repeat projects', 'A task to go back to the client after the project ends'),
+        ], 3)),
+        section('Where consulting loses margin', '', cards([
+            ('No time tracking', 'The budget ran out but the work goes on'),
+            ('A proposal sent and forgotten', 'The client waited for a call and chose another firm'),
+            ('The client in a partner inbox', 'The partner leaves with the history'),
+            ('No repeat work', 'Nobody goes back to the client after the project'),
+        ], 2)),
+        section('Plan and reports', '', la2_card(LA4_PLANS + 'task time tracking and task automation come with Professional, invoices and e-signature with Standard. A proposal is built from the deal by template, explained in our ' + LA('/journal/bitrix24-quote-from-deal', 'journal guide') + '. Consultant workload and project margin go into ' + LA('/bi-analitika', 'BI reports') + '. If you run an agency model with retainers, see ' + LA('/bitrix-agency', 'CRM for agencies')), tone='tint'),
+        section('Example: a team of 15 consultants', '', la2_card('An illustration, not a case. 3 partners and 12 consultants. Setup AED 10,000. Projects, time tracking and milestone invoices at, say, 15 hours (AED 3,000): AED 13,000 one-off. Licence: Professional AED 731 a month billed annually, BI reports on the Standard plan AED 700 a month.')),
+    ],
+    table_title='What a consulting CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la4_tbl([LA2_SETUP, LA2_HOUR('Projects, hours, milestone invoices'), LA2_BI, LA4_INT, LA2_SUP, LA2_LIC]),
+    mid=('We show the path from meeting to payment', 'We show the scheme and the price', 'Book a demo'),
+    cases=['performia-crm', 'cdek-b2b', 'apartika-crm'],
+    faq=[
+        ('Does Bitrix24 work for a consulting firm?', 'Yes. The sale runs in a pipeline, the project in tasks with milestones, team hours are logged in tasks, and invoices are built from the deal.'),
+        ('How much does a consulting CRM cost in Dubai?', 'Standard setup from AED 10,000, projects and time tracking AED 200 per hour after a survey, BI reports from AED 300 a month. The Bitrix24 licence is separate.'),
+        ('Can we see a project budget overrun?', 'Yes, team hours are compared with the milestone budget, and the project manager sees the gap before the milestone closes.'),
+        ('Which plan is needed for time tracking?', 'Per bitrix24.ae plans, task time tracking is in Professional, AED 731 a month billed annually.'),
+    ],
+    form=('Let us discuss your practice CRM', 'Tell us how many consultants you have and how you run projects. We reply within a business day'),
+    svc=('CRM for consulting firms', 'Bitrix24 implementation for consulting firms in the UAE', 10000)))
+
+# ---------------------------------------------------------------- 19. Manufacturing
+la_page(dict(path='/bitrix-manufacturing', slug='bitrix-manufacturing', crumb='CRM for manufacturers',
+    title='CRM for manufacturing companies in the UAE | MakeBiz',
+    desc='CRM for manufacturers in the UAE on Bitrix24: RFQs, quotes with specifications, dealers and export, order status, ERP exchange. Setup from AED 10,000.',
+    eyebrow='CRM · manufacturing', h1='CRM for a <span>manufacturing company</span>',
+    lead='RFQs, quotes, dealers and orders in one system connected to accounting',
+    answer='MakeBiz Technologies sets up CRM for manufacturers in the UAE on Bitrix24: requests for quotation, quotes with specifications, samples, orders with production and shipment status, export in AED and USD, and exchange with ERP or accounting. Standard setup from AED 10,000, accounting integration from AED 10,000, processes for your cycle AED 200 per hour. Prices as of ' + LA_DATE4 + '.',
+    cta='Discuss a manufacturing CRM', vis=V_SYNC,
+    chips=[('from AED 10,000', 'setup'), ('from AED 10,000', 'accounting exchange'), ('AED and USD', 'in one portal'), ('Unilin', 'in our cases')],
+    alt='CRM for a manufacturing company',
+    sections=[
+        section('What we set up for a manufacturer', '', cards([
+            ('RFQs', 'Website, email and trade shows, with product and volume'),
+            ('Quote with specification', 'Products, client prices and delivery terms'),
+            ('Samples and trials', 'Sample sent, feedback, decision'),
+            ('Dealers and distributors', 'Partner records, orders and a regional plan'),
+            ('Order status', 'Production, shipment and payment in the deal'),
+            ('Export', 'Deals in AED and USD, documents from templates'),
+        ], 3)),
+        section('Where a manufacturer loses orders', '', cards([
+            ('An RFQ with no reply', 'The buyer chose the plant that replied first'),
+            ('Only the plant knows the status', 'The manager calls production to answer'),
+            ('Dealers outside the system', 'Partner orders sit in messengers'),
+            ('Prices in different files', 'A quote used an old price list'),
+        ], 2)),
+        section('Accounting, ERP and field sales', '', la2_card('Stock and cost stay in ERP or accounting, connected by an exchange, as in the ' + LA('/keysy/unilin-crm', 'Unilin case') + ', a flooring manufacturer: regional managers work from phones, data flows into one system with 1C and ERP. Field sales are covered in our ' + LA('/journal/bitrix24-mobile-app-field-sales', 'mobile app guide') + ', two currencies in our news on ' + LA('/news/vyruchka-v-aed-i-usd-v-bitrix24', 'AED and USD') + '. ' + LA4_REST), tone='tint'),
+        section('Example: a plant with a dealer network', '', la2_card('An illustration, not a case. 10 sales managers, dealers in the UAE and export. Setup AED 10,000 and accounting exchange from AED 10,000. Specifications, dealers and order statuses at, say, 20 hours (AED 4,000): from AED 24,000 one-off, licence separate.')),
+    ],
+    table_title='What a manufacturing CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la4_tbl([LA2_SETUP, LA2_HOUR('Specifications, dealers, order status'), LA4_INT, LA2_BI, LA2_SUP, LA2_LIC]),
+    mid=('We show the order path from RFQ to shipment', 'We show the CRM scheme and the price', 'Book a demo'),
+    cases=['unilin-crm', 'cdek-b2b', 'performia-crm'],
+    faq=[
+        ('Does Bitrix24 work for a manufacturing company?', 'Yes. Sales, dealers and orders run in the CRM, stock and cost stay in ERP, connected by an exchange.'),
+        ('How much does a manufacturing CRM cost in the UAE?', 'Standard setup from AED 10,000, accounting integration from AED 10,000, processes for your cycle AED 200 per hour after a survey. The Bitrix24 licence is separate.'),
+        ('Can we run deals in dollars and dirhams?', 'Yes, one portal holds deals in AED and USD.'),
+        ('How do we work with dealers?', 'Dealers are partner companies with orders and a plan. Partner access is scoped in the survey.'),
+    ],
+    form=('Let us discuss your manufacturing CRM', 'Tell us what you make and how you sell. We reply within a business day'),
+    svc=('CRM for manufacturers', 'Bitrix24 implementation for manufacturers in the UAE', 10000)))
+
+# ---------------------------------------------------------------- 20. Solar
+la_page(dict(path='/bitrix-solar', slug='bitrix-solar', crumb='CRM for solar companies',
+    title='CRM for solar companies in the UAE on Bitrix24 | MakeBiz',
+    desc='CRM for solar energy companies in the UAE on Bitrix24: enquiries, site surveys, system quotes, installation, maintenance. Setup from AED 10,000.',
+    eyebrow='CRM · solar energy', h1='CRM for a <span>solar company</span>',
+    lead='From enquiry and roof survey to installation and maintenance in one system',
+    answer='MakeBiz Technologies sets up CRM for solar energy companies in the UAE on Bitrix24: enquiries from homes and businesses via WhatsApp and the website, site surveys, a system quote, contract and staged payments, installation, approvals and connection, and maintenance contracts. Standard setup from AED 10,000, WhatsApp AED 500, project stages AED 200 per hour. Prices as of ' + LA_DATE4 + '.',
+    cta='Discuss a solar CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 500', 'WhatsApp'), ('AED 200/hr', 'project stages'), ('Partner', 'Bitrix24')],
+    alt='CRM for a solar company',
+    sections=[
+        section('What we set up for a solar company', '', cards([
+            ('Enquiries in one pipeline', 'Homes and businesses, source and owner'),
+            ('Site survey', 'Engineer task, roof photos and bills in the record'),
+            ('Quote', 'System size, equipment and price from a template in the deal'),
+            ('Project by stage', 'Contract, payments, installation, approvals, connection'),
+            ('Crews', 'Installer tasks in the mobile app, photos and sign-off'),
+            ('Maintenance', 'Cleaning and inspection contracts with planned visits'),
+        ], 3)),
+        section('Where a solar company loses projects', '', cards([
+            ('A survey with no follow-up', 'The client never got a quote'),
+            ('A project stuck at approval', 'Nobody sees the stage or owner'),
+            ('A stage payment forgotten', 'The second payment was never chased'),
+            ('No repeat sales', 'Nobody offered maintenance'),
+        ], 2)),
+        section('Plan and field work', '', la2_card(LA4_PLANS + 'a company with crews usually needs Professional for task automation and online booking of surveys, while invoices and e-signature come with Standard. Installers work in the Bitrix24 mobile app, see our ' + LA('/journal/bitrix24-mobile-app-field-sales', 'journal guide') + '. Project stages and maintenance run in ' + LA('/journal/bitrix24-smart-processes', 'smart processes') + ', and first questions on WhatsApp can go to an ' + LA('/ai-agents/rop', 'AI agent')), tone='tint'),
+        section('Example: an installation company', '', la2_card('An illustration, not a case. 4 sales managers, 2 survey engineers and 3 crews. Setup AED 10,000, WhatsApp AED 500. Surveys, stages, crews and maintenance at, say, 20 hours (AED 4,000): AED 14,500 one-off. Licence: Professional AED 731 a month billed annually.')),
+    ],
+    table_title='What a solar company CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la4_tbl([LA2_SETUP, LA2_HOUR('Surveys, project stages, maintenance'), LA2_WA, ('AI agent on WhatsApp', 'from AED 5,000', 'one-off, maintenance 10% a month'), LA2_SUP, LA2_LIC]),
+    mid=('We show the project path from enquiry to connection', 'We show the CRM and the price', 'Book a demo'),
+    cases=['apartika-crm', 'unilin-crm', 'cdek-b2b'],
+    faq=[
+        ('Does Bitrix24 work for a solar company?', 'Yes. The sale runs in a pipeline, the project and maintenance in separate processes, and engineers and crews work in the mobile app.'),
+        ('How much does a solar company CRM cost in the UAE?', 'Standard setup from AED 10,000, WhatsApp AED 500, project stages AED 200 per hour after a survey. The Bitrix24 licence is separate, from AED 180 a month.'),
+        ('Can we run maintenance contracts?', 'Yes. The contract holds the site, the scope and the schedule; planned visits go to the crew on their own and the renewal opens in advance.'),
+        ('Can the quote be built in the CRM?', 'Yes, equipment and work are deal products and the quote uses a template. Engineering design stays in your tool, attached as a file.'),
+    ],
+    form=('Let us discuss your solar company CRM', 'Tell us how many managers and crews you have and who you sell to. We reply within a business day'),
+    svc=('CRM for solar companies', 'Bitrix24 implementation for solar energy companies in the UAE', 10000)))
+
+# ---------------------------------------------------------------- 21. Security systems
+la_page(dict(path='/bitrix-security-systems', slug='bitrix-security-systems', crumb='CRM for security systems',
+    title='CRM for security system companies in the UAE | MakeBiz',
+    desc='CRM for CCTV and access control installers in the UAE on Bitrix24: surveys, quotes, projects, maintenance contracts, service calls. From AED 10,000.',
+    eyebrow='CRM · security systems', h1='CRM for <span>security systems</span>',
+    lead='Surveys, quotes, installation, maintenance and service calls in one system',
+    answer='MakeBiz Technologies sets up CRM for companies that design and install CCTV, access control and alarm systems in the UAE: enquiries from WhatsApp and calls, site surveys, quotes from templates, installation projects by stage, annual maintenance contracts and service calls with a response time. Standard setup from AED 10,000, WhatsApp AED 500, processes AED 200 per hour. Prices as of ' + LA_DATE4 + '.',
+    cta='Discuss an installer CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 500', 'WhatsApp'), ('AED 200/hr', 'projects and calls'), ('Partner', 'Bitrix24')],
+    alt='CRM for a security systems company',
+    sections=[
+        section('What we set up for a security company', '', cards([
+            ('Enquiries', 'WhatsApp, website, calls and tenders in one pipeline'),
+            ('Survey and quote', 'Engineer task, site photos, a quote from a template'),
+            ('Installation project', 'Installation, commissioning and handover'),
+            ('Maintenance contracts', 'An annual contract with a visit schedule and early renewal'),
+            ('Service calls', 'A repair request with a response time'),
+            ('Upsell', 'System expansion and equipment replacement from the site history'),
+        ], 3)),
+        section('Where a company loses money', '', cards([
+            ('A quote sent and forgotten', 'The client waited for a call and chose another contractor'),
+            ('A maintenance contract expired', 'The renewal came too late'),
+            ('A call with no deadline', 'The technician arrived two days later and the client is unhappy'),
+            ('Site history in chats', 'Nobody knows what is installed where'),
+        ], 2)),
+        section('Plan, calls and data', '', la2_card(LA4_PLANS + 'a company with technicians usually needs Professional with task automation, invoices and e-signature come with Standard. Sites and maintenance contracts run in ' + LA('/journal/bitrix24-smart-processes', 'smart processes') + ', technicians work in the mobile app. Client calls land in the record through telephony, see our news on ' + LA('/news/telefoniya-v-oae-dlya-crm', 'telephony in the UAE') + '. A similar contract-and-visit model is described on ' + LA('/bitrix-facility-management', 'CRM for facility management')), tone='tint'),
+        section('Example: installation and maintenance', '', la2_card('An illustration, not a case. 3 sales managers, 2 engineers and 6 technicians, about 80 sites on maintenance. Setup AED 10,000, WhatsApp AED 500. Quotes, projects, contracts and calls at, say, 18 hours (AED 3,600): AED 14,100 one-off. Licence: Professional AED 731 a month billed annually.')),
+    ],
+    table_title='What a security systems CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la4_tbl([LA2_SETUP, LA2_HOUR('Quotes, projects, contracts, calls'), LA2_WA, ('Call speech analytics', 'from AED 1,000', 'a month for 5,000 minutes'), LA2_SUP, LA2_LIC]),
+    mid=('We show a site path from enquiry to maintenance', 'We show the CRM and the price', 'Book a demo'),
+    cases=['cdek-b2b', 'unilin-crm', 'haval-vector'],
+    faq=[
+        ('Does Bitrix24 work for a security systems installer?', 'Yes. The sale runs in a pipeline, installation and maintenance in separate processes, and technicians get jobs in the mobile app.'),
+        ('How much does a CRM for a security systems company cost?', 'Standard setup from AED 10,000, WhatsApp AED 500, processes AED 200 per hour after a survey. The Bitrix24 licence is separate, from AED 180 a month.'),
+        ('Can we control the response time on calls?', 'Yes. A call has a deadline under the contract, the job goes to a technician, and the manager sees overdue calls.'),
+        ('Can we keep the equipment history of a site?', 'Yes, the site record holds the installed systems, work dates and photos, so it shows what is due for replacement.'),
+    ],
+    form=('Let us discuss your company CRM', 'Tell us what you install and how many technicians you have. We reply within a business day'),
+    svc=('CRM for security systems', 'Bitrix24 implementation for security system installation and maintenance companies in the UAE', 10000)))
+
+UPDATED, UPDATED_ISO = _LA_UPD4
