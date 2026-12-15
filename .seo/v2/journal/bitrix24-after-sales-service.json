@@ -1,0 +1,114 @@
+{
+ "slug": "bitrix24-after-sales-service",
+ "date": "2026-12-15",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Сервис после продажи в Битрикс24: гарантия и заявки | MakeBiz",
+  "desc": "Сервис после продажи в Битрикс24: куда класть 5 типов обращений, отдельный номер WhatsApp, гарантийные заявки и оценка клиента. WhatsApp 500 AED.",
+  "h1": "Сервис после продажи в Битрикс24: гарантия и повторные обращения",
+  "crumb": "Сервис после продажи в Битрикс24",
+  "lead": "Сделка закрыта, деньги получены, и через месяц клиент пишет в тот же WhatsApp: не работает. Менеджер занят новыми продажами, и обращение висит в чате. Разбираем, как отделить сервис от продаж, не теряя историю клиента.",
+  "answer": "Сервис после продажи в Битрикс24 держится на трёх вещах: открытая линия, где видно все обращения из WhatsApp, отдельный процесс для гарантийных заявок со стадиями и сроком, и связь заявки со сделкой, по которой клиент купил. Обращения делятся на 5 типов, и у каждого своё место в портале. У MakeBiz Technologies подключение номера WhatsApp стоит 500 AED, процесс сервиса настраивается по 200 AED в час.",
+  "body": "<h2>Обращение после продажи теряется между менеджером и сервисом</h2>\n<p>Клиент не знает, кто в компании отвечает за сервис. Он пишет тому, с кем общался при покупке, в тот же чат. Дальше всё зависит от памяти менеджера: переслал ли он сообщение техникам, ответил ли клиенту, проверил ли, чем закончилось.</p>\n<p>Руководитель при этом видит красивую воронку продаж и не видит, сколько обращений открыто, сколько из них повторные и какой товар возвращается чаще других. А следующая покупка клиента зависит как раз от того, как ему ответили в этот раз.</p>\n<h2>У пяти типов обращений пять разных мест</h2>\n<p>Главная ошибка это вести всё в сделках или всё в чате. Сначала договоритесь, куда попадает каждый тип обращения.</p>\n<table><thead><tr><th>Обращение</th><th>Где вести</th><th>Кто отвечает</th><th>Что записать</th></tr></thead><tbody>\n<tr><td><b>Быстрый вопрос</b>: как включить, где инструкция</td><td>Чат открытой линии</td><td>Оператор сервиса</td><td>Ничего лишнего, история чата сохраняется</td></tr>\n<tr><td><b>Гарантийная заявка</b></td><td>Смарт-процесс «Сервис»</td><td>Мастер или техник</td><td>Товар, дата продажи, срок гарантии, фото, итог</td></tr>\n<tr><td><b>Платный ремонт, расходники, доставка</b></td><td>Новая сделка</td><td>Менеджер</td><td>Сумма, состав, связь с первой покупкой</td></tr>\n<tr><td><b>Разовая просьба</b>: копия счёта, документы</td><td>Задача из сообщения</td><td>Бухгалтерия или офис</td><td>Срок и результат</td></tr>\n<tr><td><b>Жалоба</b></td><td>Смарт-процесс «Сервис», высокий приоритет</td><td>Руководитель сервиса</td><td>Что случилось, что предложили клиенту</td></tr>\n</tbody></table>\n<p class=\"note\">Схема MakeBiz Technologies. Возможности Битрикс24 здесь и ниже сверены со справкой вендора (Create and configure Open Channels, Configure the agent queue, Quality assessment in Open Channels, Working with Open Channel chats, Create Smart Process Automation in CRM, Automation rules: Workflow automation) 15 декабря 2026.</p>\n<p>Что такое смарт-процесс и чем он отличается от сделки и задачи, подробно разобрано в гайде <a href=\"/journal/bitrix24-smart-processes\">про смарт-процессы Битрикс24</a>. Здесь важно одно: гарантийная заявка не приносит выручку, и в воронке продаж она искажает конверсию.</p>\n<h2>Один номер WhatsApp ведёт в одну открытую линию</h2>\n<p>В Битрикс24 канал связи подключается только к одной открытой линии. Поэтому разделить продажи и сервис внутри одного номера настройкой очереди не получится, и вариантов два.</p>\n<p>Если обращений несколько в день, оставьте один номер: первым отвечает дежурный, а сервисные диалоги передаёт в другую линию или коллеге. Если обращений десятки, заведите второй номер для сервиса со своей очередью, рабочим временем и автоответом. Подключение номера стоит 500 AED, подписка провайдера отдельно, подробнее на странице <a href=\"/bitrix-messengers\">WhatsApp и мессенджеров в Битрикс24</a>. Наша рекомендация для компании с гарантией на товар: отдельный номер, его печатают в гарантийном талоне и ставят в подпись счёта.</p>\n<h2>Битрикс24 узнаёт клиента и может отдать его продавцу</h2>\n<p>В настройках открытой линии есть проверка клиента по базе CRM: если телефон или email совпал, чат привязывается к существующему контакту. Рядом лежит вторая настройка, которая передаёт обращение ответственному за этого клиента. Для продаж она полезна, а для сервиса вредна: жалоба на поломку уйдёт менеджеру, который закрыл сделку полгода назад.</p>\n<p>На линии продаж такую передачу включают, на линии сервиса выключают и оставляют очередь операторов. Проверка по базе работает в обеих линиях, иначе появятся дубли. Узнавание зависит от чистоты телефонов: если номер записан с ошибкой или лежит в комментарии, система клиента не найдёт.</p>\n<p>Оператору помогает история диалога: в ней видны прошлые чаты, и клиенту не приходится повторять рассказ. Типовые ответы держат в заготовках, а внутреннюю пометку коллеге пишут в скрытом режиме, клиент её не видит.</p>\n<!--cta-->\n<h2>Гарантийная заявка проходит пять стадий со сроком</h2>\n<p>Заявку создают из карточки клиента или сделки, тогда связь с покупкой появляется сразу. Пяти стадий обычно достаточно:</p>\n<ol>\n<li><b>Принята.</b> Оператор записал товар, номер сделки и фото от клиента</li>\n<li><b>Проверка гарантии.</b> Сверяют дату продажи со сроком, который компания указала в договоре или талоне</li>\n<li><b>В работе.</b> Назначен техник, есть дата визита или приёма товара</li>\n<li><b>Ждём клиента или запчасть.</b> Отдельная стадия, чтобы ожидание не считалось простоем техника</li>\n<li><b>Закрыта.</b> Итог записан, клиент получил ответ</li>\n</ol>\n<p>Роботы следят за сроком: если заявка стоит на стадии дольше нормы, ответственный получает дело, а руководитель уведомление. Есть и робот Create SPA: когда сделка доходит до успешной стадии, он сам создаёт связанную карточку, например «Гарантия на товар». Число смарт-процессов и состав автоматизации зависят от тарифа, его проверяют до сметы на странице <a href=\"/bitrix-licenses\">лицензий</a>. Техники закрывают заявки с телефона, порядок работы в поле описан в гайде <a href=\"/journal/bitrix24-mobile-app-field-sales\">про мобильное приложение</a>.</p>\n<p>О сроках ремонта клиента предупреждают сообщением. Если с его последнего сообщения прошло больше 24 часов, в WhatsApp уйдёт только одобренный шаблон, он платный. Статусы «заявка принята», «техник едет» и «готово» лучше согласовать заранее.</p>\n<h2>Качество сервиса видно по оценке и повторным обращениям</h2>\n<p>После диалога открытая линия может попросить клиента оценить ответ. В WhatsApp клиент отправляет 1, если доволен, или 0, если нет. Руководитель ставит свою оценку по пятибалльной шкале и пишет комментарий. Оценки и отчёты по линиям есть не на всех тарифах.</p>\n<p>Раз в неделю хватает четырёх цифр:</p>\n<ul>\n<li>сколько обращений новых и сколько повторных, это есть в статистике диалогов</li>\n<li>среднее время ответа; Битрикс24 считает его вместе с нерабочими часами, поэтому ночные сообщения портят цифру</li>\n<li>доля довольных среди тех, кто поставил оценку</li>\n<li>сколько гарантийных заявок открыто дольше вашей нормы и по какому товару</li>\n</ul>\n<p>Как настроить очередь и автоответ, чтобы время ответа падало, показано в гайде <a href=\"/journal/whatsapp-lead-response-time\">про скорость ответа в WhatsApp</a>: настройки одни и те же, меняются только люди в очереди.</p>\n<h2>Условный пример: продавец климатической техники</h2>\n<p>Условная компания в Дубае продаёт и ставит кондиционеры: шесть менеджеров, четыре техника, до 15 сервисных обращений в день, все в личных чатах. Настраиваем второй номер WhatsApp для сервиса, линию с двумя операторами, смарт-процесс на пять стадий, связь со сделкой и роботы на сроки. Если работы займут, например, 12 часов, это 2 400 AED по ставке 200 AED в час плюс 500 AED за номер, всего 2 900 AED. Лицензия и подписка провайдера отдельно.</p>\n<p>Если сервис и есть ваш основной бизнес, с договорами и плановыми визитами, смотрите страницу <a href=\"/bitrix-facility-management\">CRM для обслуживания зданий</a>. Все цены на работы собраны на странице <a href=\"/ceny\">цен в AED</a>.</p>",
+  "mid": [
+   "Отделим сервис от продаж в вашем Битрикс24",
+   "Линия для сервиса, гарантийные заявки со стадиями и сроками, оценка клиента. 200 AED в час, номер WhatsApp 500 AED, смета до старта",
+   "Обсудить сервис"
+  ],
+  "faq": [
+   [
+    "Где вести гарантийные заявки в Битрикс24?",
+    "В отдельном смарт-процессе со своими стадиями, связанном с клиентом и сделкой. В воронке продаж такие карточки искажают конверсию, а в чате у них нет срока и ответственного."
+   ],
+   [
+    "Нужен ли отдельный номер WhatsApp для сервиса?",
+    "Если обращений десятки в день, да: канал подключается только к одной открытой линии, и отдельный номер даёт свою очередь и рабочее время. Подключение номера стоит 500 AED, подписка провайдера отдельно."
+   ],
+   [
+    "Узнает ли Битрикс24 клиента, который уже покупал?",
+    "Да, если включена проверка по базе CRM и телефон или email совпадает с карточкой. Чат привяжется к существующему контакту, и оператор увидит историю."
+   ],
+   [
+    "Как клиент оценивает ответ в WhatsApp?",
+    "После диалога приходит просьба об оценке, клиент отправляет 1 или 0. Функция включается в настройках открытой линии на вкладке Quality Assessment и есть не на всех тарифах."
+   ],
+   [
+    "Сколько стоит настроить сервис после продажи?",
+    "Работы считаются по 200 AED в час со сметой до старта. В условном примере с 12 часами и вторым номером WhatsApp выходит 2 900 AED, лицензия Битрикс24 отдельно."
+   ]
+  ],
+  "cta": [
+   "Настроим сервис, в котором обращения не теряются",
+   "Напишите, что вы продаёте, сколько обращений приходит в день и кто на них отвечает. Предложим схему линий, стадии заявки и смету в AED"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-smart-processes",
+    "Смарт-процессы Битрикс24: что это и когда нужны"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Скорость ответа на заявку в WhatsApp: как отвечать первым"
+   ],
+   [
+    "/journal/auto-service-crm-uae",
+    "CRM для автосервиса в ОАЭ: запись, ТО и WhatsApp"
+   ]
+  ]
+ },
+ "en": {
+  "title": "After-sales service in Bitrix24: warranty requests | MakeBiz",
+  "desc": "After-sales service in Bitrix24: where 5 types of requests belong, a separate WhatsApp number, warranty stages and client ratings. WhatsApp setup AED 500.",
+  "h1": "After-sales service in Bitrix24: warranty and repeat requests",
+  "crumb": "After-sales service in Bitrix24",
+  "lead": "The deal is won, the money is in, and a month later the client writes to the same WhatsApp chat: it stopped working. The rep is busy with new sales and the message just sits there. Here is how to separate service from sales without losing the client history.",
+  "answer": "After-sales service in Bitrix24 rests on three things: an Open Channel where every WhatsApp request is visible, a separate process for warranty requests with stages and deadlines, and a link from each request to the original deal. Requests fall into 5 types, and each has its own place in the portal. At MakeBiz Technologies, connecting a WhatsApp number costs AED 500 and the service process is set up at AED 200 an hour.",
+  "body": "<h2>After-sales requests get lost between sales and service</h2>\n<p>Clients do not know who handles service in your company. They write to the person who sold to them, in the same chat. From there it all depends on that rep: did they forward the message to a technician, did they reply, did they check how it ended.</p>\n<p>Meanwhile the manager sees a tidy sales pipeline, but not how many requests are open or which product keeps coming back. Yet the next purchase depends on how this request is handled.</p>\n<h2>Five types of requests belong in five different places</h2>\n<p>The usual mistake is to keep everything in deals, or everything in chat. Agree first on where each type goes.</p>\n<table><thead><tr><th>Request</th><th>Where to handle it</th><th>Who owns it</th><th>What to record</th></tr></thead><tbody>\n<tr><td><b>Quick question</b>: how to switch it on, where the manual is</td><td>Open Channel chat</td><td>Service agent</td><td>Nothing extra, the chat history is kept</td></tr>\n<tr><td><b>Warranty request</b></td><td>Service smart process</td><td>Technician</td><td>Product, sale date, warranty period, photos, outcome</td></tr>\n<tr><td><b>Paid repair, consumables, delivery</b></td><td>New deal</td><td>Sales rep</td><td>Amount, items, link to the first purchase</td></tr>\n<tr><td><b>One-off favour</b>: invoice copy, documents</td><td>Task created from the message</td><td>Accounts or office</td><td>Deadline and result</td></tr>\n<tr><td><b>Complaint</b></td><td>Service smart process, high priority</td><td>Head of service</td><td>What happened and what you offered</td></tr>\n</tbody></table>\n<p class=\"note\">A scheme by MakeBiz Technologies. Bitrix24 features here and below were checked against the vendor Helpdesk (Create and configure Open Channels, Configure the agent queue, Quality assessment in Open Channels, Working with Open Channel chats, Create Smart Process Automation in CRM, Automation rules: Workflow automation) on 15 December 2026.</p>\n<p>What a smart process is and how it differs from a deal or a task is covered in our guide <a href=\"/journal/bitrix24-smart-processes\">to Bitrix24 smart processes</a>. The point here is simple: a warranty request brings no revenue, so in the sales pipeline it only distorts your conversion rate.</p>\n<h2>One WhatsApp number feeds one Open Channel</h2>\n<p>In Bitrix24 a communication channel can be connected to only one Open Channel. You cannot split sales and service inside a single number with queue settings, which leaves two options.</p>\n<p>With a few requests a day, keep one number: whoever is on duty answers first and transfers service chats to a colleague or another Open Channel. With dozens a day, get a second number for service with its own queue, working hours and auto-reply. Connecting a number costs AED 500, with the provider subscription paid separately; see <a href=\"/bitrix-messengers\">WhatsApp and messaging in Bitrix24</a>. Our advice for any company that gives a product warranty: use a separate number and print it on the warranty card and the invoice.</p>\n<h2>Bitrix24 recognises the client and may hand them to sales</h2>\n<p>Open Channel settings include a check against the CRM database: if the phone number or email matches, the chat is linked to the existing contact. Next to it is a second setting that routes the enquiry to the person responsible for that client. It helps in sales and hurts in service: a breakdown report goes to the rep who closed the deal six months ago.</p>\n<p>Turn that routing on for the sales channel, and off for the service channel so the agent queue takes over. Keep the CRM check on in both, or you will end up with duplicates. Recognition depends on clean phone numbers: if a number has a typo or sits in a comment, the system will not find the client.</p>\n<p>Message history helps the agent too: past chats are there, so the client does not have to tell the story twice. Standard answers live in canned responses, and whisper mode lets agents leave notes for colleagues that the client cannot see.</p>\n<!--cta-->\n<h2>A warranty request moves through five stages with a deadline</h2>\n<p>Create the request from the client or deal card, so it is linked to the purchase from the start. Five stages are usually enough:</p>\n<ol>\n<li><b>Received.</b> The agent has recorded the product, the deal number and photos</li>\n<li><b>Warranty check.</b> The sale date is compared with the period stated in your contract or warranty card</li>\n<li><b>In progress.</b> A technician is assigned, with a date for the visit or drop-off</li>\n<li><b>Waiting for the client or a part.</b> A separate stage, so waiting time does not count against the technician</li>\n<li><b>Closed.</b> The outcome is recorded and the client has an answer</li>\n</ol>\n<p>Automation rules watch the deadline: if a request stays on a stage too long, the owner gets an activity and the manager a notification. There is also a Create SPA rule: when a deal reaches the won stage, it creates a linked card, for example Product warranty. The number of smart processes and the automation available depend on your plan, so check it on the <a href=\"/bitrix-licenses\">licences page</a> before budgeting. Technicians close requests from their phones, as described in our guide <a href=\"/journal/bitrix24-mobile-app-field-sales\">to the Bitrix24 mobile app</a>.</p>\n<p>Keep the client posted on repair times. If more than 24 hours have passed since their last message, WhatsApp only lets you send an approved template, and templates are paid. Get status messages such as request received, technician on the way and ready for pickup approved in advance.</p>\n<h2>Ratings and repeat requests show service quality</h2>\n<p>After a conversation the Open Channel can ask the client to rate it. On WhatsApp the client sends 1 if they are happy and 0 if they are not. A supervisor can add a score on a five-point scale with a comment. Ratings and channel reports are not included in every plan.</p>\n<p>Four numbers a week are enough:</p>\n<ul>\n<li>new and returning enquiries, available in conversation statistics</li>\n<li>average reply time; Bitrix24 includes non-working hours, so messages sent at night push it up</li>\n<li>the share of happy clients among those who left a rating</li>\n<li>warranty requests open longer than your target, and for which product</li>\n</ul>\n<p>How to set up the queue and auto-reply to bring reply time down is shown in our guide <a href=\"/journal/whatsapp-lead-response-time\">to WhatsApp response time</a>. The settings are the same, only the people in the queue change.</p>\n<h2>Illustrative example: an air conditioning supplier</h2>\n<p>Picture a Dubai company that sells and installs air conditioners: six reps, four technicians and up to 15 service requests a day, all in personal chats. We set up a second WhatsApp number for service, a channel with two agents, a five-stage smart process, the link to deals and deadline rules. If the work takes, say, 12 hours, that is AED 2,400 at AED 200 an hour plus AED 500 for the number, AED 2,900 in total. The licence and provider subscription are separate.</p>\n<p>If service is your core business, with contracts and planned visits, see our page on <a href=\"/bitrix-facility-management\">CRM for facility management</a>. All our rates are on the <a href=\"/ceny\">pricing page</a>.</p>",
+  "mid": [
+   "We will separate service from sales in your Bitrix24",
+   "A service channel, warranty requests with stages and deadlines, client ratings. AED 200 an hour, WhatsApp number AED 500, estimate before we start",
+   "Discuss service setup"
+  ],
+  "faq": [
+   [
+    "Where should warranty requests live in Bitrix24?",
+    "In a separate smart process with its own stages, linked to the client and the deal. In the sales pipeline these cards distort conversion, and in a chat they have no deadline or owner."
+   ],
+   [
+    "Do I need a separate WhatsApp number for service?",
+    "With dozens of requests a day, yes: a channel connects to only one Open Channel, and a separate number gives service its own queue and working hours. Connecting a number costs AED 500, with the provider subscription paid separately."
+   ],
+   [
+    "Will Bitrix24 recognise a client who has bought before?",
+    "Yes, if the CRM check is on and the phone number or email matches the card. The chat is linked to the existing contact and the agent sees the history."
+   ],
+   [
+    "How does a client rate service on WhatsApp?",
+    "After the conversation they get a rating request and reply with 1 or 0. It is turned on in the Open Channel settings on the Quality Assessment tab and is not available on every plan."
+   ],
+   [
+    "How much does after-sales service setup cost?",
+    "Work is billed at AED 200 an hour with an estimate up front. Our illustrative example with 12 hours and a second WhatsApp number comes to AED 2,900, with the Bitrix24 licence separate."
+   ]
+  ],
+  "cta": [
+   "Set up service where no request gets lost",
+   "Tell us what you sell, how many requests you get a day and who answers them. We will suggest channels, request stages and an estimate in AED"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-smart-processes",
+    "Bitrix24 smart processes: what they are and when you need them"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Lead response speed: how to answer first in WhatsApp"
+   ],
+   [
+    "/journal/auto-service-crm-uae",
+    "CRM for a car service centre in the UAE: bookings, servicing and WhatsApp"
+   ]
+  ]
+ }
+}

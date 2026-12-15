@@ -4130,9 +4130,12 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 35 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+The MakeBiz Technologies journal has 37 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
 Analytics Bitrix24 Messaging Automation Training Real estate Calls Documents AI agents Licences
 ## Analytics
+### Deal loss reasons in CRM: how to set them up and use them
+Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
+15 December 2026 · 8 min
 ### Owner dashboard: what to track every week
 An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
 8 December 2026 · 8 min
@@ -4149,6 +4152,9 @@ Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. 
 BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
 11 November 2026 · 7 min
 ## Bitrix24
+### After-sales service in Bitrix24: warranty and repeat requests
+After-sales service in Bitrix24: where 5 types of requests belong, a separate WhatsApp number, warranty stages and client ratings. WhatsApp setup AED 500.
+15 December 2026 · 8 min
 ### How to send a quote from a deal in Bitrix24
 Send a quote from a Bitrix24 deal in 5 steps: estimate, DOCX template, sending via WhatsApp or email, automation rules and invoice. Setup at AED 200 an hour.
 8 December 2026 · 8 min
@@ -4247,6 +4253,134 @@ A 90-day AI adoption plan for a UAE company: process, owner, data, access and a 
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/crm-deal-loss-reasons
+Title: Deal loss reasons in CRM: list and setup | MakeBiz
+
+Journal · Analytics
+# Deal loss reasons in CRM: how to set them up and use them
+Most sales teams lose more deals than they win, yet ask them why and you hear one word: price. Here is how to collect honest loss reasons and turn them into decisions.
+Loss reasons work best as a fixed list of 5 to 7 values that a rep must fill in when closing a deal, with free text kept for comments only. In Bitrix24 that takes one list field, two lost stages and a few automation rules that bring clients back. At MakeBiz Technologies the setup in a running portal costs AED 200 an hour, and a loss reason report is included in our BI from the Basic plan at AED 300 a month.
+MakeBiz Technologies · 15 December 2026 · 8 min read
+## Too expensive is what the rep says, not why you lost
+When reasons are typed in by hand, the database fills up with price, expensive, no budget and still thinking. You cannot count that or compare reps by it. Timing hurts too: deals get closed in bulk before the Monday meeting, with whatever reason comes to mind first.
+A useful reason points to something the company can change. Chose another supplier because of delivery time leads to a talk with the warehouse. Went silent after the quote leads to a follow-up rule. Too expensive, with no detail, leads nowhere. We covered how empty and random fields break reporting in our guide on why CRM reports lie .
+## Seven reasons are enough for most sales teams
+Start with this list. Each reason has a trigger for the rep and an action for the company. If nobody would act on a reason, do not collect it.
+| Reason | When the rep picks it | What the company does
+| Price above expectations | The client named a budget or a competing price | Record the figure, review the scope of the offer and discounts
+| Chose another supplier | The client said they bought elsewhere | Record who and why, compare terms once a month
+| Went silent | Every follow-up in your rule is done, no reply | Check the stage where they stopped, fix the follow-ups
+| Postponed | The need is real, the date is later | Set a return date instead of closing for good
+| Terms did not fit | Delivery time, payment, warranty, paperwork | Pass to purchasing, finance or service
+| We do not offer it | They asked for something you do not sell | Count the demand, decide on the range
+| Not a real enquiry | Spam, wrong number, job seekers, another region | Close on a separate stage, check the ads
+A starting list by MakeBiz Technologies, not tied to any specific company. The Bitrix24 features below were checked against the vendor Helpdesk (Required fields in CRM, Sales pipelines, Standard fields in CRM, Filters in CRM) and the bitrix24.ae plan list on 15 December 2026.
+Leave Other off the list, or a good share of deals will end up there within a month. Rare cases go in the comment, and once a quarter the manager decides whether one deserves its own value.
+## In Bitrix24 you need one field and two lost stages
+A new Bitrix24 pipeline comes with eight stages, and two of them are for lost deals: Deal lost and Analyze failure. The Helpdesk suggests adding several unsuccessful stages and sorting losses between them. That works for two or three reasons, but seven turn the Kanban board into a wall of columns. We recommend this:
+- Two stages. Lost for real clients and Not a real enquiry for junk, so spam does not drag down the team conversion rate
+- A Loss reason field of the list type with the other six values and no free typing
+- Required at that stage. In the field settings turn on Required at stage and pick the Lost stage. The form will not save until the field is filled in
+- A Comment field for detail: the competing price, the supplier name, the promised date
+Stage-based required fields are not available on every plan and are set separately for each pipeline. Check this before any work starts; plans are compared on our Bitrix24 licences page . Once it is set up, take one test deal all the way to Lost, on a computer and on a phone.
+Every deal also has a standard Previous stage field that updates by itself. Next to the reason, it shows where you lost the client: after the first reply or after the quote.
+### We will set up loss reasons in your Bitrix24
+A list that fits your sales, a required field, two stages and rules that bring clients back. AED 200 an hour, with scope and price agreed before we start
+Set up loss reasons
+## Every reason gets a next step
+A lost deal is not always a lost client. Automation rules on the Lost stage run on a condition and take the routine off your reps:
+- Postponed: an activity for the rep on the return date, or a repeat lead after a set delay. The Create repeat lead rule can wait for months
+- Went silent: a notification to the manager when the deal amount is above a threshold, so they can write to the client themselves
+- Terms did not fit: a task for purchasing or finance with the comment from the rep
+In the Essentials line, sales automation starts with the Professional plan. Delays and conditions are explained in our guide to the first 5 automation rules in Bitrix24 . If most clients go quiet after the proposal, start with the reminders in our guide on sending a quote from a deal .
+## Check the reason against the conversation
+A rep may believe the deal was lost on price, while in the recording the client asks about delivery three times and gets no answer. So once a month the manager takes five to ten lost deals and listens to the last call or reads the chat. If the card and the conversation often disagree, change the wording of the list, not the people.
+With hundreds of calls that is not realistic by hand. Our speech analytics transcribes calls and ranks the top objections across the whole team, from AED 1,000 a month for 5,000 minutes. What usually gets lost on the way to the CRM is covered in our news piece on the call and the deal card .
+## The monthly review takes half an hour
+To start, a filter in Bitrix24 is enough: the Deal lost stage group plus an end date within the month. Then look at three cuts: reasons by count and by amount, reasons by rep, and reasons by previous stage. The meeting should end with one change for next month, not ten.
+If you would rather see this without exports, loss reasons by pipeline are part of MakeBiz BI analytics from the Basic plan: AED 300 a month for up to three users, a price valid until 31 December 2026, with the first 14 days free. Stalled deals that can still be saved are in the Standard plan at AED 700.
+## Illustrative example: 60 lost deals in a quarter
+Picture a Dubai company that sells office furniture with five reps; the figures are made up to show the maths. It lost 60 deals in a quarter: 18 on price, 15 went silent, 10 postponed, 9 chose another supplier and 8 did not like the delivery time. The reps were sure it was all about price, yet price is under a third.
+Of the 15 silent clients, 11 stopped right after the quote. The company adds a rule that creates a follow-up activity on the second day after sending, and brings the 10 postponed deals back by date. If the stages, the field, the requirement, three rules and filters take, say, 5 hours, that is AED 1,000 at AED 200 an hour. Our rates are on the pricing page , and if nobody has looked at your portal for a while, start with the free 30 to 60 minute review described on the Bitrix24 audit page .
+## Questions and answers
+**How many loss reasons should a CRM have?**
+Usually 5 to 7. With a longer list reps pick the first value that looks close, and the report loses its meaning. Every reason should lead to an action by the company.
+**How do I make the loss reason required in Bitrix24?**
+Create a list field in the deal, open its settings, turn on Required at stage and select the lost stage. The option is not available on every plan and is set separately for each pipeline.
+**Are several lost stages better than a list field?**
+Stages suit two or three reasons, a field suits 5 to 7. We set up two stages, Lost and Not a real enquiry, with the list of reasons inside the first one.
+**Where can I see a report on loss reasons?**
+To start, filter deals by the Deal lost stage group and end date. In MakeBiz BI analytics, loss reasons are included from the Basic plan at AED 300 a month.
+**Can a lost deal be brought back?**
+Yes, when the reason is Postponed or Went silent. A rule gives the rep an activity on the return date or creates a repeat lead after a set delay. Sales automation is available from the Professional plan.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/bitrix24-after-sales-service
+Title: After-sales service in Bitrix24: warranty requests | MakeBiz
+
+Journal · Bitrix24
+# After-sales service in Bitrix24: warranty and repeat requests
+The deal is won, the money is in, and a month later the client writes to the same WhatsApp chat: it stopped working. The rep is busy with new sales and the message just sits there. Here is how to separate service from sales without losing the client history.
+After-sales service in Bitrix24 rests on three things: an Open Channel where every WhatsApp request is visible, a separate process for warranty requests with stages and deadlines, and a link from each request to the original deal. Requests fall into 5 types, and each has its own place in the portal. At MakeBiz Technologies, connecting a WhatsApp number costs AED 500 and the service process is set up at AED 200 an hour.
+MakeBiz Technologies · 15 December 2026 · 8 min read
+## After-sales requests get lost between sales and service
+Clients do not know who handles service in your company. They write to the person who sold to them, in the same chat. From there it all depends on that rep: did they forward the message to a technician, did they reply, did they check how it ended.
+Meanwhile the manager sees a tidy sales pipeline, but not how many requests are open or which product keeps coming back. Yet the next purchase depends on how this request is handled.
+## Five types of requests belong in five different places
+The usual mistake is to keep everything in deals, or everything in chat. Agree first on where each type goes.
+| Request | Where to handle it | Who owns it | What to record
+| Quick question : how to switch it on, where the manual is | Open Channel chat | Service agent | Nothing extra, the chat history is kept
+| Warranty request | Service smart process | Technician | Product, sale date, warranty period, photos, outcome
+| Paid repair, consumables, delivery | New deal | Sales rep | Amount, items, link to the first purchase
+| One-off favour : invoice copy, documents | Task created from the message | Accounts or office | Deadline and result
+| Complaint | Service smart process, high priority | Head of service | What happened and what you offered
+A scheme by MakeBiz Technologies. Bitrix24 features here and below were checked against the vendor Helpdesk (Create and configure Open Channels, Configure the agent queue, Quality assessment in Open Channels, Working with Open Channel chats, Create Smart Process Automation in CRM, Automation rules: Workflow automation) on 15 December 2026.
+What a smart process is and how it differs from a deal or a task is covered in our guide to Bitrix24 smart processes . The point here is simple: a warranty request brings no revenue, so in the sales pipeline it only distorts your conversion rate.
+## One WhatsApp number feeds one Open Channel
+In Bitrix24 a communication channel can be connected to only one Open Channel. You cannot split sales and service inside a single number with queue settings, which leaves two options.
+With a few requests a day, keep one number: whoever is on duty answers first and transfers service chats to a colleague or another Open Channel. With dozens a day, get a second number for service with its own queue, working hours and auto-reply. Connecting a number costs AED 500, with the provider subscription paid separately; see WhatsApp and messaging in Bitrix24 . Our advice for any company that gives a product warranty: use a separate number and print it on the warranty card and the invoice.
+## Bitrix24 recognises the client and may hand them to sales
+Open Channel settings include a check against the CRM database: if the phone number or email matches, the chat is linked to the existing contact. Next to it is a second setting that routes the enquiry to the person responsible for that client. It helps in sales and hurts in service: a breakdown report goes to the rep who closed the deal six months ago.
+Turn that routing on for the sales channel, and off for the service channel so the agent queue takes over. Keep the CRM check on in both, or you will end up with duplicates. Recognition depends on clean phone numbers: if a number has a typo or sits in a comment, the system will not find the client.
+Message history helps the agent too: past chats are there, so the client does not have to tell the story twice. Standard answers live in canned responses, and whisper mode lets agents leave notes for colleagues that the client cannot see.
+### We will separate service from sales in your Bitrix24
+A service channel, warranty requests with stages and deadlines, client ratings. AED 200 an hour, WhatsApp number AED 500, estimate before we start
+Discuss service setup
+## A warranty request moves through five stages with a deadline
+Create the request from the client or deal card, so it is linked to the purchase from the start. Five stages are usually enough:
+- Received. The agent has recorded the product, the deal number and photos
+- Warranty check. The sale date is compared with the period stated in your contract or warranty card
+- In progress. A technician is assigned, with a date for the visit or drop-off
+- Waiting for the client or a part. A separate stage, so waiting time does not count against the technician
+- Closed. The outcome is recorded and the client has an answer
+Automation rules watch the deadline: if a request stays on a stage too long, the owner gets an activity and the manager a notification. There is also a Create SPA rule: when a deal reaches the won stage, it creates a linked card, for example Product warranty. The number of smart processes and the automation available depend on your plan, so check it on the licences page before budgeting. Technicians close requests from their phones, as described in our guide to the Bitrix24 mobile app .
+Keep the client posted on repair times. If more than 24 hours have passed since their last message, WhatsApp only lets you send an approved template, and templates are paid. Get status messages such as request received, technician on the way and ready for pickup approved in advance.
+## Ratings and repeat requests show service quality
+After a conversation the Open Channel can ask the client to rate it. On WhatsApp the client sends 1 if they are happy and 0 if they are not. A supervisor can add a score on a five-point scale with a comment. Ratings and channel reports are not included in every plan.
+Four numbers a week are enough:
+- new and returning enquiries, available in conversation statistics
+- average reply time; Bitrix24 includes non-working hours, so messages sent at night push it up
+- the share of happy clients among those who left a rating
+- warranty requests open longer than your target, and for which product
+How to set up the queue and auto-reply to bring reply time down is shown in our guide to WhatsApp response time . The settings are the same, only the people in the queue change.
+## Illustrative example: an air conditioning supplier
+Picture a Dubai company that sells and installs air conditioners: six reps, four technicians and up to 15 service requests a day, all in personal chats. We set up a second WhatsApp number for service, a channel with two agents, a five-stage smart process, the link to deals and deadline rules. If the work takes, say, 12 hours, that is AED 2,400 at AED 200 an hour plus AED 500 for the number, AED 2,900 in total. The licence and provider subscription are separate.
+If service is your core business, with contracts and planned visits, see our page on CRM for facility management . All our rates are on the pricing page .
+## Questions and answers
+**Where should warranty requests live in Bitrix24?**
+In a separate smart process with its own stages, linked to the client and the deal. In the sales pipeline these cards distort conversion, and in a chat they have no deadline or owner.
+**Do I need a separate WhatsApp number for service?**
+With dozens of requests a day, yes: a channel connects to only one Open Channel, and a separate number gives service its own queue and working hours. Connecting a number costs AED 500, with the provider subscription paid separately.
+**Will Bitrix24 recognise a client who has bought before?**
+Yes, if the CRM check is on and the phone number or email matches the card. The chat is linked to the existing contact and the agent sees the history.
+**How does a client rate service on WhatsApp?**
+After the conversation they get a rating request and reply with 1 or 0. It is turned on in the Open Channel settings on the Quality Assessment tab and is not available on every plan.
+**How much does after-sales service setup cost?**
+Work is billed at AED 200 an hour with an estimate up front. Our illustrative example with 12 hours and a second WhatsApp number comes to AED 2,900, with the Bitrix24 licence separate.
 
 ---
 

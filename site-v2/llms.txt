@@ -68,6 +68,8 @@ Key facts:
 ## Journal: guides for UAE companies
 
 - [MakeBiz Journal](https://makebiztechnologies.com/en/journal): guides on Bitrix24 and CRM in the UAE, each with a short answer, a table and AED prices (Russian version: https://makebiztechnologies.com/journal)
+- [Deal loss reasons in CRM: list and setup](https://makebiztechnologies.com/en/journal/crm-deal-loss-reasons): Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
+- [After-sales service in Bitrix24: warranty requests](https://makebiztechnologies.com/en/journal/bitrix24-after-sales-service): After-sales service in Bitrix24: where 5 types of requests belong, a separate WhatsApp number, warranty stages and client ratings. WhatsApp setup AED 500.
 - [Owner dashboard: what to track every week](https://makebiztechnologies.com/en/journal/owner-dashboard-weekly-metrics): An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
 - [How to send a quote from a Bitrix24 deal](https://makebiztechnologies.com/en/journal/bitrix24-quote-from-deal): Send a quote from a Bitrix24 deal in 5 steps: estimate, DOCX template, sending via WhatsApp or email, automation rules and invoice. Setup at AED 200 an hour.
 - [Lead response speed in WhatsApp with Bitrix24](https://makebiztechnologies.com/en/journal/whatsapp-lead-response-time): How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
