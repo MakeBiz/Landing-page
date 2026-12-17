@@ -333,6 +333,16 @@
    "used_slug": "vozvrat-vat-pri-oplate-nalichnymi-oae",
    "used_date": "2026-12-14",
    "note": "Повод: решение Минфина ОАЭ № 256 of 2026 от 25.11.2026, объявлено 09.12.2026 (mof.gov.ae, новость и PDF решения), основание Cabinet Decision 149 of 2026, ст. 54(3) регламента VAT. Пороги 100 000 AED на поставку и 1 000 000 AED за 12 месяцев подряд, наличные = любой способ без подтверждения через лицензированное финансовое учреждение, дробление запрещено, применяется к поставкам с 01.01.2027. Сверено 14.12.2026. Пример с 150 000 AED условный. Цены со страницы /ceny и /bi-analitika (BI от 300 AED). Взята вне очереди как свежий повод, portal-handover-docs остаётся первой в плане"
+  },
+  {
+   "key": "bitrix24-vibe-plus-regular-price",
+   "cat": "crm",
+   "angle": "Акция Vibe+ закончилась 10 декабря: сколько стоит Vibe+ в AED по обычной цене и кому за него доплачивать",
+   "query": "битрикс24 vibe+ цена",
+   "status": "used",
+   "used_slug": "bitrix24-vibe-plus-ceny-posle-akcii",
+   "used_date": "2026-12-17",
+   "note": "Повод: стартовая акция Vibe+ действовала по 10.12.2026 (bitrix24.ae/promo/sales/vibe-plus-sale-2026, helpdesk.bitrix24.com/open/26057571), после неё на bitrix24.ae/prices и bitrix24.com/prices впервые видна обычная годовая цена: Basic Vibe+ 69 USD, Standard Vibe+ 144 USD, Professional Vibe+ 289 USD в месяц при оплате за год (было 59, 120, 240; год 705, 1 433, 2 873 USD). Сверено 17.12.2026 по копии от 16.12.2026. Курс 3,6725. Взята вне очереди как свежий повод, portal-handover-docs остаётся первой в плане"
   }
  ],
  "skips": [
