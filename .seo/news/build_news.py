@@ -160,8 +160,10 @@ def render_page(repo, a, lang):
     n = len(re.findall(r'<div class="crumbs">.*?</div>', h, re.S))
     if n != 1:
         raise SystemExit('НЕ СОБРАЛОСЬ: хлебные крошки найдены %d раз' % n)
-    h = re.sub(r'(<div class="crumbs">.*?/\s*)[^<]*(</div>)',
-               lambda m: m.group(1) + L['title'] + m.group(2), h, count=1, flags=re.S)
+    # крошки собираем целиком: прежняя замена съедала закрывающий </a> у «Новости»
+    crumbs = ('<div class="crumbs"><a href="/">Главная</a> / <a href="/news">Новости</a> / %s</div>' if lang == 'ru'
+              else '<div class="crumbs"><a href="/en">Home</a> / <a href="/en/news">News</a> / %s</div>') % L['title']
+    h = re.sub(r'<div class="crumbs">.*?</div>', lambda m: crumbs, h, count=1, flags=re.S)
     h = sub1(h, r'<span class="tagr">[^<]*</span>', '<span class="tagr">%s</span>' % tag, 'плашка рубрики')
     h = sub1(h, r'<span class="when">[^<]*</span>', '<span class="when">%s</span>' % when, 'дата')
     h = sub1(h, r'<span class="rt">[^<]*</span>', '<span class="rt">%s</span>' % rt, 'время чтения')
