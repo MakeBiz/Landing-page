@@ -6,6 +6,22 @@
 //   TELEGRAM_CHAT_ID    -куда слать заявки (id группы продаж)
 // После добавления переменных приложение нужно перезапустить.
 
+// защита от потока заявок скриптом: с одного IP не больше 3 в минуту и 10 в час
+const leadHits = new Map();
+function leadIp(req) {
+  const xf = String(req.headers['x-forwarded-for'] || '').split(',')[0].trim();
+  return xf || String(req.headers['x-real-ip'] || '').trim() || (req.socket && req.socket.remoteAddress) || 'unknown';
+}
+function leadAllowed(ip) {
+  const now = Date.now();
+  const arr = (leadHits.get(ip) || []).filter((t) => now - t < 3600e3);
+  if (arr.filter((t) => now - t < 60e3).length >= 3 || arr.length >= 10) { leadHits.set(ip, arr); return false; }
+  arr.push(now);
+  leadHits.set(ip, arr);
+  if (leadHits.size > 5000) for (const [k, v] of leadHits) if (!v.length || now - v[v.length - 1] > 3600e3) leadHits.delete(k);
+  return true;
+}
+
 export default async function handler(req, res) {
   // CORS
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -20,10 +36,37 @@ export default async function handler(req, res) {
     // анти-спам honeypot: скрытое поле, которое заполняют только боты
     if (data._gotcha) return res.status(200).json({ ok: true });
 
+    // [20.12.2026, Антон] заявки дубайского сайта идут в приёмник кабинета makebizdash.com
+    // (лид в CRM кабинета, уведомление через @MakeBiz_Group_bot). Адрес и ключ в переменных
+    // приложения Timeweb: MB_LEAD_URL и MB_LEAD_KEY. Если приёмник не принял, ниже запасной путь.
+    const pageUrl = String(req.headers.referer || req.headers.referrer || data._url || '');
+    if (!/^https?:\/\//i.test(pageUrl)) return res.status(200).json({ ok: true }); // не со страницы сайта: скрипт
+    if (!leadAllowed(leadIp(req))) {
+      return res.status(429).json({ ok: false, error: 'Слишком много заявок подряд. Попробуйте через несколько минут или напишите нам в WhatsApp' });
+    }
+    const MB_URL = process.env.MB_LEAD_URL;
+    const MB_KEY = process.env.MB_LEAD_KEY;
+    if (MB_URL && MB_KEY) {
+      try {
+        const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 15000);
+        const body = { ...data, page: pageUrl };
+        delete body._gotcha; delete body._url; delete body._site; delete body._ref;
+        const mr = await fetch(MB_URL, {
+          method: 'POST', signal: ctl.signal,
+          headers: { 'content-type': 'application/json', 'x-lead-key': MB_KEY },
+          body: JSON.stringify(body),
+        });
+        clearTimeout(timer);
+        const mj = await mr.json().catch(() => ({}));
+        if (mr.ok && mj && mj.ok) return res.status(200).json({ ok: true, via: 'makebizdash', id: mj.id });
+        console.error('[lead] приёмник кабинета не принял: ' + mr.status + ' ' + JSON.stringify(mj).slice(0, 200));
+      } catch (e) { console.error('[lead] приёмник кабинета недоступен: ' + (e && e.message ? e.message : e)); }
+    }
+
     const TOKEN = process.env.TELEGRAM_BOT_TOKEN;
     const CHAT_ID = process.env.TELEGRAM_CHAT_ID;
 
-    // Пока переменные Telegram в этом приложении не заданы, заявка не теряется: пересылаем её
+    // Запасной путь. Пока переменные Telegram в этом приложении не заданы, заявка не теряется: пересылаем её
     // на сервер makebiz.life, он создаёт сделку в Битрикс24 и шлёт уведомление в Telegram.
     if (!TOKEN || !CHAT_ID) {
       try {
