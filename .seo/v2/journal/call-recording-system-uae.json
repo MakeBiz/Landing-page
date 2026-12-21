@@ -1,0 +1,114 @@
+{
+ "slug": "call-recording-system-uae",
+ "date": "2026-12-21",
+ "rubric_ru": "Звонки",
+ "rubric_en": "Calls",
+ "ru": {
+  "title": "Запись звонков для бизнеса в ОАЭ: настройка и цена | MakeBiz",
+  "desc": "Запись звонков для бизнеса в ОАЭ: линия du или e&, АТС, предупреждение клиента и CRM. Три способа подключить запись к Битрикс24 и цены в AED.",
+  "h1": "Запись звонков для бизнеса в ОАЭ: как настроить и сколько стоит",
+  "crumb": "Запись звонков в ОАЭ",
+  "lead": "Компания платит за телефонию, а половины разговоров в CRM нет: менеджеры звонят с личных номеров. Разбираем, из чего собирается запись звонков в ОАЭ, как подключить её к Битрикс24 и что проверить при приёмке.",
+  "answer": "Для записи звонков в ОАЭ нужны четыре вещи: линия лицензированного оператора, АТС, предупреждение клиента о записи и CRM, где запись лежит в карточке клиента. Подключение телефонии входит в настройку Битрикс24 от 10 000 AED, в уже работающем портале это обычно несколько часов по 200 AED. Разбор разговоров речевой аналитикой стоит от 1 000 AED в месяц.",
+  "body": "<h2>Начните с линии, а не с программы</h2>\n<p>Почти любая программа записи подключится к любому номеру SIP. Регулятор ОАЭ строже: по политике TDRA голосовую связь через интернет в публичных сетях предоставляют только лицензированные операторы, на практике это du и e&. Нелицензированный сервис оператор вправе заблокировать без предупреждения, поэтому дешёвый иностранный номер плохо подходит для линии, на которую звонят клиенты.</p>\n<p>До выбора программы выясните две вещи: на кого оформлен договор с оператором и есть ли у вас SIP-транк или только настольные телефоны. Остальные вопросы собраны в <a href=\"/news/telefoniya-v-oae-dlya-crm\">чек-листе по телефонии</a>.</p>\n<h2>Записать звонки в Битрикс24 можно тремя способами</h2>\n<table><thead><tr><th>Схема</th><th>Кому подходит</th><th>Где окажется запись</th></tr></thead><tbody>\n<tr><td><b>Ваша АТС через SIP-коннектор</b></td><td>Офису, который звонит из браузера, приложения или с SIP-телефона</td><td>В карточке клиента</td></tr>\n<tr><td><b>АТС через приложение Маркета</b></td><td>Колл-центру, где маршруты остаются на стороне АТС</td><td>Приложение передаёт её в карточку</td></tr>\n<tr><td><b>Номер, арендованный в Битрикс24</b></td><td>Отдельным линиям и рынкам за пределами ОАЭ</td><td>В карточке клиента</td></tr>\n</tbody></table>\n<p>Номера сдаются в аренду не во всех странах, а для части нужны документы. Проверьте это до того, как строить план вокруг третьего варианта. Схемы подключения показаны на странице <a href=\"/bitrix-telephony\">телефонии в Битрикс24</a>.</p>\n<h2>Главная дыра это звонки с личных мобильных</h2>\n<p>Можно купить хорошую систему записи и всё равно терять половину разговоров, потому что менеджеры звонят со своих телефонов. Программа этого не исправит, исправит правило: клиенту звоним только через рабочую линию, из приложения или с SIP-телефона.</p>\n<p>Сделайте правило удобным. Если из сделки можно позвонить одним нажатием, а с мобильного нужно набирать номер руками, большинство выберет первое.</p>\n<!--cta-->\n<h2>Клиента предупреждают до начала записи</h2>\n<p>Запись разговора без согласия наказывается по статье 431 Федерального декрета-закона № 31 от 2021 года. На входящих нужен голосовой ролик с фразой о записи, на исходящих такая фраза стоит первой строкой скрипта. Формулировки, хранение и доступ разобраны в отдельном гайде <a href=\"/journal/call-recording-consent-uae\">о согласии на запись</a>. Итоговый текст согласуйте с юристом.</p>\n<h2>Бюджет складывается из настройки, лицензии и минут</h2>\n<table><thead><tr><th>Статья</th><th>Цена</th><th>Пояснение</th></tr></thead><tbody>\n<tr><td><b>Настройка CRM Битрикс24 вместе с телефонией</b></td><td>от 10 000 AED</td><td>разово</td></tr>\n<tr><td><b>Телефония в работающем портале</b></td><td>200 AED в час</td><td>обычно несколько часов</td></tr>\n<tr><td><b>Облако Битрикс24 до 50 пользователей</b></td><td>364 AED в месяц</td><td>тариф Standard при оплате за год, цена bitrix24.ae на 23 октября 2026</td></tr>\n<tr><td><b>Речевая аналитика, 5 000 минут</b></td><td>1 000 AED в месяц</td><td>около 83 часов разговоров</td></tr>\n<tr><td><b>Речевая аналитика, 10 000 минут</b></td><td>1 700 AED в месяц</td><td></td></tr>\n<tr><td><b>Связь и номера</b></td><td>по тарифу оператора</td><td>платите du или e& напрямую</td></tr>\n</tbody></table>\n<p>Наши цены указаны без НДС и лицензий. Весь список на странице <a href=\"/ceny\">цен</a>.</p>\n<h2>Условный пример: дистрибьютор с десятью менеджерами</h2>\n<p>Условная компания в Дубае, десять менеджеров, Битрикс24 уже работает, АТС облачная, предупреждения о записи нет. Допустим, работа занимает шесть часов: подключить АТС, записать ролик, настроить доступы и проверить. Это 1 200 AED. Если отдел говорит около 4 000 минут в месяц, хватает тарифа аналитики за 1 000 AED. Первый месяц выходит 2 200 AED плюс счёт оператора.</p>\n<h2>Работу принимают пятью тестовыми звонками</h2>\n<ol>\n<li>Позвоните с незнакомого номера: появляется лид с записью</li>\n<li>Позвоните с номера клиента: звонок попадает к его менеджеру</li>\n<li>Пропустите звонок намеренно: появляется задача со сроком</li>\n<li>Войдите под менеджером: чужие записи не видны</li>\n<li>Позвоните после закрытия: звучит ролик, на утро стоит задача</li>\n</ol>\n<p>Попросите показать это на экране. Проверка занимает полчаса и говорит больше, чем список функций. Когда записи ложатся правильно, переходите к <a href=\"/journal/sales-call-analysis\">анализу звонков</a>.</p>",
+  "mid": [
+   "Подключим запись звонков к вашему Битрикс24",
+   "Линия du или e&, АТС, предупреждение, доступы и проверка. 200 AED в час, смета до старта",
+   "Обсудить телефонию"
+  ],
+  "faq": [
+   [
+    "Можно ли записывать звонки с мобильного?",
+    "Да, если звонок идёт через рабочую линию в приложении Битрикс24. Записывать разговоры на личных номерах мы не советуем."
+   ],
+   [
+    "Нужна ли новая АТС?",
+    "Не всегда. Облачную или офисную АТС с поддержкой SIP обычно можно оставить."
+   ],
+   [
+    "Можно ли взять иностранный номер, чтобы сэкономить?",
+    "Технически он может работать, но оператор вправе заблокировать нелицензированную связь. Для номера, который знают клиенты, берите линию du или e&."
+   ],
+   [
+    "Запишутся ли звонки в WhatsApp?",
+    "Нет. Голосовые звонки в мессенджерах в ОАЭ часто недоступны. Оставьте WhatsApp для переписки, а звоните через рабочую линию."
+   ],
+   [
+    "Нужна ли речевая аналитика сразу?",
+    "Нет. Сначала добейтесь, чтобы записи ложились в правильные карточки. Аналитику подключайте, когда слушать их уже некому."
+   ]
+  ],
+  "cta": [
+   "Посчитаем запись звонков для вашей компании",
+   "Напишите, какая у вас АТС и какой оператор. Назовём цену в AED до начала работ"
+  ],
+  "related": [
+   [
+    "/journal/call-recording-consent-uae",
+    "Запись звонков в ОАЭ: согласие клиента и правила"
+   ],
+   [
+    "/journal/sales-call-analysis",
+    "Анализ звонков отдела продаж"
+   ],
+   [
+    "/news/telefoniya-v-oae-dlya-crm",
+    "Телефония в ОАЭ для CRM: что проверить"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Call recording for business in the UAE: setup and cost | MakeBiz",
+  "desc": "What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.",
+  "h1": "Call recording for business in the UAE: setup and cost",
+  "crumb": "Call recording in the UAE",
+  "lead": "A company pays for telephony, yet half of its conversations never reach the CRM because reps dial from their own phones. Here is what a call recording setup needs in the UAE, how it connects to Bitrix24 and how to test it before you sign off.",
+  "answer": "To record sales calls in the UAE you need four things: a line from a licensed operator, a PBX, a recording notice for the client, and a CRM that keeps each recording on the right record. Connecting telephony is part of Bitrix24 setup from AED 10,000; in a portal that already runs, it usually takes a few hours at AED 200 an hour. Reviewing calls with speech analytics starts at AED 1,000 a month.",
+  "body": "<h2>Start with the line, not the software</h2>\n<p>Most recording tools will happily connect to any SIP number. The UAE regulator is stricter. TDRA policy lets only licensed operators provide voice over IP on public networks, which in practice means du or e&. An operator may block an unlicensed service without warning, so a cheap foreign number is a poor choice for the line your clients call.</p>\n<p>Before comparing software, find out whose name is on the operator contract and whether you have a SIP trunk or only desk phones. Our <a href=\"/news/telefoniya-v-oae-dlya-crm\">telephony checklist</a> covers the rest.</p>\n<h2>Three ways to record calls in Bitrix24</h2>\n<table><thead><tr><th>Setup</th><th>Fits</th><th>Where the recording lands</th></tr></thead><tbody>\n<tr><td><b>Your PBX through the SIP connector</b></td><td>Office teams that call from a browser, app or SIP phone</td><td>On the client record</td></tr>\n<tr><td><b>PBX through a Market app</b></td><td>Call centres that keep routing on the PBX side</td><td>Sent to the client record by the app</td></tr>\n<tr><td><b>A number rented in Bitrix24</b></td><td>Separate business lines and markets outside the UAE</td><td>On the client record</td></tr>\n</tbody></table>\n<p>Not every country’s numbers can be rented, and some need documents. Check that before you plan around the third option. Connection details are on the <a href=\"/bitrix-telephony\">Bitrix24 telephony</a> page.</p>\n<h2>Calls from personal mobiles are the real gap</h2>\n<p>A company can buy a good recording system and still miss half of its conversations, because reps dial from their own phones. Software does not fix that. A rule does: clients are called only through the company line, from the app or a SIP phone.</p>\n<p>Make the rule easy to follow. If calling from the deal takes one click and calling from a mobile means typing the number, most reps will pick the click.</p>\n<!--cta-->\n<h2>Tell the client before you record</h2>\n<p>Recording a conversation without consent is an offence under Article 431 of Federal Decree-Law No. 31 of 2021. Inbound calls need a greeting that mentions recording. Outbound calls need it in the first line of the script. Wording, storage and access rules are in a separate guide to <a href=\"/journal/call-recording-consent-uae\">recording consent</a>. Have your lawyer approve the final text.</p>\n<h2>The budget is setup, licence and minutes</h2>\n<table><thead><tr><th>Item</th><th>Price</th><th>Note</th></tr></thead><tbody>\n<tr><td><b>Bitrix24 CRM setup, telephony included</b></td><td>from AED 10,000</td><td>one-off</td></tr>\n<tr><td><b>Telephony in an existing portal</b></td><td>AED 200 an hour</td><td>usually a few hours</td></tr>\n<tr><td><b>Bitrix24 cloud, up to 50 users</b></td><td>AED 364 a month</td><td>Standard plan billed annually, bitrix24.ae price as of 23 October 2026</td></tr>\n<tr><td><b>Speech analytics, 5,000 minutes</b></td><td>AED 1,000 a month</td><td>about 83 hours of calls</td></tr>\n<tr><td><b>Speech analytics, 10,000 minutes</b></td><td>AED 1,700 a month</td><td></td></tr>\n<tr><td><b>Calls and lines</b></td><td>operator’s rates</td><td>paid directly to du or e&</td></tr>\n</tbody></table>\n<p>Our prices exclude VAT and licences. The full list is on the <a href=\"/ceny\">pricing page</a>.</p>\n<h2>Illustrative example: a distributor with ten reps</h2>\n<p>Picture a Dubai distributor with ten sales reps and Bitrix24 already in use. It has a cloud PBX and no recording notice. Suppose the work takes six hours: connecting the PBX, recording the greeting, setting access rights and testing. That is AED 1,200. If the team talks for about 4,000 minutes a month, the AED 1,000 analytics plan covers it. The first month comes to AED 2,200 plus operator charges.</p>\n<h2>Five test calls before you accept the work</h2>\n<ol>\n<li>Call in from an unknown number: a lead appears with the recording attached</li>\n<li>Call in from a known client: the call reaches that client’s manager</li>\n<li>Miss a call on purpose: a task with a deadline appears</li>\n<li>Log in as a rep: other reps’ recordings are not visible</li>\n<li>Call after hours: the greeting plays and a task waits for the morning</li>\n</ol>\n<p>Ask for this test on a screen share. It takes half an hour and shows more than any feature list. Once recordings land where they should, move on to <a href=\"/journal/sales-call-analysis\">sales call analysis</a>.</p>",
+  "mid": [
+   "We will connect call recording to your Bitrix24",
+   "A du or e& line, PBX, recording notice, access rights and testing. AED 200 an hour, estimate before we start",
+   "Discuss telephony"
+  ],
+  "faq": [
+   [
+    "Can I record calls made from a mobile phone?",
+    "Yes, when the call goes through the company line in the Bitrix24 app. We advise against recording calls on personal numbers."
+   ],
+   [
+    "Do I need a new PBX?",
+    "Not always. A cloud or office PBX that supports SIP can usually stay."
+   ],
+   [
+    "Can I use a foreign number to save money?",
+    "Technically it may work, but an operator can block unlicensed VoIP at any time. Use a du or e& line for the number clients know."
+   ],
+   [
+    "Can WhatsApp calls be recorded the same way?",
+    "No. Voice calls in messengers are often unavailable in the UAE. Keep WhatsApp for chats and the company line for calls."
+   ],
+   [
+    "Do I need speech analytics from day one?",
+    "No. Get clean recordings on the right records first. Add analytics when nobody has time to listen to them."
+   ]
+  ],
+  "cta": [
+   "Get a price for call recording in your company",
+   "Tell us which PBX and operator you use. We will price the setup in AED before any work starts"
+  ],
+  "related": [
+   [
+    "/journal/call-recording-consent-uae",
+    "Call recording in the UAE: consent rules for sales"
+   ],
+   [
+    "/journal/sales-call-analysis",
+    "Sales call analysis: what to check and how to coach"
+   ],
+   [
+    "/news/telefoniya-v-oae-dlya-crm",
+    "UAE business telephony for your CRM: check this first"
+   ]
+  ]
+ }
+}

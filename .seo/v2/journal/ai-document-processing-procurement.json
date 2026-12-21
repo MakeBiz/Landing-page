@@ -1,0 +1,114 @@
+{
+ "slug": "ai-document-processing-procurement",
+ "date": "2026-12-21",
+ "rubric_ru": "Документы",
+ "rubric_en": "Documents",
+ "ru": {
+  "title": "ИИ для документов в закупках: от КП до оплаты | MakeBiz",
+  "desc": "ИИ для обработки документов в закупках: шесть документов одной покупки, сверка заказа, накладной и счёта, что проверяет человек и цена агента в AED.",
+  "h1": "ИИ для обработки документов в закупках: от запроса до оплаты",
+  "crumb": "ИИ для документов в закупках",
+  "lead": "Одна покупка проходит через шесть документов, и на каждом кто-то перепечатывает цифры. Ошибка в количестве, которую пропустили в накладной, превращается в переплату по счёту. Разбираем, какие документы отдать ИИ и где оставить человека.",
+  "answer": "ИИ в закупках читает КП, заказы, накладные и счета, переносит позиции в CRM и сверяет документы одной покупки между собой: заказали, получили, выставили. Человеку остаются расхождения и решение о платеже. Начинать лучше с КП и счетов от трёх-пяти постоянных поставщиков. У MakeBiz Technologies агент закупок стоит 5 000 AED разово и 500 AED в месяц за поддержку.",
+  "body": "<h2>Одна покупка это шесть документов</h2>\n<table><thead><tr><th>Документ</th><th>Что извлечь</th><th>С чем сверить</th><th>Что делает человек</th></tr></thead><tbody>\n<tr><td><b>Заявка от отдела</b></td><td>Позиции, количество, нужная дата</td><td>Остатки, лимит отдела</td><td>Утверждает покупку</td></tr>\n<tr><td><b>КП поставщика</b></td><td>Цена за единицу, срок, условия оплаты, срок действия</td><td>КП других поставщиков</td><td>Выбирает поставщика</td></tr>\n<tr><td><b>Заказ поставщику</b></td><td>Номер, позиции, цена, адрес доставки</td><td>Выбранное КП</td><td>Подписывает</td></tr>\n<tr><td><b>Накладная</b></td><td>Что и сколько привезли</td><td>Заказ</td><td>Принимает товар</td></tr>\n<tr><td><b>Счёт</b></td><td>TRN, номер, дата, позиции, НДС, сумма</td><td>Заказ и накладная</td><td>Разрешает платёж</td></tr>\n<tr><td><b>Подтверждение оплаты</b></td><td>Сумма, дата, номер счёта</td><td>Счёт</td><td>Ничего, если совпало</td></tr>\n</tbody></table>\n<p>Обычно автоматизируют последний счёт, потому что он на виду. А дешевле всего ошибка исправляется раньше, на КП и накладной.</p>\n<h2>Главная польза в сверке трёх документов</h2>\n<p>Распознать счёт недостаточно. Нужно ответить на вопрос, должны ли мы эти деньги. Для этого сравнивают заказ, накладную и счёт по каждой строке.</p>\n<table><thead><tr><th>Позиция</th><th>Заказали</th><th>Получили</th><th>В счёте</th><th>Что делает система</th></tr></thead><tbody>\n<tr><td><b>Картриджи</b></td><td>100 по 40 AED</td><td>100</td><td>100 по 40 AED</td><td>Пропускает</td></tr>\n<tr><td><b>Бумага, коробки</b></td><td>50 по 85 AED</td><td>46</td><td>50 по 85 AED</td><td>Останавливает: четыре коробки не приехали, 340 AED</td></tr>\n<tr><td><b>Папки</b></td><td>200 по 6 AED</td><td>200</td><td>200 по 6,50 AED</td><td>Останавливает: цена выше заказа, 100 AED</td></tr>\n</tbody></table>\n<p>В этом условном примере счёт завышен на 440 AED без НДС. Суммы невелики, но такие строки проходят незаметно, если документы никто не сверяет, а бухгалтер видит только итог.</p>\n<h2>Какие документы отдавать первыми</h2>\n<ol>\n<li>КП. Их много, они в разном виде, и ошибка ещё ничего не стоит</li>\n<li>Счета от постоянных поставщиков. Формат повторяется, результат легко проверить</li>\n<li>Накладные. Часто это фото с рукописными пометками, поэтому после первых двух</li>\n<li>Договоры. ИИ находит сроки и неустойку, но читать их должен юрист</li>\n</ol>\n<p>Как сравнивать сами КП и какие веса ставить, показано в гайде <a href=\"/journal/supplier-quote-comparison\">о сравнении КП поставщиков</a>.</p>\n<!--cta-->\n<h2>Где ИИ ошибается</h2>\n<ul>\n<li>Бледные сканы, фото под углом, печать поверх суммы</li>\n<li>Рукописные исправления в накладной</li>\n<li>Одна и та же позиция с разными названиями: «A4 80 gsm» и «copy paper»</li>\n<li>Единицы: коробка, пачка, штука</li>\n<li>Документы на двух языках, где английская и арабская части расходятся</li>\n</ul>\n<p>Разные названия и единицы измерения это задача не распознавания, а справочника: список ваших товаров с названиями, как их пишет каждый поставщик. Его собирают один раз и дополняют по ходу. Что умеет само распознавание, разобрано в гайде <a href=\"/journal/invoice-document-recognition\">о распознавании счетов и документов</a>.</p>\n<h2>Правила, при которых человек спокоен</h2>\n<ol>\n<li>Всё, что не совпало, система показывает, а не исправляет</li>\n<li>Новый поставщик и новые банковские реквизиты всегда проверяет человек, звонком по известному номеру</li>\n<li>Сумма выше лимита идёт на согласование, даже если всё совпало</li>\n<li>У каждой цифры есть ссылка на документ, откуда она взята</li>\n<li>Раз в месяц проверяют 20 случайных документов вручную</li>\n</ol>\n<p>Второе правило важнее остальных: поддельное письмо «у нас сменился счёт» выглядит как обычный документ, и распознавание прочтёт его без ошибок.</p>\n<h2>Сколько это стоит и сколько занимает</h2>\n<p>Агент закупок MakeBiz Technologies стоит 5 000 AED разово, поддержка 500 AED в месяц. Он рассылает запросы, напоминает поставщикам и сводит КП. Сверка со складом или учётной системой считается отдельно: интеграция с Zoho Books, QuickBooks, Odoo или 1С от 10 000 AED. Расход модели зависит от числа страниц, его называем до договора.</p>\n<p>Возьмите условные 300 документов в месяц по 6 минут на ручной ввод, это 30 часов. Если агент оставит человеку каждый пятый, ручной работы станет 6 часов. Подставьте свои цифры: если выходит меньше десяти часов в месяц, автоматизация подождёт. Возможности агента показаны на странице <a href=\"/ai-agents/zakupki\">агента закупок</a>.</p>",
+  "mid": [
+   "Проверим ИИ на ваших документах",
+   "Пришлите 10-15 КП и счетов без конфиденциальных данных. Покажем на демо, что агент прочитал и где остановился",
+   "Записаться на демо"
+  ],
+  "faq": [
+   [
+    "Какие документы закупок может обработать ИИ?",
+    "КП, заказы, накладные, счета и подтверждения оплаты в PDF, Excel, письме или на фото. С договорами ИИ помогает найти сроки и условия, но решение остаётся за юристом."
+   ],
+   [
+    "Что такое сверка трёх документов?",
+    "Сравнение заказа, накладной и счёта по каждой строке: заказали, получили, выставили. Платят только за то, что совпало."
+   ],
+   [
+    "Читает ли ИИ документы на арабском?",
+    "Да, но качество зависит от скана и шаблона. Проверяйте на своих документах, а не на примере подрядчика."
+   ],
+   [
+    "Может ли ИИ сам оплачивать счета?",
+    "Мы так не делаем. Агент готовит платёж и показывает расхождения, а разрешает оплату человек."
+   ],
+   [
+    "С чего начать автоматизацию документов в закупках?",
+    "С КП и счетов от трёх-пяти постоянных поставщиков. Формат повторяется, и уже через пару недель видно, сколько документов проходит без правок."
+   ]
+  ],
+  "cta": [
+   "Посчитаем обработку документов в вашей компании",
+   "Напишите, сколько документов в месяц и в какой системе учёт. Назовём цену в AED"
+  ],
+  "related": [
+   [
+    "/journal/invoice-document-recognition",
+    "Распознавание счетов и документов с ИИ"
+   ],
+   [
+    "/journal/supplier-quote-comparison",
+    "Сравнение КП поставщиков: критерии и таблица"
+   ],
+   [
+    "/journal/procurement-automation",
+    "Автоматизация закупок: от заявки до выбора поставщика"
+   ]
+  ]
+ },
+ "en": {
+  "title": "AI document processing for procurement | MakeBiz",
+  "desc": "AI document processing for procurement: six documents in one purchase, matching order, delivery note and invoice, what people check and the cost in AED.",
+  "h1": "AI document processing for procurement: from request to payment",
+  "crumb": "AI document processing in procurement",
+  "lead": "One purchase passes through six documents, and someone retypes numbers at every step. A short delivery that nobody noticed turns into an overpaid invoice. Here is which documents to hand to AI and where to keep a person.",
+  "answer": "AI document processing in procurement reads quotes, purchase orders, delivery notes and invoices, moves line items into the CRM and matches the documents of one purchase: ordered, received, billed. People handle the mismatches and approve payment. Start with quotes and invoices from three to five regular suppliers. At MakeBiz Technologies a procurement agent costs AED 5,000 one-off plus AED 500 a month for support.",
+  "body": "<h2>One purchase means six documents</h2>\n<table><thead><tr><th>Document</th><th>What to extract</th><th>What to check it against</th><th>What a person does</th></tr></thead><tbody>\n<tr><td><b>Internal request</b></td><td>Items, quantity, date needed</td><td>Stock, department limit</td><td>Approves the purchase</td></tr>\n<tr><td><b>Supplier quote</b></td><td>Unit price, lead time, payment terms, validity</td><td>Other quotes</td><td>Chooses the supplier</td></tr>\n<tr><td><b>Purchase order</b></td><td>Number, items, price, delivery address</td><td>The chosen quote</td><td>Signs it</td></tr>\n<tr><td><b>Delivery note</b></td><td>What arrived and how much</td><td>The purchase order</td><td>Accepts the goods</td></tr>\n<tr><td><b>Invoice</b></td><td>TRN, number, date, items, VAT, total</td><td>Order and delivery note</td><td>Approves payment</td></tr>\n<tr><td><b>Payment confirmation</b></td><td>Amount, date, invoice number</td><td>The invoice</td><td>Nothing, if it matches</td></tr>\n</tbody></table>\n<p>Companies usually automate the invoice first because it is the most visible. Mistakes are cheaper to fix earlier, on the quote and the delivery note.</p>\n<h2>The real value is in matching three documents</h2>\n<p>Reading an invoice is not enough. The question is whether you owe the money. That takes a line-by-line comparison of the order, the delivery note and the invoice.</p>\n<table><thead><tr><th>Item</th><th>Ordered</th><th>Received</th><th>Billed</th><th>What the system does</th></tr></thead><tbody>\n<tr><td><b>Cartridges</b></td><td>100 at AED 40</td><td>100</td><td>100 at AED 40</td><td>Passes it</td></tr>\n<tr><td><b>Paper, boxes</b></td><td>50 at AED 85</td><td>46</td><td>50 at AED 85</td><td>Stops it: four boxes missing, AED 340</td></tr>\n<tr><td><b>Folders</b></td><td>200 at AED 6</td><td>200</td><td>200 at AED 6.50</td><td>Stops it: price above the order, AED 100</td></tr>\n</tbody></table>\n<p>In this illustrative case the invoice is AED 440 too high before VAT. The amounts are small, but lines like these slip through unnoticed when nobody compares the documents and accounting sees only the total.</p>\n<h2>Which documents to hand over first</h2>\n<ol>\n<li>Quotes. There are many, the formats differ, and a mistake costs nothing yet</li>\n<li>Invoices from regular suppliers. The format repeats and the result is easy to check</li>\n<li>Delivery notes. Often photos with handwritten marks, so leave them until the first two work</li>\n<li>Contracts. AI finds dates and penalties, but a lawyer should read them</li>\n</ol>\n<p>How to compare the quotes themselves and set the weights is covered in our guide to <a href=\"/journal/supplier-quote-comparison\">comparing supplier quotes</a>.</p>\n<!--cta-->\n<h2>Where AI gets it wrong</h2>\n<ul>\n<li>Faint scans, photos taken at an angle, a stamp over the total</li>\n<li>Handwritten corrections on a delivery note</li>\n<li>One product under different names, such as A4 80 gsm and copy paper</li>\n<li>Units: box, pack, piece</li>\n<li>Bilingual documents where the English and Arabic parts disagree</li>\n</ul>\n<p>Product names and units are not a recognition problem. They need a reference list: your products with the names each supplier uses. You build it once and extend it as you go. What recognition itself can do is explained in the guide to <a href=\"/journal/invoice-document-recognition\">AI invoice and document recognition</a>.</p>\n<h2>Rules that keep people in control</h2>\n<ol>\n<li>The system shows every mismatch and never corrects it on its own</li>\n<li>A person always checks new suppliers and new bank details, by calling a known number</li>\n<li>Amounts above the limit go for approval even when everything matches</li>\n<li>Every figure links back to the document it came from</li>\n<li>Once a month someone checks 20 random documents by hand</li>\n</ol>\n<p>The second rule matters most. A fake email saying that bank details have changed looks like any other document, and recognition will read it perfectly.</p>\n<h2>What it costs and how much time it saves</h2>\n<p>The MakeBiz Technologies procurement agent costs AED 5,000 one-off plus AED 500 a month for support. It sends requests, reminds suppliers and consolidates quotes. Matching against stock or accounting is priced separately: integration with Zoho Books, QuickBooks, Odoo or 1C starts at AED 10,000. Model usage depends on page volume, and we quote it before you sign.</p>\n<p>Take an illustrative 300 documents a month at 6 minutes of manual entry each: that is 30 hours. If the agent leaves one in five to a person, manual work drops to 6 hours. Use your own numbers, and if the total is under ten hours a month, automation can wait. See what the agent does on the <a href=\"/ai-agents/zakupki\">procurement agent</a> page.</p>",
+  "mid": [
+   "We will test AI on your documents",
+   "Send 10 to 15 quotes and invoices without confidential data. In a demo we will show what the agent read and where it stopped",
+   "Book a demo"
+  ],
+  "faq": [
+   [
+    "Which procurement documents can AI process?",
+    "Quotes, purchase orders, delivery notes, invoices and payment confirmations as PDF, Excel, email or photo. With contracts AI helps find dates and terms, while the decision stays with a lawyer."
+   ],
+   [
+    "What is three-way matching?",
+    "A line-by-line comparison of the purchase order, the delivery note and the invoice: ordered, received, billed. You pay only for what matches."
+   ],
+   [
+    "Can AI read documents in Arabic?",
+    "Yes, but quality depends on the scan and the template. Test it on your own documents, not on the vendor’s sample."
+   ],
+   [
+    "Can AI pay invoices on its own?",
+    "We do not set it up that way. The agent prepares the payment and shows mismatches, and a person approves it."
+   ],
+   [
+    "Where should we start?",
+    "With quotes and invoices from three to five regular suppliers. The format repeats, and within a couple of weeks you see how many documents pass without edits."
+   ]
+  ],
+  "cta": [
+   "Get a price for document processing",
+   "Tell us how many documents you handle a month and which accounting system you use. We will give you a price in AED"
+  ],
+  "related": [
+   [
+    "/journal/invoice-document-recognition",
+    "AI invoice and document recognition: what it does"
+   ],
+   [
+    "/journal/supplier-quote-comparison",
+    "Comparing supplier quotes: criteria and a table"
+   ],
+   [
+    "/journal/procurement-automation",
+    "Procurement automation: from request to supplier choice"
+   ]
+  ]
+ }
+}

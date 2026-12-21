@@ -4130,9 +4130,12 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 37 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
-Analytics Bitrix24 Messaging Automation Training Real estate Calls Documents AI agents Licences
+The MakeBiz Technologies journal has 42 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+Analytics Bitrix24 AI agents Calls Documents Messaging Automation Training Real estate Licences
 ## Analytics
+### Sales analytics software: how to choose one for your team
+Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
+21 December 2026 · 5 min
 ### Deal loss reasons in CRM: how to set them up and use them
 Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
 15 December 2026 · 8 min
@@ -4152,6 +4155,9 @@ Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. 
 BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
 11 November 2026 · 7 min
 ## Bitrix24
+### CRM implementation cost in Dubai: three first-year budgets
+CRM implementation cost in Dubai: three first-year budgets for 8, 25 and 80 people, what AED 10,000 covers and the costs most estimates leave out.
+21 December 2026 · 5 min
 ### After-sales service in Bitrix24: warranty and repeat requests
 After-sales service in Bitrix24: where 5 types of requests belong, a separate WhatsApp number, warranty stages and client ratings. WhatsApp setup AED 500.
 15 December 2026 · 8 min
@@ -4185,6 +4191,51 @@ CRM for a UAE car service centre: bay bookings, vehicle history, WhatsApp servic
 ### How to choose a Bitrix24 partner in the UAE
 Choosing a Bitrix24 partner in the UAE: vendor directory listing, contract and AED invoices, a fixed estimate, access ownership, support. 8 checks and a table.
 10 November 2026 · 7 min
+## AI agents
+### How to choose an AI agent development company in the UAE
+How to choose an AI agent development company in the UAE: 7 weighted criteria, one demo task for every vendor, pilot terms and signs you should walk away.
+21 December 2026 · 6 min
+### Sales call analysis: what to check and how to coach
+Sales call analysis: which criteria to score, how to review a call with a rep and coach from it. Call speech analytics from AED 1,000 a month for 5,000 minutes.
+11 November 2026 · 7 min
+### Call quality control: QA team, software or both
+Call quality control: a QA specialist sampling calls or software scoring 100% of them. Do the maths in minutes. Call speech analytics from AED 1,000 a month.
+11 November 2026 · 7 min
+### How to train your team to work with AI agents
+How to train a team to work with AI agents: roles, ground rules, quality control and a plan for the first 2 weeks. Bitrix24 training at AED 200 an hour.
+11 November 2026 · 7 min
+### AI sales assistant: what it does and what it costs
+An AI sales assistant for a UAE sales team: WhatsApp replies, deal follow-up, tasks and daily chat reviews. AED 5,000 to implement, AED 500 a month support.
+11 November 2026 · 7 min
+### AI automation beyond sales: finance, procurement and hiring
+AI automation beyond sales: which finance, procurement and hiring tasks to hand to agents. One agent from AED 5,000, a team of agents AED 10,000.
+11 November 2026 · 7 min
+### AI agents for business: what is included and what it costs
+Turnkey AI agents for UAE companies: Start AED 5,000, Business AED 10,000, support at 10% a month. What each package covers and what you pay separately.
+11 November 2026 · 7 min
+### Where an AI agent fits into a business process
+Where a business process needs an AI agent, where CRM automation will do and where a person decides. One agent from AED 5,000, setup at AED 200 an hour.
+11 November 2026 · 7 min
+### AI adoption plan for a company: the first 90 days
+A 90-day AI adoption plan for a UAE company: process, owner, data, access and a pilot. One-agent pilot AED 5,000 plus AED 500 a month for support.
+11 November 2026 · 7 min
+## Calls
+### Call recording for business in the UAE: setup and cost
+What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
+21 December 2026 · 5 min
+### Call recording in UAE sales teams: consent and rules
+Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
+17 November 2026 · 7 min
+## Documents
+### AI document processing for procurement: from request to payment
+AI document processing for procurement: six documents in one purchase, matching order, delivery note and invoice, what people check and the cost in AED.
+21 December 2026 · 5 min
+### Comparing supplier quotes: criteria and a comparison table
+How to compare supplier quotes in the UAE: a 9-column template, criteria weights and one basis in AED. Our procurement agent builds the table, AED 5,000.
+11 November 2026 · 7 min
+### AI invoice and document recognition: what it does and where it stops
+AI recognition for invoices, quotes and price lists: OCR versus Document AI, PDFs and scans, where a person stays in the loop. One agent AED 5,000, free demo.
+11 November 2026 · 7 min
 ## Messaging
 ### Lead response speed: how to answer first in WhatsApp
 How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
@@ -4213,46 +4264,321 @@ How to get a new sales rep working in Bitrix24 in 10 working days: the plan, the
 ### Sales pipeline stages for Dubai brokers: off-plan and secondary
 Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documents, DLD deadlines. Off-plan goes into Oqood within 90 days. Setup from AED 10,000.
 17 November 2026 · 7 min
-## Calls
-### Call recording in UAE sales teams: consent and rules
-Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
-17 November 2026 · 7 min
-## Documents
-### Comparing supplier quotes: criteria and a comparison table
-How to compare supplier quotes in the UAE: a 9-column template, criteria weights and one basis in AED. Our procurement agent builds the table, AED 5,000.
-11 November 2026 · 7 min
-### AI invoice and document recognition: what it does and where it stops
-AI recognition for invoices, quotes and price lists: OCR versus Document AI, PDFs and scans, where a person stays in the loop. One agent AED 5,000, free demo.
-11 November 2026 · 7 min
-## AI agents
-### Sales call analysis: what to check and how to coach
-Sales call analysis: which criteria to score, how to review a call with a rep and coach from it. Call speech analytics from AED 1,000 a month for 5,000 minutes.
-11 November 2026 · 7 min
-### Call quality control: QA team, software or both
-Call quality control: a QA specialist sampling calls or software scoring 100% of them. Do the maths in minutes. Call speech analytics from AED 1,000 a month.
-11 November 2026 · 7 min
-### How to train your team to work with AI agents
-How to train a team to work with AI agents: roles, ground rules, quality control and a plan for the first 2 weeks. Bitrix24 training at AED 200 an hour.
-11 November 2026 · 7 min
-### AI sales assistant: what it does and what it costs
-An AI sales assistant for a UAE sales team: WhatsApp replies, deal follow-up, tasks and daily chat reviews. AED 5,000 to implement, AED 500 a month support.
-11 November 2026 · 7 min
-### AI automation beyond sales: finance, procurement and hiring
-AI automation beyond sales: which finance, procurement and hiring tasks to hand to agents. One agent from AED 5,000, a team of agents AED 10,000.
-11 November 2026 · 7 min
-### AI agents for business: what is included and what it costs
-Turnkey AI agents for UAE companies: Start AED 5,000, Business AED 10,000, support at 10% a month. What each package covers and what you pay separately.
-11 November 2026 · 7 min
-### Where an AI agent fits into a business process
-Where a business process needs an AI agent, where CRM automation will do and where a person decides. One agent from AED 5,000, setup at AED 200 an hour.
-11 November 2026 · 7 min
-### AI adoption plan for a company: the first 90 days
-A 90-day AI adoption plan for a UAE company: process, owner, data, access and a pilot. One-agent pilot AED 5,000 plus AED 500 a month for support.
-11 November 2026 · 7 min
 ## Licences
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/sales-analytics-software
+Title: Sales analytics software: how to choose | MakeBiz
+
+Journal · Analytics
+# Sales analytics software: how to choose one for your team
+A manager buys BI, gets forty charts and a month later is asking a rep for a spreadsheet again. The software is rarely to blame: it was picked by feature list, not by the questions it has to answer. Here are the four types and how to test your choice in two weeks.
+Choose sales analytics software by the questions you need answered every week. A team of up to five usually manages with the reports inside its CRM. From five to ten reps you need a BI dashboard on top of the CRM, and if deals are won on the phone, add speech analytics. MakeBiz BI for Bitrix24 costs AED 300, 700 or 1,000 a month, with the first 14 days free.
+MakeBiz Technologies · 21 December 2026 · 5 min read
+## Questions first, software second
+Write down five questions you ask your team every week. Are we on pace, which deals are stuck, where does the money come from, who has not been called back, why did we lose. Software is good if it answers them without exports. The rest is decoration.
+## Four types of sales analytics software
+| Type | What it answers | What it will not show | Fits
+| Reports inside the CRM | How many deals, at which stages, who sold what | Past periods side by side, ads, accounting | Up to 5 reps
+| Spreadsheet | Anything you calculate yourself | Today: the data is out of date at once | A one-off calculation
+| BI dashboard on top of the CRM | Plan and pace, stuck deals, sources, client classes | What was actually said to the client | 5 reps and more
+| Speech analytics | How calls are handled, where clients are lost, common objections | Money and targets | Teams that sell by phone
+The types work together. Most teams start with CRM and BI, then add speech analytics once it is clear the problem lies in conversations and not in the number of leads.
+## What a team of 3, 10 or 30 needs
+| Team | Where to start | Software cost
+| 3 reps | CRM reports and one screen a week | Included in the CRM licence; the set of reports depends on the plan
+| 10 reps | BI Standard: people, stuck deals, forecast, ABC analysis | AED 700 a month
+| 30 reps | BI Pro: ads to payment, sales plans, unlimited users | AED 1,000 a month
+MakeBiz BI prices exclude VAT and are valid until 31 December 2026. The Basic plan at AED 300 is for three users. Paying for six months saves 10%, for a year 20%.
+### Test BI on your own data
+We will connect your Bitrix24 to the full Pro plan free for 14 days. Check the numbers, then decide
+Start the 14 days
+## Seven checks to run during the trial
+- Compare last month’s revenue with accounting. Any difference must have an explanation
+- Find one specific deal in a report and drill down from the chart to the record
+- Check when the data was last updated
+- Log in as a rep: can they see other people’s deals
+- Open it on your phone
+- Ask one of your five questions and time the answer
+- Find out how to take your data with you if you leave
+If the first check fails, the others do not matter. The team stops trusting the numbers after the first error, and winning that trust back costs more than the subscription.
+## Software will not fix bad data
+Half the fields are empty, one client is recorded three times, deals are closed after the fact. Any tool will show this faithfully in attractive charts. Before you buy, check three things: deals have an amount and a date, lost deals have a reason, and each client has one record. How to clean this up is covered in our guide to why CRM reports lie .
+## Illustrative example: a trading company with ten reps
+Every Friday an assistant spends four hours on a summary spreadsheet, about 17 hours a month. The Standard plan costs AED 700 a month, which equals three and a half hours at our AED 200 rate. Even if the assistant’s time costs a third of ours, 17 hours cost more than the subscription. The bigger gain is elsewhere: a stuck deal shows up on Tuesday, not on Friday.
+## What not to buy
+- A general BI platform with nobody to configure it
+- A tool where every new report needs a contractor
+- A second tool while the first one sits unused
+- A promise that AI will find growth points on its own, without a demo on your data
+The dashboard is shown on the BI analytics page, and the numbers an owner should see weekly are in the guide to the owner dashboard .
+## Questions and answers
+**Which sales analytics software suits a small company?**
+Up to five reps can usually rely on the reports inside the CRM. When you need to compare periods, sources and people on one screen, add a BI dashboard.
+**How much does sales analytics software cost?**
+MakeBiz BI costs AED 300 a month for three users, AED 700 for ten and AED 1,000 for unlimited users. The first 14 days are free.
+**How is BI different from CRM reports?**
+A CRM report shows what is recorded in the CRM now. BI keeps history, combines several sources and shows pace and deviation from plan.
+**Do we need an analyst on staff?**
+Not for a ready-made dashboard. You need someone who looks at the numbers weekly and decides what to do. A general BI platform does require an analyst.
+**Can ads and accounting be connected?**
+Yes. The Pro plan covers end-to-end analytics by CRM UTM tags; ad accounts and accounting systems are connected on request for an extra fee.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/crm-implementation-cost-dubai
+Title: CRM implementation cost in Dubai: 3 budgets in AED | MakeBiz
+
+Journal · Bitrix24
+# CRM implementation cost in Dubai: three first-year budgets
+Ask three vendors in Dubai for a CRM price and you get three numbers that cannot be compared: one includes the licence, one does not, and one says nothing about support. Compare the whole first year instead. Here are three such budgets built from our published rates.
+CRM implementation in Dubai starts at AED 10,000 with MakeBiz Technologies for a standard Bitrix24 setup. The full first year, with licence, WhatsApp, integration and support, comes to about AED 15,000 for a team of 8, AED 47,000 for a 25-person trading company and AED 79,000 for an 80-person group in our illustrative examples.
+MakeBiz Technologies · 21 December 2026 · 5 min read
+## Compare the first year, not the setup fee
+The setup fee is only the first line. Over a year you also pay for the licence, communication channels, the accounting integration and support hours. An AED 7,000 offer without licence and support can end up costing more than an AED 12,000 offer that includes them.
+Ask every vendor to fill in the same 12-month table. Anyone who refuses is keeping room for extras.
+## Three illustrative first-year budgets
+| Item | 8 people, services | 25 people, trading | 80 people, group
+| CRM setup | 10,000 | 10,000 | 32,000 (160 hours at 200)
+| Bitrix24 cloud licence | 4,368 (Standard) | 4,368 (Standard) | 8,772 (Professional)
+| WhatsApp | 500 | 500 | 1,000 (two numbers)
+| Accounting integration | none | 10,000 | 10,000
+| BI analytics | none | 6,720 (Standard, paid yearly) | none, separate project
+| Support | none | 15,000 (5 hours a month) | 27,600 (10 hours a month)
+| First-year total, AED | 14,868 | 46,588 | 79,372
+MakeBiz Technologies prices excluding VAT; licences at bitrix24.ae prices as of 23 October 2026, billed annually, at 3.6725. WhatsApp provider subscription and operator charges are separate. The companies are illustrative.
+The table shows where the money goes. Between the first and second columns the licence stays the same while the budget triples. Integration, analytics and support push it up, not headcount.
+## What the AED 10,000 standard setup covers
+- Company profile, dirhams, Dubai time zone, structure and access rights
+- One sales pipeline with stages and required fields
+- Client records with TRN and company details
+- Basic notifications and the first automation rules
+- Introductory training in English or Russian
+Launch takes from 14 days. The full scope is on the Bitrix24 implementation page, and the parts of an estimate are explained in a separate note .
+### We will budget your first year with a CRM
+Setup, licence, integrations and support in one 12-month table. The estimate is fixed before we start
+Get an estimate
+## Four things raise the price most
+- Several legal entities. A free zone and a mainland company in one portal need separate details, invoices and permissions
+- Accounting integration. Zoho Books, QuickBooks, Odoo or 1C: from AED 10,000, because the sync is tested on real documents
+- Data migration. Five hundred contacts from a spreadsheet and five years of deals from an old CRM are different jobs
+- Non-standard processes. Approvals, stock and production are priced by the hour after a survey
+All four can wait. A sensible approach is to launch sales on the standard setup and decide two months later which of these you really need.
+## Costs that estimates tend to leave out
+- Your own team’s time: the process owner spends several hours a week during launch
+- Paid WhatsApp templates, billed by the provider
+- The next licence plan once you outgrow the user limit
+- Cleaning the database before migration. If nobody plans it, it comes back as an extra
+- Changes in the first three months, when the team starts using the system in earnest
+## How to avoid overpaying
+Start with one pipeline and one channel. Ask for a fixed estimate that lists the work, not a single line that says turnkey implementation. Register the portal and all access in your company’s name. And ask what an extra hour costs: with us it is AED 200 within a project and AED 250 beyond a support package.
+More vendor checks are in our guide to choosing a Bitrix24 partner , and contract terms are in the guide to the implementation contract .
+## Questions and answers
+**How much does it cost to implement a CRM in Dubai?**
+A standard Bitrix24 setup with MakeBiz Technologies starts at AED 10,000. With licence and WhatsApp, the first year for a small team is about AED 15,000; with integration, analytics and support, about AED 47,000.
+**Is the licence included in the implementation price?**
+No. The cloud licence is paid separately: Standard for up to 50 users is AED 364 a month billed annually, at the bitrix24.ae price as of 23 October 2026.
+**Can I implement a CRM for less than AED 10,000?**
+You can set it up yourself: Bitrix24 has a free plan and a help centre. We also do single tasks at AED 200 an hour.
+**How long does implementation take?**
+A standard setup takes from 14 days. A project with several legal entities, an integration and data migration takes months.
+**Do I have to pay for support every month?**
+No, it is optional. Packages cost AED 1,250 for 5 hours, AED 2,300 for 10 and AED 4,200 for 20 hours a month.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/choose-ai-agent-company-uae
+Title: How to choose an AI agent company in the UAE | MakeBiz
+
+Journal · AI agents
+# How to choose an AI agent development company in the UAE
+Everyone in the UAE sells AI agents now: web studios, CRM integrators, freelancers and large consultancies. In a presentation they all look the same. Here is how to compare them in one table and test them on your own process before you sign.
+To choose an AI agent development company in the UAE, score three vendors on seven criteria, give them all the same demo task on your data, and sign a pilot for one agent with a measurable goal. Put the most weight on experience with your process and integration with your CRM. At MakeBiz Technologies one agent costs AED 5,000 one-off plus AED 500 a month for support, and the demo is free.
+MakeBiz Technologies · 21 December 2026 · 6 min read
+## Decide which type of vendor you need
+| Vendor | Strength | Weak spot | Choose when
+| Freelancer | Fast and inexpensive | Support depends on one person | You are testing an idea away from clients
+| Web studio | A polished chat on the website | Rarely works with CRM and processes | The agent only answers questions on your site
+| CRM integrator | Knows where the data lives and who changes it | May not know a niche system you use | The agent reads from and writes to the CRM
+| Large consultancy | Procedures, audits, paperwork | Price and timeline | A bank, a government entity, strict requirements
+For a trading or service company of 10 to 100 people the third type usually fits, because an agent is only as useful as its place in daily work. We are an integrator ourselves, so test this conclusion against your own case.
+## Seven criteria with weights
+| Criterion | Weight | What a good answer looks like
+| Experience with a similar process | 20 | They show a live system and tell you what went wrong
+| Integration with your CRM | 20 | The agent reads the record and writes to it, instead of living in a separate window
+| Data and access | 15 | Country, server, retention period and who can see the chats are all named
+| Human control | 15 | It is clear when the agent hands over and who reviews its answers
+| Cost of ownership | 10 | Launch, support and model usage as three separate lines
+| Support after launch | 10 | Response time and scope are written into the contract
+| Freedom to leave | 10 | Settings, knowledge base and logs stay with you
+Score each vendor from 0 to 5, multiply by the weight and add up. The weights are illustrative: a clinic cares more about data, a retailer about integration. Agree on them before the meetings, or the best presenter wins.
+## Give every vendor the same demo task
+A generic presentation proves nothing. Prepare ten real enquiries with names and phone numbers removed: five ordinary, three difficult, and two the agent should refuse to answer. Ask to run them while you watch.
+- Did the agent understand the question in English and in Arabic, if you work in both
+- What did it do when the answer was not in the knowledge base: admit it or make something up
+- Did a record appear in the CRM with the right fields
+- How many seconds passed before the reply
+The second point matters most. An agent that confidently invents a price or a delivery date costs more than one that calls a person.
+### Score us with the same table
+Send ten enquiries without personal data and we will show in a demo how an agent handles them. Free, 30 to 40 minutes
+Book a demo
+## Start with a pilot, not a large contract
+- One agent and one process
+- Four to six weeks
+- One goal in numbers, for example first reply time down from two hours to five minutes
+- The starting value recorded before work begins
+- An exit clause: what you receive and what you pay if the goal is missed
+The first three months are laid out step by step in our AI adoption plan . Send questions about data, models and ownership in writing beforehand; there is a list of seven in a separate note .
+## Signs you should walk away
+- They promise a percentage of sales growth before seeing your data
+- They have slides but no working system to show
+- The price is one line, and model usage will be worked out later
+- They say human review is unnecessary
+- Everything runs on their accounts and the setup cannot be handed over
+## What it costs with us
+| Package | Price | Support
+| Start, one agent | AED 5,000 one-off | AED 500 a month
+| Business, a team of agents | AED 10,000 one-off | AED 1,000 a month
+| Holding, a group of companies | by estimate | 10% of implementation a month
+Model usage and servers are separate, and we quote them before you sign. The budget is broken down in our guide to AI agent costs , and the agents themselves are on the AI agents page.
+## Illustrative example: three offers
+Picture a service company comparing three vendors. The freelancer scores 260 out of 500, the studio 290 and the integrator 385. The freelancer is the cheapest but loses points on support and freedom to leave. The score does not decide for you. It shows what to discuss: here, whether the company can live without support in six months.
+## Questions and answers
+**How much does it cost to develop an AI agent in the UAE?**
+At MakeBiz Technologies one agent costs AED 5,000 one-off plus AED 500 a month for support. A team of agents is AED 10,000 plus AED 1,000 a month. Model usage is billed separately.
+**How many vendors should I compare?**
+Three is enough. With two it is hard to tell what is normal, and after five demos they blur together.
+**Does the vendor need an office in Dubai?**
+Not for the work itself. A contract with a UAE company, invoices in dirhams and someone who answers during your working hours matter more.
+**What should stay with us if we change vendor?**
+The agent’s instructions, the knowledge base, conversation logs and all access. Put this in the contract before the start.
+**How do I know the pilot worked?**
+Compare one number before and after, such as first reply time. If it did not move, find out why before adding a second agent.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/call-recording-system-uae
+Title: Call recording for business in the UAE: setup and cost | MakeBiz
+
+Journal · Calls
+# Call recording for business in the UAE: setup and cost
+A company pays for telephony, yet half of its conversations never reach the CRM because reps dial from their own phones. Here is what a call recording setup needs in the UAE, how it connects to Bitrix24 and how to test it before you sign off.
+To record sales calls in the UAE you need four things: a line from a licensed operator, a PBX, a recording notice for the client, and a CRM that keeps each recording on the right record. Connecting telephony is part of Bitrix24 setup from AED 10,000; in a portal that already runs, it usually takes a few hours at AED 200 an hour. Reviewing calls with speech analytics starts at AED 1,000 a month.
+MakeBiz Technologies · 21 December 2026 · 5 min read
+## Start with the line, not the software
+Most recording tools will happily connect to any SIP number. The UAE regulator is stricter. TDRA policy lets only licensed operators provide voice over IP on public networks, which in practice means du or e&. An operator may block an unlicensed service without warning, so a cheap foreign number is a poor choice for the line your clients call.
+Before comparing software, find out whose name is on the operator contract and whether you have a SIP trunk or only desk phones. Our telephony checklist covers the rest.
+## Three ways to record calls in Bitrix24
+| Setup | Fits | Where the recording lands
+| Your PBX through the SIP connector | Office teams that call from a browser, app or SIP phone | On the client record
+| PBX through a Market app | Call centres that keep routing on the PBX side | Sent to the client record by the app
+| A number rented in Bitrix24 | Separate business lines and markets outside the UAE | On the client record
+Not every country’s numbers can be rented, and some need documents. Check that before you plan around the third option. Connection details are on the Bitrix24 telephony page.
+## Calls from personal mobiles are the real gap
+A company can buy a good recording system and still miss half of its conversations, because reps dial from their own phones. Software does not fix that. A rule does: clients are called only through the company line, from the app or a SIP phone.
+Make the rule easy to follow. If calling from the deal takes one click and calling from a mobile means typing the number, most reps will pick the click.
+### We will connect call recording to your Bitrix24
+A du or e& line, PBX, recording notice, access rights and testing. AED 200 an hour, estimate before we start
+Discuss telephony
+## Tell the client before you record
+Recording a conversation without consent is an offence under Article 431 of Federal Decree-Law No. 31 of 2021. Inbound calls need a greeting that mentions recording. Outbound calls need it in the first line of the script. Wording, storage and access rules are in a separate guide to recording consent . Have your lawyer approve the final text.
+## The budget is setup, licence and minutes
+| Item | Price | Note
+| Bitrix24 CRM setup, telephony included | from AED 10,000 | one-off
+| Telephony in an existing portal | AED 200 an hour | usually a few hours
+| Bitrix24 cloud, up to 50 users | AED 364 a month | Standard plan billed annually, bitrix24.ae price as of 23 October 2026
+| Speech analytics, 5,000 minutes | AED 1,000 a month | about 83 hours of calls
+| Speech analytics, 10,000 minutes | AED 1,700 a month |
+| Calls and lines | operator’s rates | paid directly to du or e&
+Our prices exclude VAT and licences. The full list is on the pricing page .
+## Illustrative example: a distributor with ten reps
+Picture a Dubai distributor with ten sales reps and Bitrix24 already in use. It has a cloud PBX and no recording notice. Suppose the work takes six hours: connecting the PBX, recording the greeting, setting access rights and testing. That is AED 1,200. If the team talks for about 4,000 minutes a month, the AED 1,000 analytics plan covers it. The first month comes to AED 2,200 plus operator charges.
+## Five test calls before you accept the work
+- Call in from an unknown number: a lead appears with the recording attached
+- Call in from a known client: the call reaches that client’s manager
+- Miss a call on purpose: a task with a deadline appears
+- Log in as a rep: other reps’ recordings are not visible
+- Call after hours: the greeting plays and a task waits for the morning
+Ask for this test on a screen share. It takes half an hour and shows more than any feature list. Once recordings land where they should, move on to sales call analysis .
+## Questions and answers
+**Can I record calls made from a mobile phone?**
+Yes, when the call goes through the company line in the Bitrix24 app. We advise against recording calls on personal numbers.
+**Do I need a new PBX?**
+Not always. A cloud or office PBX that supports SIP can usually stay.
+**Can I use a foreign number to save money?**
+Technically it may work, but an operator can block unlicensed VoIP at any time. Use a du or e& line for the number clients know.
+**Can WhatsApp calls be recorded the same way?**
+No. Voice calls in messengers are often unavailable in the UAE. Keep WhatsApp for chats and the company line for calls.
+**Do I need speech analytics from day one?**
+No. Get clean recordings on the right records first. Add analytics when nobody has time to listen to them.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/ai-document-processing-procurement
+Title: AI document processing for procurement | MakeBiz
+
+Journal · Documents
+# AI document processing for procurement: from request to payment
+One purchase passes through six documents, and someone retypes numbers at every step. A short delivery that nobody noticed turns into an overpaid invoice. Here is which documents to hand to AI and where to keep a person.
+AI document processing in procurement reads quotes, purchase orders, delivery notes and invoices, moves line items into the CRM and matches the documents of one purchase: ordered, received, billed. People handle the mismatches and approve payment. Start with quotes and invoices from three to five regular suppliers. At MakeBiz Technologies a procurement agent costs AED 5,000 one-off plus AED 500 a month for support.
+MakeBiz Technologies · 21 December 2026 · 5 min read
+## One purchase means six documents
+| Document | What to extract | What to check it against | What a person does
+| Internal request | Items, quantity, date needed | Stock, department limit | Approves the purchase
+| Supplier quote | Unit price, lead time, payment terms, validity | Other quotes | Chooses the supplier
+| Purchase order | Number, items, price, delivery address | The chosen quote | Signs it
+| Delivery note | What arrived and how much | The purchase order | Accepts the goods
+| Invoice | TRN, number, date, items, VAT, total | Order and delivery note | Approves payment
+| Payment confirmation | Amount, date, invoice number | The invoice | Nothing, if it matches
+Companies usually automate the invoice first because it is the most visible. Mistakes are cheaper to fix earlier, on the quote and the delivery note.
+## The real value is in matching three documents
+Reading an invoice is not enough. The question is whether you owe the money. That takes a line-by-line comparison of the order, the delivery note and the invoice.
+| Item | Ordered | Received | Billed | What the system does
+| Cartridges | 100 at AED 40 | 100 | 100 at AED 40 | Passes it
+| Paper, boxes | 50 at AED 85 | 46 | 50 at AED 85 | Stops it: four boxes missing, AED 340
+| Folders | 200 at AED 6 | 200 | 200 at AED 6.50 | Stops it: price above the order, AED 100
+In this illustrative case the invoice is AED 440 too high before VAT. The amounts are small, but lines like these slip through unnoticed when nobody compares the documents and accounting sees only the total.
+## Which documents to hand over first
+- Quotes. There are many, the formats differ, and a mistake costs nothing yet
+- Invoices from regular suppliers. The format repeats and the result is easy to check
+- Delivery notes. Often photos with handwritten marks, so leave them until the first two work
+- Contracts. AI finds dates and penalties, but a lawyer should read them
+How to compare the quotes themselves and set the weights is covered in our guide to comparing supplier quotes .
+### We will test AI on your documents
+Send 10 to 15 quotes and invoices without confidential data. In a demo we will show what the agent read and where it stopped
+Book a demo
+## Where AI gets it wrong
+- Faint scans, photos taken at an angle, a stamp over the total
+- Handwritten corrections on a delivery note
+- One product under different names, such as A4 80 gsm and copy paper
+- Units: box, pack, piece
+- Bilingual documents where the English and Arabic parts disagree
+Product names and units are not a recognition problem. They need a reference list: your products with the names each supplier uses. You build it once and extend it as you go. What recognition itself can do is explained in the guide to AI invoice and document recognition .
+## Rules that keep people in control
+- The system shows every mismatch and never corrects it on its own
+- A person always checks new suppliers and new bank details, by calling a known number
+- Amounts above the limit go for approval even when everything matches
+- Every figure links back to the document it came from
+- Once a month someone checks 20 random documents by hand
+The second rule matters most. A fake email saying that bank details have changed looks like any other document, and recognition will read it perfectly.
+## What it costs and how much time it saves
+The MakeBiz Technologies procurement agent costs AED 5,000 one-off plus AED 500 a month for support. It sends requests, reminds suppliers and consolidates quotes. Matching against stock or accounting is priced separately: integration with Zoho Books, QuickBooks, Odoo or 1C starts at AED 10,000. Model usage depends on page volume, and we quote it before you sign.
+Take an illustrative 300 documents a month at 6 minutes of manual entry each: that is 30 hours. If the agent leaves one in five to a person, manual work drops to 6 hours. Use your own numbers, and if the total is under ten hours a month, automation can wait. See what the agent does on the procurement agent page.
+## Questions and answers
+**Which procurement documents can AI process?**
+Quotes, purchase orders, delivery notes, invoices and payment confirmations as PDF, Excel, email or photo. With contracts AI helps find dates and terms, while the decision stays with a lawyer.
+**What is three-way matching?**
+A line-by-line comparison of the purchase order, the delivery note and the invoice: ordered, received, billed. You pay only for what matches.
+**Can AI read documents in Arabic?**
+Yes, but quality depends on the scan and the template. Test it on your own documents, not on the vendor’s sample.
+**Can AI pay invoices on its own?**
+We do not set it up that way. The agent prepares the payment and shows mismatches, and a person approves it.
+**Where should we start?**
+With quotes and invoices from three to five regular suppliers. The format repeats, and within a couple of weeks you see how many documents pass without edits.
 
 ---
 

@@ -1,0 +1,114 @@
+{
+ "slug": "sales-analytics-software",
+ "date": "2026-12-21",
+ "rubric_ru": "Аналитика",
+ "rubric_en": "Analytics",
+ "ru": {
+  "title": "Программа для аналитики продаж: как выбрать | MakeBiz",
+  "desc": "Программа для аналитики продаж: четыре типа, какой подходит отделу на 3, 10 и 30 человек, список проверок на пробном периоде и цены в AED.",
+  "h1": "Программа для аналитики продаж: как выбрать под свой отдел",
+  "crumb": "Программа для аналитики продаж",
+  "lead": "Руководитель покупает BI, получает сорок графиков и через месяц снова просит менеджера прислать таблицу. Дело не в программе: выбирали по списку функций, а не по вопросам. Разбираем четыре типа и как проверить выбор за две недели.",
+  "answer": "Программу для аналитики продаж выбирают по вопросам, на которые нужно отвечать каждую неделю. Отделу до пяти человек обычно хватает отчётов внутри CRM. С пяти-десяти менеджеров нужен BI-кабинет поверх CRM, а если решают звонки, добавляют речевую аналитику. BI-кабинет MakeBiz для Битрикс24 стоит 300, 700 или 1 000 AED в месяц, первые 14 дней бесплатно.",
+  "body": "<h2>Сначала вопросы, потом программа</h2>\n<p>Запишите пять вопросов, которые вы задаёте отделу каждую неделю. Например: успеваем ли по плану, какие сделки стоят, откуда приходят деньги, кто не перезвонил, почему отказали. Программа хороша, если отвечает на них без выгрузок. Всё остальное в ней украшение.</p>\n<h2>Четыре типа программ</h2>\n<table><thead><tr><th>Тип</th><th>На что отвечает</th><th>Чего не покажет</th><th>Кому подходит</th></tr></thead><tbody>\n<tr><td><b>Отчёты внутри CRM</b></td><td>Сколько сделок, на каких стадиях, кто сколько продал</td><td>Прошлые периоды рядом, рекламу, учёт</td><td>До 5 менеджеров</td></tr>\n<tr><td><b>Таблица</b></td><td>Всё, что вы посчитаете сами</td><td>Сегодняшний день: данные стареют сразу</td><td>Разовый расчёт</td></tr>\n<tr><td><b>BI-кабинет поверх CRM</b></td><td>План и темп, застрявшие сделки, источники, клиенты по классам</td><td>Что именно сказали клиенту</td><td>От 5 менеджеров</td></tr>\n<tr><td><b>Речевая аналитика</b></td><td>Как ведут разговор, где теряют клиента, частые возражения</td><td>Деньги и план</td><td>Отделам, где продают по телефону</td></tr>\n</tbody></table>\n<p>Типы дополняют друг друга. Чаще всего берут CRM и BI, а речевую аналитику добавляют, когда понятно, что проблема в разговорах, а не в числе заявок.</p>\n<h2>Что нужно отделу на 3, 10 и 30 человек</h2>\n<table><thead><tr><th>Отдел</th><th>С чего начать</th><th>Цена программы</th></tr></thead><tbody>\n<tr><td><b>3 менеджера</b></td><td>Отчёты CRM и один экран раз в неделю</td><td>Входит в лицензию CRM, набор отчётов зависит от тарифа</td></tr>\n<tr><td><b>10 менеджеров</b></td><td>BI, тариф Standard: люди, застрявшие сделки, прогноз, ABC</td><td>700 AED в месяц</td></tr>\n<tr><td><b>30 менеджеров</b></td><td>BI, тариф Pro: реклама до оплаты, планы, доступ без ограничения по числу людей</td><td>1 000 AED в месяц</td></tr>\n</tbody></table>\n<p class=\"note\">Цены BI-кабинета MakeBiz без НДС действуют до 31 декабря 2026. Тариф Basic за 300 AED рассчитан на трёх пользователей. При оплате за полгода скидка 10%, за год 20%.</p>\n<!--cta-->\n<h2>Семь проверок за пробный период</h2>\n<ol>\n<li>Сверьте выручку за прошлый месяц с учётом. Расхождение должно иметь объяснение</li>\n<li>Найдите в отчёте одну конкретную сделку и дойдите от графика до карточки</li>\n<li>Проверьте, когда данные обновились в последний раз</li>\n<li>Откройте под менеджером: видит ли он чужие сделки</li>\n<li>Посмотрите на телефоне</li>\n<li>Задайте свой вопрос из первого списка и засеките время</li>\n<li>Узнайте, как забрать данные, если вы откажетесь</li>\n</ol>\n<p>Если первая проверка не прошла, остальные не важны. Отдел перестанет верить цифрам после первой же ошибки, и вернуть доверие будет дороже подписки.</p>\n<h2>Программа не исправит плохие данные</h2>\n<p>Половина полей пустая, один клиент записан трижды, сделки закрывают задним числом. Любая программа честно покажет это в красивом виде. Поэтому до покупки проверьте три вещи: у сделок есть сумма и дата, у отказов есть причина, у клиента одна карточка. Как навести порядок, описано в гайде <a href=\"/journal/bitrix24-crm-analytics\">о том, почему отчёты CRM врут</a>.</p>\n<h2>Условный пример: торговая компания с десятью менеджерами</h2>\n<p>Каждую пятницу помощник руководителя тратит четыре часа на сводную таблицу. За месяц это около 17 часов. Тариф Standard стоит 700 AED в месяц, то есть три с половиной часа по ставке 200 AED. Даже если время помощника стоит втрое дешевле нашего, 17 часов обходятся дороже подписки. Но главная выгода не в этом: застрявшую сделку видно во вторник, а не в пятницу.</p>\n<h2>Чего не стоит покупать</h2>\n<ul>\n<li>Универсальную BI-платформу без человека, который будет её настраивать</li>\n<li>Программу, где для каждого нового отчёта нужен подрядчик</li>\n<li>Второй инструмент, пока не пользуетесь первым</li>\n<li>Обещание «ИИ сам найдёт точки роста» без показа на ваших данных</li>\n</ul>\n<p>Что входит в кабинет, показано на странице <a href=\"/bi-analitika\">BI-аналитики</a>, а какие цифры смотреть собственнику раз в неделю, в гайде <a href=\"/journal/owner-dashboard-weekly-metrics\">о дашборде владельца</a>.</p>",
+  "mid": [
+   "Проверьте BI на своих данных",
+   "Подключим ваш Битрикс24 к полному тарифу Pro на 14 дней бесплатно. Сверите цифры и решите",
+   "Подключить на 14 дней"
+  ],
+  "faq": [
+   [
+    "Какая программа для аналитики продаж подойдёт небольшой компании?",
+    "До пяти менеджеров обычно хватает отчётов внутри CRM. Когда нужно сравнивать периоды, источники и людей на одном экране, подключают BI-кабинет."
+   ],
+   [
+    "Сколько стоит программа для аналитики продаж?",
+    "BI-кабинет MakeBiz стоит 300 AED в месяц на трёх пользователей, 700 AED на десять и 1 000 AED без ограничения. Первые 14 дней бесплатно."
+   ],
+   [
+    "Чем BI отличается от отчётов CRM?",
+    "Отчёт CRM показывает, что в ней записано сейчас. BI хранит историю, сводит несколько источников и показывает темп и отклонение от плана."
+   ],
+   [
+    "Нужен ли аналитик в штате?",
+    "Для готового кабинета нет. Нужен человек, который раз в неделю смотрит цифры и решает, что делать. Для универсальной BI-платформы аналитик понадобится."
+   ],
+   [
+    "Можно ли подключить рекламу и учёт?",
+    "Да. В тарифе Pro сквозная аналитика идёт по UTM-меткам из CRM, а рекламные кабинеты и учётные системы подключаются по запросу за отдельную плату."
+   ]
+  ],
+  "cta": [
+   "Подберём аналитику под ваш отдел",
+   "Напишите пять вопросов, на которые вам нужны ответы каждую неделю. Скажем, хватит ли CRM или нужен BI"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-crm-analytics",
+    "Почему отчёты CRM врут и как это исправить"
+   ],
+   [
+    "/journal/bi-implementation",
+    "Внедрение BI: этапы, сроки и роли"
+   ],
+   [
+    "/journal/owner-dashboard-weekly-metrics",
+    "Дашборд владельца: что смотреть каждую неделю"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Sales analytics software: how to choose | MakeBiz",
+  "desc": "Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.",
+  "h1": "Sales analytics software: how to choose one for your team",
+  "crumb": "Sales analytics software",
+  "lead": "A manager buys BI, gets forty charts and a month later is asking a rep for a spreadsheet again. The software is rarely to blame: it was picked by feature list, not by the questions it has to answer. Here are the four types and how to test your choice in two weeks.",
+  "answer": "Choose sales analytics software by the questions you need answered every week. A team of up to five usually manages with the reports inside its CRM. From five to ten reps you need a BI dashboard on top of the CRM, and if deals are won on the phone, add speech analytics. MakeBiz BI for Bitrix24 costs AED 300, 700 or 1,000 a month, with the first 14 days free.",
+  "body": "<h2>Questions first, software second</h2>\n<p>Write down five questions you ask your team every week. Are we on pace, which deals are stuck, where does the money come from, who has not been called back, why did we lose. Software is good if it answers them without exports. The rest is decoration.</p>\n<h2>Four types of sales analytics software</h2>\n<table><thead><tr><th>Type</th><th>What it answers</th><th>What it will not show</th><th>Fits</th></tr></thead><tbody>\n<tr><td><b>Reports inside the CRM</b></td><td>How many deals, at which stages, who sold what</td><td>Past periods side by side, ads, accounting</td><td>Up to 5 reps</td></tr>\n<tr><td><b>Spreadsheet</b></td><td>Anything you calculate yourself</td><td>Today: the data is out of date at once</td><td>A one-off calculation</td></tr>\n<tr><td><b>BI dashboard on top of the CRM</b></td><td>Plan and pace, stuck deals, sources, client classes</td><td>What was actually said to the client</td><td>5 reps and more</td></tr>\n<tr><td><b>Speech analytics</b></td><td>How calls are handled, where clients are lost, common objections</td><td>Money and targets</td><td>Teams that sell by phone</td></tr>\n</tbody></table>\n<p>The types work together. Most teams start with CRM and BI, then add speech analytics once it is clear the problem lies in conversations and not in the number of leads.</p>\n<h2>What a team of 3, 10 or 30 needs</h2>\n<table><thead><tr><th>Team</th><th>Where to start</th><th>Software cost</th></tr></thead><tbody>\n<tr><td><b>3 reps</b></td><td>CRM reports and one screen a week</td><td>Included in the CRM licence; the set of reports depends on the plan</td></tr>\n<tr><td><b>10 reps</b></td><td>BI Standard: people, stuck deals, forecast, ABC analysis</td><td>AED 700 a month</td></tr>\n<tr><td><b>30 reps</b></td><td>BI Pro: ads to payment, sales plans, unlimited users</td><td>AED 1,000 a month</td></tr>\n</tbody></table>\n<p class=\"note\">MakeBiz BI prices exclude VAT and are valid until 31 December 2026. The Basic plan at AED 300 is for three users. Paying for six months saves 10%, for a year 20%.</p>\n<!--cta-->\n<h2>Seven checks to run during the trial</h2>\n<ol>\n<li>Compare last month’s revenue with accounting. Any difference must have an explanation</li>\n<li>Find one specific deal in a report and drill down from the chart to the record</li>\n<li>Check when the data was last updated</li>\n<li>Log in as a rep: can they see other people’s deals</li>\n<li>Open it on your phone</li>\n<li>Ask one of your five questions and time the answer</li>\n<li>Find out how to take your data with you if you leave</li>\n</ol>\n<p>If the first check fails, the others do not matter. The team stops trusting the numbers after the first error, and winning that trust back costs more than the subscription.</p>\n<h2>Software will not fix bad data</h2>\n<p>Half the fields are empty, one client is recorded three times, deals are closed after the fact. Any tool will show this faithfully in attractive charts. Before you buy, check three things: deals have an amount and a date, lost deals have a reason, and each client has one record. How to clean this up is covered in our guide to <a href=\"/journal/bitrix24-crm-analytics\">why CRM reports lie</a>.</p>\n<h2>Illustrative example: a trading company with ten reps</h2>\n<p>Every Friday an assistant spends four hours on a summary spreadsheet, about 17 hours a month. The Standard plan costs AED 700 a month, which equals three and a half hours at our AED 200 rate. Even if the assistant’s time costs a third of ours, 17 hours cost more than the subscription. The bigger gain is elsewhere: a stuck deal shows up on Tuesday, not on Friday.</p>\n<h2>What not to buy</h2>\n<ul>\n<li>A general BI platform with nobody to configure it</li>\n<li>A tool where every new report needs a contractor</li>\n<li>A second tool while the first one sits unused</li>\n<li>A promise that AI will find growth points on its own, without a demo on your data</li>\n</ul>\n<p>The dashboard is shown on the <a href=\"/bi-analitika\">BI analytics</a> page, and the numbers an owner should see weekly are in the guide to the <a href=\"/journal/owner-dashboard-weekly-metrics\">owner dashboard</a>.</p>",
+  "mid": [
+   "Test BI on your own data",
+   "We will connect your Bitrix24 to the full Pro plan free for 14 days. Check the numbers, then decide",
+   "Start the 14 days"
+  ],
+  "faq": [
+   [
+    "Which sales analytics software suits a small company?",
+    "Up to five reps can usually rely on the reports inside the CRM. When you need to compare periods, sources and people on one screen, add a BI dashboard."
+   ],
+   [
+    "How much does sales analytics software cost?",
+    "MakeBiz BI costs AED 300 a month for three users, AED 700 for ten and AED 1,000 for unlimited users. The first 14 days are free."
+   ],
+   [
+    "How is BI different from CRM reports?",
+    "A CRM report shows what is recorded in the CRM now. BI keeps history, combines several sources and shows pace and deviation from plan."
+   ],
+   [
+    "Do we need an analyst on staff?",
+    "Not for a ready-made dashboard. You need someone who looks at the numbers weekly and decides what to do. A general BI platform does require an analyst."
+   ],
+   [
+    "Can ads and accounting be connected?",
+    "Yes. The Pro plan covers end-to-end analytics by CRM UTM tags; ad accounts and accounting systems are connected on request for an extra fee."
+   ]
+  ],
+  "cta": [
+   "Find the right analytics for your team",
+   "Send us the five questions you need answered every week. We will tell you whether your CRM is enough or you need BI"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-crm-analytics",
+    "Why CRM reports lie and how to fix them"
+   ],
+   [
+    "/journal/bi-implementation",
+    "BI implementation: stages, timeline and roles"
+   ],
+   [
+    "/journal/owner-dashboard-weekly-metrics",
+    "Owner dashboard: what to track every week"
+   ]
+  ]
+ }
+}
