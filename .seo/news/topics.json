@@ -343,6 +343,16 @@
    "used_slug": "bitrix24-vibe-plus-ceny-posle-akcii",
    "used_date": "2026-12-17",
    "note": "Повод: стартовая акция Vibe+ действовала по 10.12.2026 (bitrix24.ae/promo/sales/vibe-plus-sale-2026, helpdesk.bitrix24.com/open/26057571), после неё на bitrix24.ae/prices и bitrix24.com/prices впервые видна обычная годовая цена: Basic Vibe+ 69 USD, Standard Vibe+ 144 USD, Professional Vibe+ 289 USD в месяц при оплате за год (было 59, 120, 240; год 705, 1 433, 2 873 USD). Сверено 17.12.2026 по копии от 16.12.2026. Курс 3,6725. Взята вне очереди как свежий повод, portal-handover-docs остаётся первой в плане"
+  },
+  {
+   "key": "bitrix24-unity-cowork",
+   "cat": "ai",
+   "status": "used",
+   "angle": "Релиз Битрикс24 Unity (декабрь 2026): сколько стоит агент Cowork за сотрудника в AED",
+   "query": "битрикс24 cowork цена",
+   "note": "Вне очереди: свежий повод. Цены мест из документации vibecode.bitrix24.com от 19.07.2026, сверено 21.12.2026",
+   "used_slug": "bitrix24-unity-agent-cowork-cena",
+   "used_date": "2026-12-21"
   }
  ],
  "skips": [
