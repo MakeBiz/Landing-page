@@ -4130,9 +4130,12 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 42 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+The MakeBiz Technologies journal has 44 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
 Analytics Bitrix24 AI agents Calls Documents Messaging Automation Training Real estate Licences
 ## Analytics
+### Quarterly sales plan in CRM: how to split it by month and by rep
+How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
+22 December 2026 · 9 min
 ### Sales analytics software: how to choose one for your team
 Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
 21 December 2026 · 5 min
@@ -4155,6 +4158,9 @@ Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. 
 BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
 11 November 2026 · 7 min
 ## Bitrix24
+### Duplicate contacts in CRM: how to find and merge them in Bitrix24
+Duplicates in Bitrix24: where they come from in the UAE, how search by phone, email and name works and when records merge on their own. Clean-up AED 200/hour.
+22 December 2026 · 9 min
 ### CRM implementation cost in Dubai: three first-year budgets
 CRM implementation cost in Dubai: three first-year budgets for 8, 25 and 80 people, what AED 10,000 covers and the costs most estimates leave out.
 21 December 2026 · 5 min
@@ -4268,6 +4274,138 @@ Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documen
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/quarterly-sales-plan-crm
+Title: Quarterly sales plan in CRM: by month and by rep | MakeBiz
+
+Journal · Analytics
+# Quarterly sales plan in CRM: how to split it by month and by rep
+A quarterly plan is often handed down as one number and divided equally between reps. Six weeks later it turns out one month was always going to be weak, and the new hire cannot match a seasoned seller. Here is how to build a plan your team can hit and you can check in the CRM.
+A quarterly sales plan in CRM is set as one company figure in AED, split across three months by last year shares and across reps by their client base and experience, not equally. In Bitrix24 a plan can be set for a month, quarter, half-year or year, by revenue or by number of deals, per employee or per pipeline. In the first quarter of 2027 Ramadan falls in February and March in the UAE, so plan those months on your own February and March 2026 data.
+MakeBiz Technologies · 22 December 2026 · 9 min read
+## The plan starts with a target and is checked against the pipeline
+The quarterly figure usually comes from the owner: the revenue the business needs. Before you hand it out to reps, check it against the CRM. Open deals with a close date in the quarter, multiplied by the probability of their stage, show how much the pipeline will bring without any new clients. The gap between the target and that sum is the real job for the quarter: that is how much new business the team has to find.
+How to calculate stage probability from history rather than by gut feel is covered in our guide on sales forecasting from CRM data . Plan and forecast sit side by side: the plan is a promise, the forecast is what the pipeline shows today.
+Count progress against the plan by payments received, not by deals marked won. If some deals are in another currency, agree in advance how they convert to AED, or the plan and the CRM report will drift apart. We covered this in our news piece on AED and USD in one Bitrix24 .
+## Split the quarter by month using last year shares
+Dividing a quarter into three equal parts is the easiest option and the worst one, because months are almost never equal. A better way is to pull payments for the same quarter last year from the CRM and work out the share each month brought in. With less than a year of history, split by working days and adjust for what you know about your clients.
+| Month | Last year share | Plan, AED | What to allow for in 2027
+| January | 38% | 570,000 | First week after the New Year break, December deals turn into payments
+| February | 30% | 450,000 | Ramadan expected from around 8 February, private sector days usually 2 hours shorter
+| March | 32% | 480,000 | End of Ramadan and Eid Al Fitr expected around 9 to 10 March, then quarter close
+| Quarter | 100% | 1,500,000 | The months add up to the target
+Shares and amounts are illustrative. Ramadan 2027 dates are a forecast by the International Astronomical Center in Abu Dhabi, and the exact dates are announced after the moon sighting. The Ministry of Human Resources and Emiratisation (MOHRE) announces a 2 hour cut in private sector working hours for Ramadan every year; in 2026 the announcement was published on mohre.gov.ae on 12 February. Checked on 22 December 2026.
+Do not guess about Ramadan. For some businesses it is a slow month, for others, such as food and gifts, it is the peak. So base the decision on your own numbers: in 2026 Ramadan also fell in February and March, and those months are already in your CRM. The difference in 2027 is that the fast starts about 10 days earlier, so part of its effect moves from March into February.
+## Split it between reps by client base and experience
+An equal split only works when every rep works under the same conditions. That is rarely the case: one has a base of regular clients, another handles only new leads, a third joined a month ago. A split that works:
+- Regular clients. Expected repeat sales, based on history, stay with the rep who manages the client
+- New clients. The rest of the plan is split by the number of leads each rep receives and by their conversion last quarter
+- New hires. A reduced plan for the first month, with the share set by the manager from past hires
+- A buffer. The rep plans add up to slightly more than the company plan, so one holiday or sick leave does not sink the quarter
+How to get a new hire working in the CRM quickly is described in our guide on the first two weeks of a new rep .
+## In Bitrix24 the sales plan lives in CRM analytics
+You do not need a separate Excel file for the plan. According to the Bitrix24 help centre, the plan is set up like this:
+- CRM, the analytics section, the Sales funnel report, the Sales plan tab
+- The Configure sales target button and a period: month, quarter, half-year or year
+- What to track: total sales or the number of deals
+- How to view it: by employee, by pipeline or for the whole company
+- Targets for each rep, with the rest added through Add more
+Who can see and change the plan is set in CRM access permissions through employee roles. The help centre does not say which deals count towards progress, so after setup move a test deal to a won stage and see how the percentage changes. Availability depends on your plan: in the bitrix24.ae plan table, analytics and reporting tools are listed from Professional upwards, and the comparison is on our Bitrix24 licences page.
+### We will set up the sales plan in your Bitrix24
+A quarterly plan by month and by rep, access permissions and a weekly coverage report. AED 200 an hour, with the scope agreed before we start
+Set up my plan
+## Review progress every week through pipeline coverage
+A quarter has 13 weeks, and waiting for the end of the month to learn you are behind is too late. Once a week the manager looks at three numbers: how much has been paid since the quarter began, how much is left to plan, and how much weighted pipeline has a close date before the quarter ends. If the weighted pipeline is smaller than the gap, existing deals will not be enough, and the time to act is now, not in the last week of March.
+A handy weekly view for the owner is described in our guide on the owner dashboard . If you want plan, forecast and actuals on one screen without exports, sales plans are part of the Pro plan in MakeBiz BI analytics , with the first 14 days free.
+## Back the revenue plan with an activity plan
+A figure in AED tells the team where to arrive, but not what to do on Monday. So the quarterly plan is turned into pipeline activity: how many won deals you need at your average deal size, how many quotes at your quote to payment conversion, how many meetings or calls per quote. The figures come from the CRM for last quarter.
+When a rep falls behind, the activity plan shows why: either too few quotes go out, or enough go out but they do not close. In the second case look at loss reasons, as in our guide on deal loss reasons .
+## An illustrative example: AED 1,500,000 for the first quarter
+A fictional distribution company in Dubai with four reps, numbers made up for the calculation. The quarterly plan of AED 1,500,000 is split by month as in the table above. Between reps: AED 450,000 each for the two seasoned sellers, AED 400,000 for the rep with six months in the job, AED 250,000 for the new hire. Together that is AED 1,550,000, a buffer of AED 50,000 for a holiday or a lost deal.
+The average deal is AED 30,000, so the plan needs 50 paid deals. At 25% conversion from quote to payment that is 200 quotes in the quarter, about 15 a week for the whole team. That is the number the manager checks in the CRM every Friday.
+If setting up the plan in Bitrix24, the counting rules and the weekly report takes, say, 4 hours, at AED 200 an hour that is AED 800. Prices for our work are on our pricing in AED page, and if your CRM data is still patchy, start with a free portal review, described on our Bitrix24 audit page.
+## Questions and answers
+**How do I split a quarterly sales plan by month?**
+Pull payments for the same quarter last year from the CRM and work out the share of each month. With no history, split by working days and adjust for holidays and the season of your clients.
+**How do I set up a sales plan in Bitrix24?**
+In CRM analytics open the Sales funnel report, go to the Sales plan tab and click Configure sales target. Choose the period, revenue or number of deals, and set targets per employee or per pipeline. Availability depends on your plan.
+**How should a 2027 sales plan allow for Ramadan?**
+Ramadan is forecast to start around 8 February 2027 and end in early March, with exact dates announced after the moon sighting. Use your own sales for February and March 2026 as a guide, since Ramadan fell in those months as well.
+**Should the plan be split equally between reps?**
+Only if they work under the same conditions. Usually the plan is split by the base of regular clients, the flow of new leads and experience, and a new hire gets a reduced plan for the first month.
+**What is the difference between a sales plan and a forecast?**
+The plan is the target the company sets for a period. The forecast shows how much the current pipeline will bring, weighted by stage probability. Comparing them every week shows the gap in time to act.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/crm-duplicate-contacts-merge
+Title: Duplicate contacts in CRM: how to find and merge | MakeBiz
+
+Journal · Bitrix24
+# Duplicate contacts in CRM: how to find and merge them in Bitrix24
+One client in three records means three reps, three chat histories and a report with more clients than you really have. Here is where duplicates come from and how to clean the database so they stay away.
+Bitrix24 finds duplicates by phone, email and name: by default the check runs once a day, and records whose fields all match and share one responsible person merge on their own. A typical source of duplicates in the UAE is one number saved in three formats (+971, 05 and 00971) and names spelt in different ways, so the clean-up starts with a single phone format. At MakeBiz Technologies a one-off clean-up in a running portal costs AED 200 an hour.
+MakeBiz Technologies · 22 December 2026 · 9 min read
+## Duplicates come in through six doors
+Nobody creates a duplicate on purpose. A client messages you on WhatsApp, a week later fills in a form on your website with an email address, then calls from an office number. Each channel opens its own record, and six months on one person has three records.
+| Source | What the duplicate looks like | What to set up
+| Different number formats | +971 50 123 4567, 050 123 4567 and 00971501234567 for one client | One format with the country code for every channel and every import
+| WhatsApp and website forms | A contact from chat with a phone and a contact from a form with only an email | Phone as a required form field, client check in the open channel
+| Import from Excel or an old CRM | The file lands on top of clients you already have | Check the file before upload, upload in batches
+| Names spelt differently | Mohammed, Muhammad and the same name in Cyrillic | Match on phone and email, not on name
+| Company names | ABC Trading LLC and ABC Trading L.L.C. | One spelling and a separate field for the licence number or TRN
+| Manual entry | A rep could not find the client and created a new one | Rule: search by number first, create second
+Examples are illustrative. Bitrix24 features in this guide were checked against the vendor help centre (Automatic duplicate merging in CRM and Merge duplicates in CRM, updated 13 November 2026) and the bitrix24.ae plan table on 22 December 2026.
+Be careful with similar names. A free zone company and a mainland company under one brand are two legal entities with different licences, and they should not be merged. We covered how to run both in one portal in our news piece on free zone and mainland .
+## Bitrix24 matches duplicates on phone, email and name
+Duplicate search works for leads, contacts and companies, and each type is set up separately. According to the help centre, these fields can be checked:
+- leads: full name, company name, phone, email
+- contacts: full name, phone, email
+- companies: company name, phone, email
+You pick the fields in the section settings: the gear icon, Duplicate control, then Start scan. By default the CRM looks for duplicates once a day, and you can change the frequency or switch the search off with Never. An administrator can run the check, and so can staff with permission to edit and delete records. The feature depends on your plan, so check yours on our Bitrix24 licences page before you start.
+A tip from our projects: match on phone and email, and use the name only together with them. The same name is written in Latin script, in Cyrillic and in several transliterations, so a name search finds false pairs. The help centre does not say how numbers in different formats are compared, so we test this on two sample records before any bulk clean-up.
+## Only exact matches merge on their own
+Automatic merging needs three conditions: every field value matches, the records have the same responsible person, and leads sit at the same Kanban stage. If even one field differs, the CRM does not merge them and suggests a manual merge instead.
+When records merge automatically, the one created first stays and the others are deleted. Deleted records show in the History tab and can be restored from the CRM Recycle Bin. If two similar records are in fact different people, click Not a duplicate: the system stops suggesting the merge, although another user can still merge them by hand.
+## In a manual merge the deals decide which record stays
+You can merge leads, deals, contacts, companies, invoices, estimates and smart process items by hand. You need permission to edit and delete them. Select the records in the list, choose Merge, then mark the main record and decide which fields to bring over from the others. Phones, emails and addresses can all be kept, because these fields hold several values.
+We pick the main record by three rules:
+- Where the open deal is. The record a rep is working on right now stays with that rep
+- Who is responsible. If the records belong to different reps, agree whose client it is first, or the argument moves to the team chat
+- Where the data is fuller. Company details, TRN and delivery address must end up in the main record
+The help centre does not describe undoing a merge, so export contacts and companies to a file before a bulk clean-up.
+### We will clean up the client database in your Bitrix24
+We bring numbers to one format, merge duplicates and close the doors they come through. AED 200 an hour, with the scope agreed after we look at your data
+Clean up my database
+## A database clean-up takes five steps
+- A format rule. Every phone with the country code: +971 and the number without the leading zero. The rule applies to forms, imports and reps
+- Normalise the numbers. Export the database, bring the numbers to one format and import them back. After that many hidden duplicates become exact matches
+- Search by phone, then by email. The most reliable matches first, everything else after
+- Review the doubtful pairs by hand. Different responsible reps, different legal entities, similar names
+- A daily check and an owner for the data. Duplicate search once a day and one person who reviews the suggestions every week
+If you are moving from Excel, amoCRM or Zoho, duplicates are easier to remove before the upload than after it. What is worth moving to a new system at all is covered in our news piece on switching CRM . For companies, a separate field for the trade licence number or TRN helps: matching on it is more reliable than matching on a name. According to the Bitrix24 REST API documentation, extra fields can be added to duplicate search, which is a job for a developer.
+## Duplicates stay away when the doors are closed
+A clean-up without rules at the entry points gives you the same mess three months later. So each channel gets a rule:
+- Website forms: phone is required. We explained how forms work in our guide on Bitrix24 CRM forms
+- WhatsApp and messengers: turn on the client check against the CRM database in the open channel settings, so a repeat message goes to the existing contact. Setup is described on our WhatsApp and messengers page
+- Imports: only through one responsible person and only after the file is checked for duplicates
+- Manual entry: only a manager or administrator can delete records, and the sales rules forbid creating a client without a search by number
+## An illustrative example: 3,000 contacts after an import
+A fictional trading company in Sharjah, with numbers made up for the calculation. Bitrix24 holds 3,000 contacts: some came from Excel, some from WhatsApp, some were typed in by reps. Numbers are saved in three formats, some clients have two or three records.
+The work follows the steps above: format rule and export, normalising numbers, search by phone and email, manual review of doubtful pairs, then form and open channel settings. Say it all takes 8 hours. At AED 200 an hour that is AED 1,600. If the company has a support package, the clean-up comes out of its hours: 5 hours for AED 1,250 a month or 10 hours for AED 2,300. Packages are described on our Bitrix24 support page, and all prices are on our pricing in AED page. In a new project from AED 10,000 we build the number format and duplicate checks in from day one.
+## Questions and answers
+**How do I find duplicate contacts in Bitrix24?**
+Open the contacts section, click the gear icon and choose Duplicate control. Select the fields to check, ideally phone and email, and run Start scan. By default the system also searches for duplicates once a day on its own.
+**Why did Bitrix24 not merge the duplicates automatically?**
+Only records where every field matches and the responsible person is the same merge on their own, and leads must also be at the same stage. If even one field differs, the system suggests a manual merge.
+**Which record stays after a merge?**
+In an automatic merge the record created first stays. In a manual merge you choose the main record and decide which fields to take from the others. Deleted records can be restored from the CRM Recycle Bin.
+**Should companies with similar names be merged?**
+Only if they are one legal entity. A free zone company and a mainland company under one brand are two different entities and stay separate. Match on the licence number or TRN, not on the name.
+**How much does a duplicate clean-up cost?**
+In a running portal the work is billed at AED 200 an hour, and the scope depends on the size of the database and the number of sources. With a support package the clean-up comes out of its hours, and packages start at AED 1,250 a month.
 
 ---
 

@@ -1,0 +1,114 @@
+{
+ "slug": "quarterly-sales-plan-crm",
+ "date": "2026-12-22",
+ "rubric_ru": "Аналитика",
+ "rubric_en": "Analytics",
+ "ru": {
+  "title": "План продаж на квартал в CRM: по месяцам и менеджерам | MakeBiz",
+  "desc": "Как разложить квартальный план продаж в AED по месяцам и менеджерам, учесть Рамадан 2027 и настроить план в Битрикс24. Пример на 1 500 000 AED.",
+  "h1": "План продаж на квартал в CRM: как разложить по месяцам и менеджерам",
+  "crumb": "План продаж на квартал",
+  "lead": "Квартальный план часто спускают одной цифрой и делят на число менеджеров поровну. Через шесть недель выясняется, что один месяц был заведомо слабым, а новичок не тянет сумму опытного продавца. Разбираем, как собрать план, который можно выполнить и проверить в CRM.",
+  "answer": "Квартальный план продаж в CRM задают суммой в AED на компанию, делят на три месяца по доле прошлого года и на менеджеров по их базе и стажу, а не поровну. В Битрикс24 план настраивается на месяц, квартал, полугодие или год, по сумме или по числу сделок, по сотрудникам или по воронкам. В первом квартале 2027 года на февраль и март в ОАЭ приходится Рамадан, поэтому эти месяцы планируют по своим данным за февраль и март 2026 года.",
+  "body": "<h2>План начинается с цели и сверяется с воронкой</h2>\n<p>Цифру квартала обычно задаёт собственник: выручка, которая нужна компании. До того как раздать её менеджерам, цель сверяют с CRM. Открытые сделки с датой закрытия в квартале, умноженные на вероятность стадии, показывают, сколько денег воронка даст без новых клиентов. Разница между целью и этой суммой и есть работа отдела на квартал: столько нужно найти новых сделок.</p>\n<p>Как считать вероятность стадий по истории, а не на глаз, мы разобрали в гайде <a href=\"/journal/sales-forecasting-crm\">о прогнозе продаж по данным CRM</a>. План и прогноз живут рядом: план это обещание, прогноз это то, что воронка показывает сегодня.</p>\n<p>Выполнение плана лучше считать по оплатам, а не по закрытым сделкам. Если часть сделок идёт в другой валюте, заранее договоритесь, как она пересчитывается в AED, иначе план и отчёт CRM разойдутся. Этот вопрос мы разбирали в новости <a href=\"/news/vyruchka-v-aed-i-usd-v-bitrix24\">про AED и USD в одном Битрикс24</a>.</p>\n<h2>По месяцам план делят по доле прошлого года</h2>\n<p>Разделить квартал на три равные части проще всего и хуже всего: месяцы почти никогда не равны. Надёжнее взять из CRM оплаты за тот же квартал прошлого года и посчитать, какую долю дал каждый месяц. Если истории меньше года, делите по числу рабочих дней и поправляйте на то, что знаете о своих клиентах.</p>\n<table><thead><tr><th>Месяц</th><th>Доля прошлого года</th><th>План, AED</th><th>Что учесть в 2027 году</th></tr></thead><tbody>\n<tr><td><b>Январь</b></td><td>38%</td><td>570 000</td><td>Первая неделя после новогодних праздников, декабрьские сделки доходят до оплаты</td></tr>\n<tr><td><b>Февраль</b></td><td>30%</td><td>450 000</td><td>Рамадан ожидается примерно с 8 февраля, рабочий день в частном секторе обычно короче на 2 часа</td></tr>\n<tr><td><b>Март</b></td><td>32%</td><td>480 000</td><td>Конец Рамадана и Ид аль-Фитр ожидаются около 9-10 марта, затем закрытие квартала</td></tr>\n<tr><td><b>Квартал</b></td><td>100%</td><td>1 500 000</td><td>Сумма месяцев равна цели</td></tr>\n</tbody></table>\n<p class=\"note\">Доли и суммы условные. Даты Рамадана 2027 года это прогноз Международного астрономического центра в Абу-Даби, точные даты объявляют после наблюдения луны. Сокращение рабочего дня в частном секторе на 2 часа в Рамадан Министерство человеческих ресурсов и эмиратизации (MOHRE) объявляет каждый год, в 2026 году объявление вышло 12 февраля на mohre.gov.ae. Сверено 22 декабря 2026 года.</p>\n<p>С Рамаданом важно не угадывать. Для одних компаний это спад, для других, например в продаже продуктов и подарков, наоборот пик. Поэтому решение принимают по своим цифрам: в 2026 году Рамадан тоже пришёлся на февраль и март, и эти месяцы уже есть в CRM. Отличие 2027 года в том, что пост начнётся примерно на 10 дней раньше, и часть его влияния сдвинется из марта в февраль.</p>\n<h2>Между менеджерами план делят по базе и стажу</h2>\n<p>Поровну план делят только там, где у менеджеров одинаковые условия. Обычно это не так: у одного своя база постоянных клиентов, другой работает только с новыми заявками, третий пришёл месяц назад. Рабочая схема такая:</p>\n<ul>\n<li><b>Постоянные клиенты.</b> Ожидаемые повторные продажи по истории закрепляют за тем, кто ведёт клиента</li>\n<li><b>Новые клиенты.</b> Остаток плана делят по числу заявок, которые получает менеджер, и по его конверсии за прошлый квартал</li>\n<li><b>Новички.</b> На первый месяц сниженный план, долю руководитель решает по опыту прошлых наймов</li>\n<li><b>Запас.</b> Сумма планов менеджеров чуть больше плана компании, чтобы один отпуск или больничный не срывал квартал</li>\n</ul>\n<p>Как быстро вывести новичка на работу в CRM, описано в гайде <a href=\"/journal/crm-onboarding-sales-staff-two-weeks\">про первые две недели менеджера</a>.</p>\n<h2>В Битрикс24 план продаж задают в аналитике CRM</h2>\n<p>Отдельная таблица в Excel для плана не нужна. По справке Битрикс24 план настраивают так:</p>\n<ol>\n<li>CRM, раздел аналитики, отчёт Sales funnel, вкладка Sales plan</li>\n<li>Кнопка Configure sales target и период: месяц, квартал, полугодие или год</li>\n<li>Что считаем: сумму продаж или число сделок</li>\n<li>Как смотрим: по сотрудникам, по воронкам или по компании целиком</li>\n<li>Цели по каждому менеджеру, остальных добавляют кнопкой Add more</li>\n</ol>\n<p>Кто видит и меняет план, задают в правах доступа CRM через роли сотрудников. Справка не уточняет, какие сделки засчитываются в выполнение, поэтому после настройки проведите тестовую сделку до успешной стадии и посмотрите, как изменился процент. Доступность инструмента зависит от тарифа: в таблице bitrix24.ae инструменты аналитики и отчётов отмечены с тарифа Professional, сравнение тарифов на странице <a href=\"/bitrix-licenses\">лицензий Битрикс24</a>.</p>\n<!--cta-->\n<h2>Выполнение смотрят раз в неделю по покрытию</h2>\n<p>В квартале 13 недель, и ждать конца месяца, чтобы узнать о провале, поздно. Раз в неделю руководитель смотрит три цифры: сколько оплачено с начала квартала, сколько осталось до плана и сколько денег стоит в воронке с датой закрытия до конца квартала с учётом вероятности. Если взвешенная воронка меньше остатка плана, существующих сделок не хватит, и решать это нужно сейчас, а не в последнюю неделю марта.</p>\n<p>Удобный недельный срез для собственника мы описали в гайде <a href=\"/journal/owner-dashboard-weekly-metrics\">о дашборде собственника</a>. Если хочется видеть план, прогноз и факт на одном экране без выгрузок, планы продаж входят в тариф Профи <a href=\"/bi-analitika\">BI-аналитики MakeBiz</a>, первые 14 дней бесплатно.</p>\n<h2>План по деньгам дополняют планом по действиям</h2>\n<p>Сумма в AED говорит, куда прийти, но не говорит, что делать в понедельник. Поэтому квартальный план переводят в действия по воронке: сколько выигранных сделок нужно при среднем чеке, сколько предложений при вашей конверсии из КП в оплату, сколько встреч или звонков на одно предложение. Цифры берут из CRM за прошлый квартал.</p>\n<p>Если менеджер отстаёт, план по действиям показывает причину: он мало отправляет предложений или отправляет достаточно, но они не закрываются. Во втором случае смотрят причины проигрыша, как в гайде <a href=\"/journal/crm-deal-loss-reasons\">о причинах проигрыша сделок</a>.</p>\n<h2>Условный пример: 1 500 000 AED на первый квартал</h2>\n<p>Условная дистрибьюторская компания в Дубае, четыре менеджера, цифры вымышлены для расчёта. План квартала 1 500 000 AED разложен по месяцам, как в таблице выше. Между менеджерами: двум опытным по 450 000 AED, менеджеру со стажем полгода 400 000 AED, новичку 250 000 AED. Вместе 1 550 000 AED, то есть запас 50 000 AED на случай отпуска или сорванной сделки.</p>\n<p>Средний чек 30 000 AED, значит для плана нужно 50 оплаченных сделок. При конверсии из предложения в оплату 25% это 200 предложений за квартал, примерно 15 в неделю на весь отдел. Эту цифру руководитель проверяет в CRM каждую пятницу.</p>\n<p>Если настройка плана в Битрикс24, правил расчёта и недельного отчёта займёт, например, 4 часа, по ставке 200 AED в час это 800 AED. Цены на работы собраны на странице <a href=\"/ceny\">цен в AED</a>, а если данные в CRM пока неполные, начните с бесплатного разбора портала, он описан на странице <a href=\"/bitrix-audit\">аудита Битрикс24</a>.</p>",
+  "mid": [
+   "Настроим план продаж в вашем Битрикс24",
+   "План квартала по месяцам и менеджерам, права доступа и недельный отчёт по покрытию. 200 AED в час, объём назовём до старта",
+   "Настроить план"
+  ],
+  "faq": [
+   [
+    "Как разделить квартальный план продаж по месяцам?",
+    "Возьмите из CRM оплаты за тот же квартал прошлого года и посчитайте долю каждого месяца. Если истории нет, делите по рабочим дням и поправляйте на праздники и сезон своих клиентов."
+   ],
+   [
+    "Как настроить план продаж в Битрикс24?",
+    "В аналитике CRM откройте отчёт Sales funnel, вкладку Sales plan и нажмите Configure sales target. Выберите период, сумму или число сделок и задайте цели по сотрудникам или воронкам. Доступность зависит от тарифа."
+   ],
+   [
+    "Как учесть Рамадан в плане продаж на 2027 год?",
+    "По прогнозу Рамадан начнётся около 8 февраля 2027 года и закончится в начале марта, точные даты объявят после наблюдения луны. Ориентируйтесь на свои продажи за февраль и март 2026 года, когда Рамадан тоже пришёлся на эти месяцы."
+   ],
+   [
+    "Делить ли план между менеджерами поровну?",
+    "Только если у них одинаковые условия. Обычно план делят по базе постоянных клиентов, потоку новых заявок и стажу, а новичку на первый месяц ставят сниженный план."
+   ],
+   [
+    "Чем план продаж отличается от прогноза?",
+    "План это цель, которую компания ставит на период. Прогноз показывает, сколько принесёт текущая воронка с учётом вероятности стадий. Раз в неделю их сравнивают, чтобы вовремя увидеть разрыв."
+   ]
+  ],
+  "cta": [
+   "Соберём план продаж, который можно проверить",
+   "Напишите, сколько у вас менеджеров и какой план на квартал. Покажем, как разложить его по месяцам и людям и что смотреть каждую неделю"
+  ],
+  "related": [
+   [
+    "/journal/sales-forecasting-crm",
+    "Прогноз продаж по данным CRM"
+   ],
+   [
+    "/journal/owner-dashboard-weekly-metrics",
+    "Дашборд собственника: что смотреть каждую неделю"
+   ],
+   [
+    "/journal/crm-deal-loss-reasons",
+    "Причины проигрыша сделок в CRM: как настроить и что с ними делать"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Quarterly sales plan in CRM: by month and by rep | MakeBiz",
+  "desc": "How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.",
+  "h1": "Quarterly sales plan in CRM: how to split it by month and by rep",
+  "crumb": "Quarterly sales plan",
+  "lead": "A quarterly plan is often handed down as one number and divided equally between reps. Six weeks later it turns out one month was always going to be weak, and the new hire cannot match a seasoned seller. Here is how to build a plan your team can hit and you can check in the CRM.",
+  "answer": "A quarterly sales plan in CRM is set as one company figure in AED, split across three months by last year shares and across reps by their client base and experience, not equally. In Bitrix24 a plan can be set for a month, quarter, half-year or year, by revenue or by number of deals, per employee or per pipeline. In the first quarter of 2027 Ramadan falls in February and March in the UAE, so plan those months on your own February and March 2026 data.",
+  "body": "<h2>The plan starts with a target and is checked against the pipeline</h2>\n<p>The quarterly figure usually comes from the owner: the revenue the business needs. Before you hand it out to reps, check it against the CRM. Open deals with a close date in the quarter, multiplied by the probability of their stage, show how much the pipeline will bring without any new clients. The gap between the target and that sum is the real job for the quarter: that is how much new business the team has to find.</p>\n<p>How to calculate stage probability from history rather than by gut feel is covered in our guide <a href=\"/journal/sales-forecasting-crm\">on sales forecasting from CRM data</a>. Plan and forecast sit side by side: the plan is a promise, the forecast is what the pipeline shows today.</p>\n<p>Count progress against the plan by payments received, not by deals marked won. If some deals are in another currency, agree in advance how they convert to AED, or the plan and the CRM report will drift apart. We covered this in our news piece <a href=\"/news/vyruchka-v-aed-i-usd-v-bitrix24\">on AED and USD in one Bitrix24</a>.</p>\n<h2>Split the quarter by month using last year shares</h2>\n<p>Dividing a quarter into three equal parts is the easiest option and the worst one, because months are almost never equal. A better way is to pull payments for the same quarter last year from the CRM and work out the share each month brought in. With less than a year of history, split by working days and adjust for what you know about your clients.</p>\n<table><thead><tr><th>Month</th><th>Last year share</th><th>Plan, AED</th><th>What to allow for in 2027</th></tr></thead><tbody>\n<tr><td><b>January</b></td><td>38%</td><td>570,000</td><td>First week after the New Year break, December deals turn into payments</td></tr>\n<tr><td><b>February</b></td><td>30%</td><td>450,000</td><td>Ramadan expected from around 8 February, private sector days usually 2 hours shorter</td></tr>\n<tr><td><b>March</b></td><td>32%</td><td>480,000</td><td>End of Ramadan and Eid Al Fitr expected around 9 to 10 March, then quarter close</td></tr>\n<tr><td><b>Quarter</b></td><td>100%</td><td>1,500,000</td><td>The months add up to the target</td></tr>\n</tbody></table>\n<p class=\"note\">Shares and amounts are illustrative. Ramadan 2027 dates are a forecast by the International Astronomical Center in Abu Dhabi, and the exact dates are announced after the moon sighting. The Ministry of Human Resources and Emiratisation (MOHRE) announces a 2 hour cut in private sector working hours for Ramadan every year; in 2026 the announcement was published on mohre.gov.ae on 12 February. Checked on 22 December 2026.</p>\n<p>Do not guess about Ramadan. For some businesses it is a slow month, for others, such as food and gifts, it is the peak. So base the decision on your own numbers: in 2026 Ramadan also fell in February and March, and those months are already in your CRM. The difference in 2027 is that the fast starts about 10 days earlier, so part of its effect moves from March into February.</p>\n<h2>Split it between reps by client base and experience</h2>\n<p>An equal split only works when every rep works under the same conditions. That is rarely the case: one has a base of regular clients, another handles only new leads, a third joined a month ago. A split that works:</p>\n<ul>\n<li><b>Regular clients.</b> Expected repeat sales, based on history, stay with the rep who manages the client</li>\n<li><b>New clients.</b> The rest of the plan is split by the number of leads each rep receives and by their conversion last quarter</li>\n<li><b>New hires.</b> A reduced plan for the first month, with the share set by the manager from past hires</li>\n<li><b>A buffer.</b> The rep plans add up to slightly more than the company plan, so one holiday or sick leave does not sink the quarter</li>\n</ul>\n<p>How to get a new hire working in the CRM quickly is described in our guide <a href=\"/journal/crm-onboarding-sales-staff-two-weeks\">on the first two weeks of a new rep</a>.</p>\n<h2>In Bitrix24 the sales plan lives in CRM analytics</h2>\n<p>You do not need a separate Excel file for the plan. According to the Bitrix24 help centre, the plan is set up like this:</p>\n<ol>\n<li>CRM, the analytics section, the Sales funnel report, the Sales plan tab</li>\n<li>The Configure sales target button and a period: month, quarter, half-year or year</li>\n<li>What to track: total sales or the number of deals</li>\n<li>How to view it: by employee, by pipeline or for the whole company</li>\n<li>Targets for each rep, with the rest added through Add more</li>\n</ol>\n<p>Who can see and change the plan is set in CRM access permissions through employee roles. The help centre does not say which deals count towards progress, so after setup move a test deal to a won stage and see how the percentage changes. Availability depends on your plan: in the bitrix24.ae plan table, analytics and reporting tools are listed from Professional upwards, and the comparison is on our <a href=\"/bitrix-licenses\">Bitrix24 licences</a> page.</p>\n<!--cta-->\n<h2>Review progress every week through pipeline coverage</h2>\n<p>A quarter has 13 weeks, and waiting for the end of the month to learn you are behind is too late. Once a week the manager looks at three numbers: how much has been paid since the quarter began, how much is left to plan, and how much weighted pipeline has a close date before the quarter ends. If the weighted pipeline is smaller than the gap, existing deals will not be enough, and the time to act is now, not in the last week of March.</p>\n<p>A handy weekly view for the owner is described in our guide <a href=\"/journal/owner-dashboard-weekly-metrics\">on the owner dashboard</a>. If you want plan, forecast and actuals on one screen without exports, sales plans are part of the Pro plan in <a href=\"/bi-analitika\">MakeBiz BI analytics</a>, with the first 14 days free.</p>\n<h2>Back the revenue plan with an activity plan</h2>\n<p>A figure in AED tells the team where to arrive, but not what to do on Monday. So the quarterly plan is turned into pipeline activity: how many won deals you need at your average deal size, how many quotes at your quote to payment conversion, how many meetings or calls per quote. The figures come from the CRM for last quarter.</p>\n<p>When a rep falls behind, the activity plan shows why: either too few quotes go out, or enough go out but they do not close. In the second case look at loss reasons, as in our guide <a href=\"/journal/crm-deal-loss-reasons\">on deal loss reasons</a>.</p>\n<h2>An illustrative example: AED 1,500,000 for the first quarter</h2>\n<p>A fictional distribution company in Dubai with four reps, numbers made up for the calculation. The quarterly plan of AED 1,500,000 is split by month as in the table above. Between reps: AED 450,000 each for the two seasoned sellers, AED 400,000 for the rep with six months in the job, AED 250,000 for the new hire. Together that is AED 1,550,000, a buffer of AED 50,000 for a holiday or a lost deal.</p>\n<p>The average deal is AED 30,000, so the plan needs 50 paid deals. At 25% conversion from quote to payment that is 200 quotes in the quarter, about 15 a week for the whole team. That is the number the manager checks in the CRM every Friday.</p>\n<p>If setting up the plan in Bitrix24, the counting rules and the weekly report takes, say, 4 hours, at AED 200 an hour that is AED 800. Prices for our work are on our <a href=\"/ceny\">pricing in AED</a> page, and if your CRM data is still patchy, start with a free portal review, described on our <a href=\"/bitrix-audit\">Bitrix24 audit</a> page.</p>",
+  "mid": [
+   "We will set up the sales plan in your Bitrix24",
+   "A quarterly plan by month and by rep, access permissions and a weekly coverage report. AED 200 an hour, with the scope agreed before we start",
+   "Set up my plan"
+  ],
+  "faq": [
+   [
+    "How do I split a quarterly sales plan by month?",
+    "Pull payments for the same quarter last year from the CRM and work out the share of each month. With no history, split by working days and adjust for holidays and the season of your clients."
+   ],
+   [
+    "How do I set up a sales plan in Bitrix24?",
+    "In CRM analytics open the Sales funnel report, go to the Sales plan tab and click Configure sales target. Choose the period, revenue or number of deals, and set targets per employee or per pipeline. Availability depends on your plan."
+   ],
+   [
+    "How should a 2027 sales plan allow for Ramadan?",
+    "Ramadan is forecast to start around 8 February 2027 and end in early March, with exact dates announced after the moon sighting. Use your own sales for February and March 2026 as a guide, since Ramadan fell in those months as well."
+   ],
+   [
+    "Should the plan be split equally between reps?",
+    "Only if they work under the same conditions. Usually the plan is split by the base of regular clients, the flow of new leads and experience, and a new hire gets a reduced plan for the first month."
+   ],
+   [
+    "What is the difference between a sales plan and a forecast?",
+    "The plan is the target the company sets for a period. The forecast shows how much the current pipeline will bring, weighted by stage probability. Comparing them every week shows the gap in time to act."
+   ]
+  ],
+  "cta": [
+   "A sales plan you can actually check",
+   "Tell us how many reps you have and what the quarterly target is. We will show how to split it by month and by person and what to watch every week"
+  ],
+  "related": [
+   [
+    "/journal/sales-forecasting-crm",
+    "Sales forecasting from CRM data"
+   ],
+   [
+    "/journal/owner-dashboard-weekly-metrics",
+    "Owner dashboard: what to track every week"
+   ],
+   [
+    "/journal/crm-deal-loss-reasons",
+    "Deal loss reasons in CRM: how to set them up and use them"
+   ]
+  ]
+ }
+}

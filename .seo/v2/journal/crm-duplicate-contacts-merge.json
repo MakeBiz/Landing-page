@@ -1,0 +1,114 @@
+{
+ "slug": "crm-duplicate-contacts-merge",
+ "date": "2026-12-22",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Дубли контактов в CRM: как найти и объединить | MakeBiz",
+  "desc": "Дубли в Битрикс24: откуда берутся в ОАЭ, как работает поиск по телефону, email и имени и когда записи объединяются сами. Чистка базы 200 AED в час.",
+  "h1": "Дубли контактов в CRM: как найти и объединить в Битрикс24",
+  "crumb": "Дубли контактов в CRM",
+  "lead": "Один клиент в трёх карточках это три менеджера, три истории переписки и отчёт, где клиентов больше, чем на самом деле. Разбираем, откуда берутся дубли и как чистить базу, чтобы они не вернулись.",
+  "answer": "Дубли в Битрикс24 ищут по телефону, email и имени: по умолчанию проверка идёт раз в сутки, а записи с полностью совпадающими полями и одним ответственным объединяются сами. Типичный источник дублей в ОАЭ это один номер в трёх форматах (+971, 05 и 00971) и имя в разном написании, поэтому чистку начинают с единого формата телефона. Разовая чистка базы в работающем портале у MakeBiz Technologies считается по 200 AED в час.",
+  "body": "<h2>Дубли приходят из шести мест</h2>\n<p>Дубль редко создают нарочно. Клиент пишет в WhatsApp, через неделю оставляет заявку на сайте с email, а потом звонит с рабочего номера. Каждый канал заводит свою карточку, и через полгода у одного человека три записи.</p>\n<table><thead><tr><th>Источник</th><th>Как выглядит дубль</th><th>Что настроить</th></tr></thead><tbody>\n<tr><td><b>Разные форматы номера</b></td><td>+971 50 123 4567, 050 123 4567 и 00971501234567 у одного клиента</td><td>Один формат с кодом страны для всех каналов и для импорта</td></tr>\n<tr><td><b>WhatsApp и формы на сайте</b></td><td>Контакт из чата с телефоном и контакт из формы с одним email</td><td>Обязательный телефон в форме, проверка клиента в открытой линии</td></tr>\n<tr><td><b>Импорт из Excel и старой CRM</b></td><td>Файл заходит поверх уже существующих клиентов</td><td>Проверка файла до загрузки, загрузка частями</td></tr>\n<tr><td><b>Имя в разном написании</b></td><td>Mohammed, Muhammad и Мухаммед, Ivan и Иван</td><td>Искать по телефону и email, а не по имени</td></tr>\n<tr><td><b>Название компании</b></td><td>ABC Trading LLC и ABC Trading L.L.C.</td><td>Одно написание и отдельное поле для номера лицензии или TRN</td></tr>\n<tr><td><b>Ручной ввод</b></td><td>Менеджер не нашёл клиента и завёл нового</td><td>Правило: сначала поиск по номеру, потом создание</td></tr>\n</tbody></table>\n<p class=\"note\">Примеры условные. Возможности Битрикс24 в этом гайде сверены со справкой вендора (Automatic duplicate merging in CRM и Merge duplicates in CRM, обновлены 13 ноября 2026 года) и таблицей тарифов bitrix24.ae 22 декабря 2026 года.</p>\n<p>Осторожно с похожими названиями. Компания в free zone и компания на mainland под одним брендом это два юрлица с разными лицензиями, их не объединяют. Как вести такие компании в одном портале, мы писали в новости <a href=\"/news/free-zone-i-mainland-v-odnom-bitrix24\">про free zone и mainland</a>.</p>\n<h2>Битрикс24 ищет дубли по телефону, email и имени</h2>\n<p>Поиск дублей работает для лидов, контактов и компаний, и для каждого типа его настраивают отдельно. Поля для проверки по справке такие:</p>\n<ul>\n<li>лиды: полное имя, название компании, телефон, email</li>\n<li>контакты: полное имя, телефон, email</li>\n<li>компании: название, телефон, email</li>\n</ul>\n<p>Поля выбирают в настройках раздела: шестерёнка, Duplicate control, затем Start scan. По умолчанию CRM ищет дубли раз в сутки, частоту можно изменить или выключить поиск значением Never. Запускать проверку может администратор и сотрудники с правом изменять и удалять записи. Функция зависит от тарифа, поэтому до начала работ сверьте свой план на странице <a href=\"/bitrix-licenses\">лицензий Битрикс24</a>.</p>\n<p>Совет из практики: ищите по телефону и email, а по имени только вместе с ними. Одно имя пишут латиницей, кириллицей и в разной транслитерации, и поиск по имени даёт ложные совпадения. Справка не описывает, как сравниваются номера, записанные в разных форматах, поэтому мы проверяем это на двух тестовых записях до массовой чистки.</p>\n<h2>Сами объединяются только полные совпадения</h2>\n<p>Автоматическое объединение срабатывает при трёх условиях: значения всех полей совпадают, у записей один ответственный, а лиды стоят на одной стадии канбана. Если отличается хоть одно поле, CRM не сливает записи, а предлагает объединить их вручную.</p>\n<p>При автоматическом объединении остаётся запись, созданная раньше, остальные удаляются. Удалённые записи видны на вкладке History, их можно восстановить из корзины CRM. Если две похожие записи на самом деле разные люди, нажмите Not a duplicate: система перестанет предлагать их объединить, хотя другой сотрудник всё ещё сможет сделать это вручную.</p>\n<h2>При ручном объединении главную запись выбирают по сделкам</h2>\n<p>Вручную можно объединять лиды, сделки, контакты, компании, счета, сметы и элементы смарт-процессов. Нужны права на изменение и удаление. В списке отмечают записи, выбирают действие Merge, затем отмечают главную запись и решают, какие поля взять из остальных. Телефоны, email и адреса можно оставить все: это поля с несколькими значениями.</p>\n<p>Какую запись делать главной, мы решаем по трём правилам:</p>\n<ol>\n<li><b>Где открытая сделка.</b> Карточка, с которой сейчас работает менеджер, остаётся у него</li>\n<li><b>Кто ответственный.</b> Если записи у разных менеджеров, сначала решите, чей это клиент, иначе спор переедет в рабочий чат</li>\n<li><b>Где полнее данные.</b> Реквизиты, TRN и адрес доставки должны оказаться в главной записи</li>\n</ol>\n<p>Отмена объединения в справке не описана, поэтому перед массовой чисткой выгрузите контакты и компании в файл.</p>\n<!--cta-->\n<h2>Чистку базы проводят в пять шагов</h2>\n<ol>\n<li><b>Правило формата.</b> Телефон всегда с кодом страны: +971 и номер без первого нуля. Правило записывают для форм, импорта и менеджеров</li>\n<li><b>Приведение номеров.</b> Базу выгружают, приводят номера к одному формату и загружают обратно. После этого многие скрытые дубли становятся точными совпадениями</li>\n<li><b>Поиск по телефону, затем по email.</b> Сначала самые надёжные совпадения, потом всё остальное</li>\n<li><b>Ручной разбор спорных пар.</b> Разные ответственные, разные юрлица, похожие названия</li>\n<li><b>Ежедневная проверка и хозяин базы.</b> Поиск дублей раз в сутки и один человек, который раз в неделю разбирает предложения системы</li>\n</ol>\n<p>Если базу переносят из Excel, amoCRM или Zoho, дубли проще убрать до загрузки, чем после. Что вообще стоит переносить при смене системы, мы писали в новости <a href=\"/news/chto-perenosit-pri-smene-crm\">о переезде на новую CRM</a>. Для компаний полезно отдельное поле с номером торговой лицензии или TRN: сверка по нему надёжнее, чем по названию. По документации REST API Битрикс24 к поиску дублей можно подключить и дополнительные поля, это работа разработчика.</p>\n<h2>Дубли не возвращаются, если закрыть входы</h2>\n<p>Чистка без правил на входе даёт ту же картину через три месяца. Поэтому закрывают каждый канал:</p>\n<ul>\n<li><b>Формы на сайте:</b> телефон обязателен. Как устроены формы, мы разобрали в гайде <a href=\"/journal/bitrix24-crm-forms\">про CRM-формы Битрикс24</a></li>\n<li><b>WhatsApp и мессенджеры:</b> в настройках открытой линии включают проверку клиента в базе CRM, тогда повторное обращение попадает к существующему контакту. Подключение описано на странице <a href=\"/bitrix-messengers\">WhatsApp и мессенджеров</a></li>\n<li><b>Импорт:</b> только через ответственного и после проверки файла на дубли</li>\n<li><b>Ручной ввод:</b> право удалять записи только у руководителя или администратора, а регламент запрещает заводить клиента без поиска по номеру</li>\n</ul>\n<h2>Условный пример: 3 000 контактов после импорта</h2>\n<p>Условная торговая компания в Шардже, цифры вымышлены для расчёта. В Битрикс24 3 000 контактов: часть пришла из Excel, часть из WhatsApp, часть завели менеджеры. Номера записаны в трёх форматах, у части клиентов по две-три карточки.</p>\n<p>Работа идёт по шагам выше: правило формата и выгрузка, приведение номеров, поиск по телефону и email, ручной разбор спорных пар, настройка формы и открытой линии. Допустим, на всё уходит 8 часов. По ставке 200 AED в час это 1 600 AED. Если компания на пакете поддержки, чистка идёт в счёт его часов: 5 часов за 1 250 AED в месяц или 10 часов за 2 300 AED. Пакеты описаны на странице <a href=\"/bitrix-support\">поддержки Битрикс24</a>, все цены собраны на странице <a href=\"/ceny\">цен в AED</a>. В новом проекте от 10 000 AED формат номера и проверку дублей мы закладываем сразу.</p>",
+  "mid": [
+   "Почистим базу клиентов в вашем Битрикс24",
+   "Приведём номера к одному формату, объединим дубли и закроем входы, через которые они появляются. 200 AED в час, объём назовём после просмотра базы",
+   "Почистить базу"
+  ],
+  "faq": [
+   [
+    "Как найти дубли контактов в Битрикс24?",
+    "Откройте раздел контактов, нажмите на шестерёнку и выберите Duplicate control. Отметьте поля для проверки, лучше телефон и email, и запустите Start scan. По умолчанию система и сама ищет дубли раз в сутки."
+   ],
+   [
+    "Почему Битрикс24 не объединил дубли автоматически?",
+    "Сами сливаются только записи, у которых совпадают все поля и один ответственный, а лиды к тому же стоят на одной стадии. Если отличается хоть одно поле, система предлагает объединить записи вручную."
+   ],
+   [
+    "Какая запись остаётся после объединения?",
+    "При автоматическом объединении остаётся запись, созданная раньше. При ручном главную запись выбираете вы и решаете, какие поля взять из остальных. Удалённые записи можно восстановить из корзины CRM."
+   ],
+   [
+    "Нужно ли объединять компании с похожими названиями?",
+    "Только если это одно юрлицо. Компания в free zone и компания на mainland под одним брендом это два разных юрлица, их держат отдельно. Сверяйте по номеру лицензии или TRN, а не по названию."
+   ],
+   [
+    "Сколько стоит чистка базы от дублей?",
+    "В работающем портале работа считается по 200 AED в час, объём зависит от размера базы и числа источников. Если у вас пакет поддержки, чистка идёт в счёт его часов, пакеты от 1 250 AED в месяц."
+   ]
+  ],
+  "cta": [
+   "Наведём порядок в клиентской базе",
+   "Напишите, сколько у вас контактов и откуда они приходят. Скажем, сколько займёт чистка и что настроить, чтобы дубли не возвращались"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-crm-analytics",
+    "Почему отчёты CRM врут и как это исправить"
+   ],
+   [
+    "/journal/bitrix24-crm-forms",
+    "CRM-формы Битрикс24: заявка с сайта сразу в сделку"
+   ],
+   [
+    "/journal/bitrix24-after-sales-service",
+    "Сервис после продажи в Битрикс24: гарантия и повторные обращения"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Duplicate contacts in CRM: how to find and merge | MakeBiz",
+  "desc": "Duplicates in Bitrix24: where they come from in the UAE, how search by phone, email and name works and when records merge on their own. Clean-up AED 200/hour.",
+  "h1": "Duplicate contacts in CRM: how to find and merge them in Bitrix24",
+  "crumb": "Duplicate contacts in CRM",
+  "lead": "One client in three records means three reps, three chat histories and a report with more clients than you really have. Here is where duplicates come from and how to clean the database so they stay away.",
+  "answer": "Bitrix24 finds duplicates by phone, email and name: by default the check runs once a day, and records whose fields all match and share one responsible person merge on their own. A typical source of duplicates in the UAE is one number saved in three formats (+971, 05 and 00971) and names spelt in different ways, so the clean-up starts with a single phone format. At MakeBiz Technologies a one-off clean-up in a running portal costs AED 200 an hour.",
+  "body": "<h2>Duplicates come in through six doors</h2>\n<p>Nobody creates a duplicate on purpose. A client messages you on WhatsApp, a week later fills in a form on your website with an email address, then calls from an office number. Each channel opens its own record, and six months on one person has three records.</p>\n<table><thead><tr><th>Source</th><th>What the duplicate looks like</th><th>What to set up</th></tr></thead><tbody>\n<tr><td><b>Different number formats</b></td><td>+971 50 123 4567, 050 123 4567 and 00971501234567 for one client</td><td>One format with the country code for every channel and every import</td></tr>\n<tr><td><b>WhatsApp and website forms</b></td><td>A contact from chat with a phone and a contact from a form with only an email</td><td>Phone as a required form field, client check in the open channel</td></tr>\n<tr><td><b>Import from Excel or an old CRM</b></td><td>The file lands on top of clients you already have</td><td>Check the file before upload, upload in batches</td></tr>\n<tr><td><b>Names spelt differently</b></td><td>Mohammed, Muhammad and the same name in Cyrillic</td><td>Match on phone and email, not on name</td></tr>\n<tr><td><b>Company names</b></td><td>ABC Trading LLC and ABC Trading L.L.C.</td><td>One spelling and a separate field for the licence number or TRN</td></tr>\n<tr><td><b>Manual entry</b></td><td>A rep could not find the client and created a new one</td><td>Rule: search by number first, create second</td></tr>\n</tbody></table>\n<p class=\"note\">Examples are illustrative. Bitrix24 features in this guide were checked against the vendor help centre (Automatic duplicate merging in CRM and Merge duplicates in CRM, updated 13 November 2026) and the bitrix24.ae plan table on 22 December 2026.</p>\n<p>Be careful with similar names. A free zone company and a mainland company under one brand are two legal entities with different licences, and they should not be merged. We covered how to run both in one portal in our news piece <a href=\"/news/free-zone-i-mainland-v-odnom-bitrix24\">on free zone and mainland</a>.</p>\n<h2>Bitrix24 matches duplicates on phone, email and name</h2>\n<p>Duplicate search works for leads, contacts and companies, and each type is set up separately. According to the help centre, these fields can be checked:</p>\n<ul>\n<li>leads: full name, company name, phone, email</li>\n<li>contacts: full name, phone, email</li>\n<li>companies: company name, phone, email</li>\n</ul>\n<p>You pick the fields in the section settings: the gear icon, Duplicate control, then Start scan. By default the CRM looks for duplicates once a day, and you can change the frequency or switch the search off with Never. An administrator can run the check, and so can staff with permission to edit and delete records. The feature depends on your plan, so check yours on our <a href=\"/bitrix-licenses\">Bitrix24 licences</a> page before you start.</p>\n<p>A tip from our projects: match on phone and email, and use the name only together with them. The same name is written in Latin script, in Cyrillic and in several transliterations, so a name search finds false pairs. The help centre does not say how numbers in different formats are compared, so we test this on two sample records before any bulk clean-up.</p>\n<h2>Only exact matches merge on their own</h2>\n<p>Automatic merging needs three conditions: every field value matches, the records have the same responsible person, and leads sit at the same Kanban stage. If even one field differs, the CRM does not merge them and suggests a manual merge instead.</p>\n<p>When records merge automatically, the one created first stays and the others are deleted. Deleted records show in the History tab and can be restored from the CRM Recycle Bin. If two similar records are in fact different people, click Not a duplicate: the system stops suggesting the merge, although another user can still merge them by hand.</p>\n<h2>In a manual merge the deals decide which record stays</h2>\n<p>You can merge leads, deals, contacts, companies, invoices, estimates and smart process items by hand. You need permission to edit and delete them. Select the records in the list, choose Merge, then mark the main record and decide which fields to bring over from the others. Phones, emails and addresses can all be kept, because these fields hold several values.</p>\n<p>We pick the main record by three rules:</p>\n<ol>\n<li><b>Where the open deal is.</b> The record a rep is working on right now stays with that rep</li>\n<li><b>Who is responsible.</b> If the records belong to different reps, agree whose client it is first, or the argument moves to the team chat</li>\n<li><b>Where the data is fuller.</b> Company details, TRN and delivery address must end up in the main record</li>\n</ol>\n<p>The help centre does not describe undoing a merge, so export contacts and companies to a file before a bulk clean-up.</p>\n<!--cta-->\n<h2>A database clean-up takes five steps</h2>\n<ol>\n<li><b>A format rule.</b> Every phone with the country code: +971 and the number without the leading zero. The rule applies to forms, imports and reps</li>\n<li><b>Normalise the numbers.</b> Export the database, bring the numbers to one format and import them back. After that many hidden duplicates become exact matches</li>\n<li><b>Search by phone, then by email.</b> The most reliable matches first, everything else after</li>\n<li><b>Review the doubtful pairs by hand.</b> Different responsible reps, different legal entities, similar names</li>\n<li><b>A daily check and an owner for the data.</b> Duplicate search once a day and one person who reviews the suggestions every week</li>\n</ol>\n<p>If you are moving from Excel, amoCRM or Zoho, duplicates are easier to remove before the upload than after it. What is worth moving to a new system at all is covered in our news piece <a href=\"/news/chto-perenosit-pri-smene-crm\">on switching CRM</a>. For companies, a separate field for the trade licence number or TRN helps: matching on it is more reliable than matching on a name. According to the Bitrix24 REST API documentation, extra fields can be added to duplicate search, which is a job for a developer.</p>\n<h2>Duplicates stay away when the doors are closed</h2>\n<p>A clean-up without rules at the entry points gives you the same mess three months later. So each channel gets a rule:</p>\n<ul>\n<li><b>Website forms:</b> phone is required. We explained how forms work in our guide <a href=\"/journal/bitrix24-crm-forms\">on Bitrix24 CRM forms</a></li>\n<li><b>WhatsApp and messengers:</b> turn on the client check against the CRM database in the open channel settings, so a repeat message goes to the existing contact. Setup is described on our <a href=\"/bitrix-messengers\">WhatsApp and messengers</a> page</li>\n<li><b>Imports:</b> only through one responsible person and only after the file is checked for duplicates</li>\n<li><b>Manual entry:</b> only a manager or administrator can delete records, and the sales rules forbid creating a client without a search by number</li>\n</ul>\n<h2>An illustrative example: 3,000 contacts after an import</h2>\n<p>A fictional trading company in Sharjah, with numbers made up for the calculation. Bitrix24 holds 3,000 contacts: some came from Excel, some from WhatsApp, some were typed in by reps. Numbers are saved in three formats, some clients have two or three records.</p>\n<p>The work follows the steps above: format rule and export, normalising numbers, search by phone and email, manual review of doubtful pairs, then form and open channel settings. Say it all takes 8 hours. At AED 200 an hour that is AED 1,600. If the company has a support package, the clean-up comes out of its hours: 5 hours for AED 1,250 a month or 10 hours for AED 2,300. Packages are described on our <a href=\"/bitrix-support\">Bitrix24 support</a> page, and all prices are on our <a href=\"/ceny\">pricing in AED</a> page. In a new project from AED 10,000 we build the number format and duplicate checks in from day one.</p>",
+  "mid": [
+   "We will clean up the client database in your Bitrix24",
+   "We bring numbers to one format, merge duplicates and close the doors they come through. AED 200 an hour, with the scope agreed after we look at your data",
+   "Clean up my database"
+  ],
+  "faq": [
+   [
+    "How do I find duplicate contacts in Bitrix24?",
+    "Open the contacts section, click the gear icon and choose Duplicate control. Select the fields to check, ideally phone and email, and run Start scan. By default the system also searches for duplicates once a day on its own."
+   ],
+   [
+    "Why did Bitrix24 not merge the duplicates automatically?",
+    "Only records where every field matches and the responsible person is the same merge on their own, and leads must also be at the same stage. If even one field differs, the system suggests a manual merge."
+   ],
+   [
+    "Which record stays after a merge?",
+    "In an automatic merge the record created first stays. In a manual merge you choose the main record and decide which fields to take from the others. Deleted records can be restored from the CRM Recycle Bin."
+   ],
+   [
+    "Should companies with similar names be merged?",
+    "Only if they are one legal entity. A free zone company and a mainland company under one brand are two different entities and stay separate. Match on the licence number or TRN, not on the name."
+   ],
+   [
+    "How much does a duplicate clean-up cost?",
+    "In a running portal the work is billed at AED 200 an hour, and the scope depends on the size of the database and the number of sources. With a support package the clean-up comes out of its hours, and packages start at AED 1,250 a month."
+   ]
+  ],
+  "cta": [
+   "Let us put your client database in order",
+   "Tell us how many contacts you have and where they come from. We will say how long the clean-up takes and what to set up so duplicates do not come back"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-crm-analytics",
+    "Why CRM reports lie and how to fix them"
+   ],
+   [
+    "/journal/bitrix24-crm-forms",
+    "Bitrix24 CRM forms: website leads straight into deals"
+   ],
+   [
+    "/journal/bitrix24-after-sales-service",
+    "After-sales service in Bitrix24: warranty and repeat requests"
+   ]
+  ]
+ }
+}
