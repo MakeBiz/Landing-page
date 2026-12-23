@@ -1,0 +1,114 @@
+{
+ "slug": "why-sales-team-not-using-crm",
+ "date": "2026-12-23",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Почему менеджеры не работают в CRM и как это исправить | MakeBiz",
+  "desc": "Почему менеджеры не работают в CRM: шесть частых причин, как проверить каждую по данным портала, условный пример с долей сделок без дела и что исправить первым.",
+  "h1": "Почему отдел продаж не работает в CRM: шесть причин и как проверить каждую за день",
+  "crumb": "Почему менеджеры не работают в CRM",
+  "lead": "Когда руководитель говорит «менеджеры не хотят работать в CRM», он обычно описывает следствие. Причина почти всегда в том, что CRM отнимает у менеджера время и ничего не возвращает. Хорошая новость: причину видно в данных самого портала, и исправляют её чаще настройкой, чем сменой системы.",
+  "answer": "Менеджеры не работают в CRM, когда она добавляет им работу и ничего не даёт взамен: лишние обязательные поля, звонки и WhatsApp мимо портала, нет мобильного приложения, руководитель смотрит отчёты в таблице. Проверить причину можно за день по данным самого портала, а исправляют её обычно настройкой и правилами, а не новой CRM.",
+  "body": "<h2>Шесть причин и как их проверить</h2>\n<table><thead><tr><th>Причина</th><th>Как проверить</th><th>Что исправить</th></tr></thead><tbody>\n<tr><td><b>Слишком много обязательных полей</b></td><td>Сколько полей нужно заполнить, чтобы создать сделку</td><td>Оставить только поля, по которым принимают решения</td></tr>\n<tr><td><b>Переписка и звонки идут мимо портала</b></td><td>Есть ли в сделках звонки и сообщения WhatsApp</td><td>Подключить телефонию и WhatsApp к карточке</td></tr>\n<tr><td><b>Нет мобильного приложения</b></td><td>Сколько менеджеров заходили с телефона за месяц</td><td>Установить приложение, показать три действия</td></tr>\n<tr><td><b>Руководитель смотрит отчёты в таблице</b></td><td>Откуда берутся цифры на планёрке</td><td>Перенести планёрку на отчёт из CRM</td></tr>\n<tr><td><b>Нет следующего шага</b></td><td>Доля открытых сделок без запланированного дела</td><td>Робот, который ставит дело при смене стадии</td></tr>\n<tr><td><b>Не учили или учили один раз</b></td><td>Когда было последнее обучение и кто пришёл после</td><td>Короткое обучение по ролям и памятка на страницу</td></tr>\n</tbody></table>\n<p>Четвёртая причина самая недооценённая. Если на планёрке обсуждают таблицу, которую менеджер собрал руками, CRM для него это вторая работа. Как только планёрка идёт по отчёту из портала, сделки начинают обновляться сами.</p>\n<h2>Как проверить за один день</h2>\n<ol>\n<li>Создайте тестовую сделку от лица менеджера и засеките время. Больше двух минут это повод сокращать поля.</li>\n<li>Откройте десять последних сделок и посмотрите, есть ли в них звонки и переписка.</li>\n<li>Посчитайте долю открытых сделок без запланированного дела.</li>\n<li>Спросите двух менеджеров, где они на самом деле держат список клиентов на сегодня.</li>\n<li>Посмотрите, из какого источника руководитель брал цифры на прошлой планёрке.</li>\n</ol>\n<p>Пять ответов обычно показывают одну-две главные причины. С них и начинайте.</p>\n<!--cta-->\n<h2>Условный пример: доля сделок без дела</h2>\n<p>Условная компания в Дубае, 12 менеджеров, в работе 300 открытых сделок. У 90 из них нет запланированного дела, это 30%. Такие сделки никто не ведёт: клиент не получает звонка, а руководитель узнаёт об этом в конце месяца.</p>\n<p>Цель на первый месяц: не больше 10%, то есть 30 сделок без дела. Помогают три шага: робот ставит дело при смене стадии, каждое утро менеджер видит список «без дела», а на планёрке разбирают именно этот список. Такого робота можно настроить в рамках пакета поддержки, от 1 250 AED в месяц за 5 часов. С чего начать с роботами, разобрано в гайде <a href=\"/journal/bitrix24-first-automation-rules\">о первых роботах Битрикс24</a>.</p>\n<h2>Что не помогает</h2>\n<ul>\n<li>Штрафы за пустые поля. Менеджеры начнут заполнять их чем угодно, и отчёты станут хуже.</li>\n<li>Новая CRM. Если причина в процессе, она переедет вместе с командой.</li>\n<li>Одно большое обучение. Через месяц половину забудут, а новые сотрудники его не застанут.</li>\n<li>Письмо от директора «с понедельника все работают в CRM». Работает неделю.</li>\n</ul>\n<p>Новичкам лучше давать короткий план на первые две недели, он собран в гайде <a href=\"/journal/crm-onboarding-sales-staff-two-weeks\">о переводе нового менеджера в CRM</a>. Для действующей команды подойдут <a href=\"/bitrix-training\">обучение</a> по ролям и <a href=\"/bitrix-audit\">аудит портала</a>, если непонятно, с чего начать.</p>\n<h2>Когда проблема не в CRM</h2>\n<p>Если сделок мало и менеджер помнит каждого клиента, CRM ему действительно мало что даёт. Её польза появляется, когда клиентов больше, чем помещается в голове, или когда руководителю нужно видеть работу без расспросов. В команде из двух-трёх человек начните с одной воронки и WhatsApp, остальное добавите позже.</p>",
+  "mid": [
+   "Найдём, почему CRM пустует",
+   "Посмотрим ваш портал Битрикс24 и данные по сделкам, покажем причины и что исправить первым",
+   "Заказать разбор портала"
+  ],
+  "faq": [
+   [
+    "Почему менеджеры не работают в CRM?",
+    "Чаще всего потому, что CRM добавляет им работу и ничего не даёт взамен: много полей, звонки и переписка мимо портала, отчёты для планёрки собирают руками."
+   ],
+   [
+    "Как заставить отдел продаж работать в CRM?",
+    "Не заставлять, а убрать причины: сократить поля, подключить телефонию и WhatsApp, проводить планёрку по отчётам из CRM и настроить робота, который ставит следующее дело."
+   ],
+   [
+    "Какая доля сделок без дела нормальная?",
+    "Ориентируйтесь на 10% и меньше. Если таких сделок треть, клиенты остаются без следующего шага, а отчёты не показывают реальную картину."
+   ],
+   [
+    "Нужно ли менять CRM, если в ней не работают?",
+    "Обычно нет. Сначала проверьте шесть причин из этого гайда. Смена системы помогает, только если текущая действительно не умеет нужного."
+   ],
+   [
+    "Сколько стоит исправить настройку портала?",
+    "Зависит от объёма. Небольшие исправления делаем по пакетам поддержки от 1 250 AED в месяц за 5 часов или по 200 AED в час."
+   ]
+  ],
+  "cta": [
+   "Вернём команду в CRM",
+   "Напишите, сколько менеджеров и что в портале не так. Разберём данные и предложим план исправлений в AED"
+  ],
+  "related": [
+   [
+    "/journal/crm-onboarding-sales-staff-two-weeks",
+    "Как за две недели перевести менеджера на работу в CRM"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "Первые 5 роботов Битрикс24 для отдела продаж"
+   ],
+   [
+    "/journal/bitrix24-mobile-app-field-sales",
+    "Мобильное приложение Битрикс24 для выездных продаж"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Why sales teams do not use the CRM and how to fix it | MakeBiz",
+  "desc": "Why sales teams do not use the CRM: six common causes, how to check each one from portal data, an example of deals with no next step and what to fix first.",
+  "h1": "Why your sales team does not use the CRM: six causes and how to check each in a day",
+  "crumb": "Why sales teams do not use the CRM",
+  "lead": "When a manager says \"the reps do not want to use the CRM\", they are usually describing a symptom. The cause is almost always that the CRM takes time from the rep and gives nothing back. The good news: the cause shows up in the portal's own data, and fixing it more often means configuration than a new system.",
+  "answer": "Sales reps avoid the CRM when it adds work and gives nothing back: too many required fields, calls and WhatsApp outside the portal, no mobile app, and a manager who reviews a spreadsheet instead of CRM reports. You can find the cause in a day from the portal's own data, and the fix is usually configuration and rules, not a new CRM.",
+  "body": "<h2>Six causes and how to check them</h2>\n<table><thead><tr><th>Cause</th><th>How to check</th><th>What to fix</th></tr></thead><tbody>\n<tr><td><b>Too many required fields</b></td><td>How many fields it takes to create a deal</td><td>Keep only the fields you make decisions on</td></tr>\n<tr><td><b>Chats and calls bypass the portal</b></td><td>Whether deals contain calls and WhatsApp messages</td><td>Connect telephony and WhatsApp to the record</td></tr>\n<tr><td><b>No mobile app</b></td><td>How many reps logged in from a phone last month</td><td>Install the app and show three actions</td></tr>\n<tr><td><b>The manager reviews a spreadsheet</b></td><td>Where the numbers at the sales meeting come from</td><td>Run the meeting from a CRM report</td></tr>\n<tr><td><b>No next step</b></td><td>Share of open deals with no scheduled activity</td><td>An automation rule that adds an activity when the stage changes</td></tr>\n<tr><td><b>No training, or training only once</b></td><td>When the last session was and who joined since</td><td>Short role-based training and a one-page guide</td></tr>\n</tbody></table>\n<p>The fourth cause is the most underrated. If the sales meeting discusses a spreadsheet the rep built by hand, the CRM is a second job for them. Once the meeting runs from a portal report, deals start getting updated on their own.</p>\n<h2>How to check in one day</h2>\n<ol>\n<li>Create a test deal as a sales rep and time it. More than two minutes means it is time to cut fields.</li>\n<li>Open the last ten deals and see whether they contain calls and chats.</li>\n<li>Count the share of open deals with no scheduled activity.</li>\n<li>Ask two reps where they actually keep today's list of customers.</li>\n<li>Check where the manager took the numbers from at the last sales meeting.</li>\n</ol>\n<p>Five answers usually reveal one or two main causes. Start with those.</p>\n<!--cta-->\n<h2>Illustrative example: deals with no next step</h2>\n<p>An illustrative company in Dubai with 12 sales reps and 300 open deals. 90 of them have no scheduled activity, which is 30%. Nobody is working those deals: the customer gets no call, and the manager finds out at the end of the month.</p>\n<p>The target for the first month is no more than 10%, or 30 deals without an activity. Three steps help: a rule adds an activity when the stage changes, every morning each rep sees the \"no activity\" list, and the sales meeting goes through exactly that list. Such a rule can be set up within a support package, from AED 1,250 a month for 5 hours. Where to start with automation is covered in the guide <a href=\"/journal/bitrix24-first-automation-rules\">on the first Bitrix24 automation rules</a>.</p>\n<h2>What does not help</h2>\n<ul>\n<li>Penalties for empty fields. Reps will fill them with anything, and reports will get worse.</li>\n<li>A new CRM. If the cause is the process, it moves with the team.</li>\n<li>One big training session. Half of it is forgotten in a month, and new hires miss it.</li>\n<li>An email from the director saying \"from Monday everyone works in the CRM\". It lasts a week.</li>\n</ul>\n<p>New hires do better with a short two-week plan, set out in the guide <a href=\"/journal/crm-onboarding-sales-staff-two-weeks\">on getting a new rep working in the CRM</a>. For the existing team, role-based <a href=\"/bitrix-training\">training</a> helps, and a <a href=\"/bitrix-audit\">portal audit</a> if it is unclear where to start.</p>\n<h2>When the problem is not the CRM</h2>\n<p>If deals are few and the rep remembers every customer, the CRM really gives them little. Its value appears when there are more customers than anyone can keep in their head, or when the manager needs to see the work without asking. In a team of two or three, start with one pipeline and WhatsApp and add the rest later.</p>",
+  "mid": [
+   "We will find out why the CRM sits empty",
+   "We review your Bitrix24 portal and deal data, show the causes and what to fix first",
+   "Order a portal review"
+  ],
+  "faq": [
+   [
+    "Why do sales reps not use the CRM?",
+    "Most often because the CRM adds work and gives nothing back: many fields, calls and chats outside the portal, and meeting reports built by hand."
+   ],
+   [
+    "How do you get a sales team to use the CRM?",
+    "Not by forcing it but by removing the causes: cut fields, connect telephony and WhatsApp, run sales meetings from CRM reports and set up a rule that schedules the next activity."
+   ],
+   [
+    "What share of deals without an activity is normal?",
+    "Aim for 10% or less. If a third of deals have no activity, customers are left without a next step and reports do not show the real picture."
+   ],
+   [
+    "Should we change the CRM if nobody uses it?",
+    "Usually not. Check the six causes in this guide first. Switching helps only if the current system genuinely cannot do what you need."
+   ],
+   [
+    "How much does it cost to fix the portal setup?",
+    "It depends on the scope. Small fixes are done within support packages from AED 1,250 a month for 5 hours, or at AED 200 an hour."
+   ]
+  ],
+  "cta": [
+   "We will bring the team back to the CRM",
+   "Tell us how many sales reps you have and what is wrong in the portal. We will review the data and propose a fix plan in AED"
+  ],
+  "related": [
+   [
+    "/journal/crm-onboarding-sales-staff-two-weeks",
+    "Getting a new sales rep working in the CRM in two weeks"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "First 5 Bitrix24 automation rules for sales"
+   ],
+   [
+    "/journal/bitrix24-mobile-app-field-sales",
+    "Bitrix24 mobile app for field sales"
+   ]
+  ]
+ }
+}

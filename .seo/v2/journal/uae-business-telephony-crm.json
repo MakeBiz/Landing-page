@@ -1,0 +1,114 @@
+{
+ "slug": "uae-business-telephony-crm",
+ "date": "2026-12-23",
+ "rubric_ru": "Звонки",
+ "rubric_en": "Calls",
+ "ru": {
+  "title": "Бизнес-телефония в ОАЭ для CRM: du, e& и схемы | MakeBiz",
+  "desc": "Бизнес-телефония в ОАЭ для CRM: SIP-транк, облачная АТС du и e&, что выбрать для отдела продаж, цены du на 23 декабря 2026 и подключение к Битрикс24.",
+  "h1": "Бизнес-телефония в ОАЭ для CRM: что предлагают du и e& и как подключить Битрикс24",
+  "crumb": "Бизнес-телефония в ОАЭ для CRM",
+  "lead": "Выбор телефонии для CRM в ОАЭ проще, чем кажется: операторов, которые вправе давать голосовую связь через интернет в публичной сети, два. Вопрос не в том, у кого брать линию, а в том, какую схему выбрать и как она встанет в карточку клиента.",
+  "answer": "Для CRM в ОАЭ линию берут у лицензированного оператора, du или e&amp;, в одном из трёх видов: SIP-транк к своей АТС, облачная АТС оператора или облачный офисный номер для небольшой команды. Битрикс24 подключается к любой из них. У du SIP-транк на 10 каналов и 100 номеров стоит 580 AED в месяц плюс 5% VAT и разовое подключение 1 000 AED по странице du.ae на 23 декабря 2026.",
+  "body": "<h2>Почему только du и e&amp;</h2>\n<p>По политике TDRA о VoIP голосовые услуги через интернет в стране оказывают лицензированные операторы, и на практике это du и e&amp;. Нелицензированный сервис оператор вправе заблокировать. Сам документ опубликован на <a href=\"https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/Voice-over-internet-protocol-Regulatory-policy-pdf.ashx\">сайте TDRA</a>, а что из этого следует для отдела продаж, мы разбирали в <a href=\"/news/telefoniya-v-oae-dlya-crm\">заметке о телефонии для CRM</a>.</p>\n<p>Для отдела продаж вывод один: номер, на который звонят клиенты, должен быть у du или e&amp;. Зарубежный SIP-номер может проработать месяц и перестать без предупреждения.</p>\n<h2>Три схемы и у кого их взять</h2>\n<table><thead><tr><th>Схема</th><th>Что это</th><th>У du</th><th>У e&amp;</th><th>Кому подходит</th></tr></thead><tbody>\n<tr><td><b>SIP-транк</b></td><td>Линия с каналами и номерами, которая подключается к вашей АТС</td><td>Business SIP Trunk</td><td>TrustTalk, управляемый SIP-транк</td><td>Компании со своей АТС или колл-центром</td></tr>\n<tr><td><b>Облачная АТС оператора</b></td><td>Функции АТС у оператора, без своего оборудования</td><td>Hosted Voice</td><td>CloudTalk</td><td>Офису, где не хотят держать станцию</td></tr>\n<tr><td><b>Облачный номер для малого бизнеса</b></td><td>Номер, облачная АТС и мобильное приложение в одном пакете</td><td></td><td>Office Presence</td><td>Команде из нескольких человек</td></tr>\n</tbody></table>\n<p>Названия продуктов взяты с сайтов du.ae и eand.ae на 23 декабря 2026. Состав пакетов операторы меняют, поэтому перед заказом сверяйте его со своим менеджером у оператора.</p>\n<h2>Цены du на SIP-транк</h2>\n<table><thead><tr><th>Тариф du</th><th>Каналов</th><th>Номеров</th><th>В месяц, без VAT</th></tr></thead><tbody>\n<tr><td><b>Business SIP 10</b></td><td>10</td><td>100</td><td>580 AED</td></tr>\n<tr><td><b>Business SIP 20</b></td><td>20</td><td>100</td><td>1 120 AED</td></tr>\n<tr><td><b>Business SIP 30</b></td><td>30</td><td>100</td><td>1 650 AED</td></tr>\n<tr><td><b>Business SIP 60</b></td><td>60</td><td>100</td><td>3 180 AED</td></tr>\n<tr><td><b>Business SIP 100</b></td><td>100</td><td>200</td><td>5 000 AED</td></tr>\n</tbody></table>\n<p>Цены со страницы du.ae/siptrunk на 23 декабря 2026: к ежемесячной цене добавляется 5% VAT, подключение 1 000 AED разово, договор на 12 месяцев, местные и национальные звонки без ограничений. Цены e&amp; зависят от пакета и в этой таблице не приводятся.</p>\n<p>Канал это один одновременный разговор. Десять каналов хватает, если одновременно говорят не больше десяти человек, включая входящие.</p>\n<h2>Как телефония встаёт в Битрикс24</h2>\n<p>Битрикс24 подключается к SIP-транку и облачной АТС через SIP-коннектор или приложение из Маркета. В карточке клиента появляются звонок, запись и ответственный, пропущенный входящий становится задачей. Схемы подключения показаны на странице <a href=\"/bitrix-telephony\">телефонии в Битрикс24</a>.</p>\n<!--cta-->\n<h2>Условный пример: отдел из десяти менеджеров</h2>\n<p>Условная торговая компания в Дубае, десять менеджеров, своя АТС в офисе. Берёт du Business SIP 10: 580 AED в месяц, за год 6 960 AED, с подключением 7 960 AED без VAT. С VAT 5% на ежемесячную часть год выходит 7 308 AED плюс подключение.</p>\n<p>Подключение к работающему порталу Битрикс24 у нас идёт по ставке 200 AED в час. Если работа занимает шесть часов, это 1 200 AED. Связь компания оплачивает du напрямую, мы её не перепродаём.</p>\n<h2>Что спросить у оператора до договора</h2>\n<ul>\n<li>Сколько каналов нужно с учётом входящих в часы пик</li>\n<li>Можно ли перенести существующие номера и сколько это займёт</li>\n<li>Как линия подключается к вашей АТС или облачной АТС и кто это настраивает</li>\n<li>Есть ли запись разговоров на стороне оператора или её делает CRM</li>\n<li>Что происходит при сбое интернета в офисе: переадресация на мобильные или резервная линия</li>\n</ul>\n<h2>Когда схема не нужна вовсе</h2>\n<p>Если в отделе два-три человека и все звонки идут с мобильных, начните с правила: клиенту звоним с рабочего номера из приложения. Транк и АТС понадобятся, когда звонков станет много или нужна будет запись в карточке.</p>",
+  "mid": [
+   "Подберём схему телефонии для вашей CRM",
+   "Разберём ваши номера и АТС, выберем подключение через du или e& и назовём работы в AED до старта",
+   "Обсудить подключение"
+  ],
+  "faq": [
+   [
+    "Какую телефонию выбрать для CRM в ОАЭ?",
+    "Линию у du или e&amp;: SIP-транк, если у вас есть своя АТС, или облачную АТС оператора, если оборудования нет. Битрикс24 подключается к обоим вариантам."
+   ],
+   [
+    "Сколько стоит SIP-транк du?",
+    "По du.ae на 23 декабря 2026 тариф Business SIP 10 на 10 каналов и 100 номеров стоит 580 AED в месяц плюс 5% VAT, подключение 1 000 AED, договор на 12 месяцев."
+   ],
+   [
+    "Можно ли подключить к CRM зарубежный SIP-номер?",
+    "Технически да, но по политике TDRA оператор вправе заблокировать нелицензированный VoIP. Для номера продаж надёжнее линия du или e&amp;."
+   ],
+   [
+    "Сколько стоит подключить телефонию к Битрикс24?",
+    "В новом портале она входит в настройку CRM от 10 000 AED, в работающем идёт по 200 AED в час. Связь оплачивается оператору отдельно."
+   ],
+   [
+    "Можно ли записывать звонки клиентов?",
+    "Да, при условии согласия. Как предупреждать клиента и где хранить записи, разобрано в гайде <a href=\"/journal/call-recording-consent-uae\">о согласии на запись</a>."
+   ]
+  ],
+  "cta": [
+   "Подключим телефонию к Битрикс24",
+   "Напишите, у какого оператора ваши номера и сколько менеджеров звонит. Пришлём схему и смету в AED"
+  ],
+  "related": [
+   [
+    "/journal/call-recording-system-uae",
+    "Запись звонков для бизнеса в ОАЭ"
+   ],
+   [
+    "/journal/call-recording-consent-uae",
+    "Запись звонков: согласие и правила"
+   ],
+   [
+    "/news/telefoniya-v-oae-dlya-crm",
+    "Телефония в ОАЭ для CRM: что проверить"
+   ]
+  ]
+ },
+ "en": {
+  "title": "UAE business telephony for CRM: du, e& and setups | MakeBiz",
+  "desc": "UAE business telephony for CRM: SIP trunk or cloud PBX from du and e&, which suits a sales team, du prices as of 23 December 2026 and the Bitrix24 connection.",
+  "h1": "UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24",
+  "crumb": "UAE business telephony for CRM",
+  "lead": "Choosing telephony for a CRM in the UAE is simpler than it looks: only two operators may provide voice over the internet on public networks. The real question is not who to buy the line from, but which setup to choose and how calls will land in the customer record.",
+  "answer": "For a CRM in the UAE you take the line from a licensed operator, du or e&amp;, in one of three forms: a SIP trunk to your own PBX, the operator's cloud PBX or a cloud office number for a small team. Bitrix24 connects to any of them. du's SIP trunk with 10 channels and 100 numbers costs AED 580 a month plus 5% VAT and a one-off AED 1,000 activation, per du.ae on 23 December 2026.",
+  "body": "<h2>Why only du and e&amp;</h2>\n<p>Under the TDRA VoIP policy, voice services over the internet in the country are provided by licensed operators, which in practice means du and e&amp;. An operator may block an unlicensed service. The policy is published on the <a href=\"https://tdra.gov.ae/-/media/About/regulations-and-ruling/EN/Voice-over-internet-protocol-Regulatory-policy-pdf.ashx\">TDRA website</a>, and what it means for a sales team is covered in our <a href=\"/news/telefoniya-v-oae-dlya-crm\">note on telephony for CRM</a>.</p>\n<p>For a sales team the conclusion is simple: the number customers call should be with du or e&amp;. A foreign SIP number may work for a month and then stop without warning.</p>\n<h2>Three setups and where to get them</h2>\n<table><thead><tr><th>Setup</th><th>What it is</th><th>At du</th><th>At e&amp;</th><th>Who it suits</th></tr></thead><tbody>\n<tr><td><b>SIP trunk</b></td><td>A line with channels and numbers that connects to your PBX</td><td>Business SIP Trunk</td><td>TrustTalk, a managed SIP trunk</td><td>Companies with their own PBX or contact centre</td></tr>\n<tr><td><b>Operator cloud PBX</b></td><td>PBX features hosted by the operator, no equipment of your own</td><td>Hosted Voice</td><td>CloudTalk</td><td>Offices that do not want to run a PBX</td></tr>\n<tr><td><b>Cloud number for small business</b></td><td>A number, cloud PBX and mobile app in one package</td><td></td><td>Office Presence</td><td>Teams of a few people</td></tr>\n</tbody></table>\n<p>Product names are taken from du.ae and eand.ae as of 23 December 2026. Operators change their packages, so check the details with your operator's account manager before ordering.</p>\n<h2>du SIP trunk prices</h2>\n<table><thead><tr><th>du plan</th><th>Channels</th><th>Numbers</th><th>Per month, excl. VAT</th></tr></thead><tbody>\n<tr><td><b>Business SIP 10</b></td><td>10</td><td>100</td><td>AED 580</td></tr>\n<tr><td><b>Business SIP 20</b></td><td>20</td><td>100</td><td>AED 1,120</td></tr>\n<tr><td><b>Business SIP 30</b></td><td>30</td><td>100</td><td>AED 1,650</td></tr>\n<tr><td><b>Business SIP 60</b></td><td>60</td><td>100</td><td>AED 3,180</td></tr>\n<tr><td><b>Business SIP 100</b></td><td>100</td><td>200</td><td>AED 5,000</td></tr>\n</tbody></table>\n<p>Prices from du.ae/siptrunk as of 23 December 2026: 5% VAT is added to the monthly price, activation is AED 1,000 one-off, the contract runs 12 months, and local and national calls are unlimited. e&amp; prices depend on the package and are not listed here.</p>\n<p>A channel is one simultaneous call. Ten channels are enough if no more than ten people talk at once, inbound calls included.</p>\n<h2>How telephony fits into Bitrix24</h2>\n<p>Bitrix24 connects to a SIP trunk or cloud PBX through the SIP connector or a Marketplace app. The call, the recording and the responsible person appear in the customer record, and a missed inbound call becomes a task. The connection options are shown on the <a href=\"/bitrix-telephony\">Bitrix24 telephony</a> page.</p>\n<!--cta-->\n<h2>Illustrative example: a team of ten sales reps</h2>\n<p>An illustrative trading company in Dubai with ten sales reps and its own office PBX. It takes du Business SIP 10: AED 580 a month, AED 6,960 a year, or AED 7,960 with activation, excluding VAT. With 5% VAT on the monthly part the year comes to AED 7,308 plus activation.</p>\n<p>Connecting telephony to a working Bitrix24 portal is billed at our rate of AED 200 an hour. If the work takes six hours, that is AED 1,200. The company pays du for the line directly; we do not resell it.</p>\n<h2>What to ask the operator before signing</h2>\n<ul>\n<li>How many channels you need, counting inbound calls at peak hours</li>\n<li>Whether existing numbers can be ported and how long it takes</li>\n<li>How the line connects to your PBX or cloud PBX and who configures it</li>\n<li>Whether call recording happens on the operator side or in the CRM</li>\n<li>What happens when the office internet fails: forwarding to mobiles or a backup line</li>\n</ul>\n<h2>When you do not need a setup at all</h2>\n<p>If the team is two or three people and every call goes from mobiles, start with a rule: call customers from the work number in the app. A trunk and PBX become worth it when call volume grows or you need recordings in the customer record.</p>",
+  "mid": [
+   "We will pick the telephony setup for your CRM",
+   "We review your numbers and PBX, choose a du or e& connection and quote the work in AED before we start",
+   "Discuss the connection"
+  ],
+  "faq": [
+   [
+    "Which telephony should I choose for a CRM in the UAE?",
+    "A line from du or e&amp;: a SIP trunk if you have your own PBX, or the operator's cloud PBX if you do not. Bitrix24 connects to both."
+   ],
+   [
+    "How much does a du SIP trunk cost?",
+    "Per du.ae on 23 December 2026, Business SIP 10 with 10 channels and 100 numbers costs AED 580 a month plus 5% VAT, with AED 1,000 activation and a 12-month contract."
+   ],
+   [
+    "Can I connect a foreign SIP number to the CRM?",
+    "Technically yes, but under the TDRA policy an operator may block unlicensed VoIP. A du or e&amp; line is the safer choice for a sales number."
+   ],
+   [
+    "How much does it cost to connect telephony to Bitrix24?",
+    "In a new portal it is part of the CRM setup from AED 10,000; in a working portal it is AED 200 an hour. The line is paid to the operator separately."
+   ],
+   [
+    "Can we record customer calls?",
+    "Yes, with consent. How to inform the customer and where to keep recordings is covered in the guide <a href=\"/journal/call-recording-consent-uae\">on recording consent</a>."
+   ]
+  ],
+  "cta": [
+   "We will connect telephony to Bitrix24",
+   "Tell us which operator your numbers are with and how many people make calls. We will send the setup and an estimate in AED"
+  ],
+  "related": [
+   [
+    "/journal/call-recording-system-uae",
+    "Call recording for business in the UAE"
+   ],
+   [
+    "/journal/call-recording-consent-uae",
+    "Call recording: consent and rules"
+   ],
+   [
+    "/news/telefoniya-v-oae-dlya-crm",
+    "UAE telephony for CRM: what to check"
+   ]
+  ]
+ }
+}

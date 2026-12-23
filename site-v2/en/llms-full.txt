@@ -4595,34 +4595,18 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 44 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
-Analytics Bitrix24 AI agents Calls Documents Messaging Automation Training Real estate Licences
-## Analytics
-### Quarterly sales plan in CRM: how to split it by month and by rep
-How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
-22 December 2026 · 9 min
-### Sales analytics software: how to choose one for your team
-Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
-21 December 2026 · 5 min
-### Deal loss reasons in CRM: how to set them up and use them
-Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
-15 December 2026 · 8 min
-### Owner dashboard: what to track every week
-An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
-8 December 2026 · 8 min
-### Sales forecasting from CRM data
-Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
-11 November 2026 · 7 min
-### End-to-end marketing analytics: from ad click to payment
-End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
-11 November 2026 · 7 min
-### Why CRM reports lie and how to fix them
-Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
-11 November 2026 · 7 min
-### BI implementation: stages, timeline and roles
-BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
-11 November 2026 · 7 min
+The MakeBiz Technologies journal has 49 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+Bitrix24 Calls AI agents Analytics Documents Messaging Automation Training Real estate Licences
 ## Bitrix24
+### Why your sales team does not use the CRM: six causes and how to check each in a day
+Why sales teams do not use the CRM: six common causes, how to check each one from portal data, an example of deals with no next step and what to fix first.
+23 December 2026 · 5 min
+### Moving from Excel to a CRM: how to move a customer spreadsheet into Bitrix24 in four weeks
+Moving from Excel to a CRM in four weeks: which columns go where, how to clean the spreadsheet, a duplicates example and what Bitrix24 import can do.
+23 December 2026 · 5 min
+### CRM requirements checklist: eight sections to send vendors before they quote
+CRM requirements checklist to send before asking for quotes: eight sections, the numbers to prepare, a sample brief in AED and how to compare vendors.
+23 December 2026 · 5 min
 ### Duplicate contacts in CRM: how to find and merge them in Bitrix24
 Duplicates in Bitrix24: where they come from in the UAE, how search by phone, email and name works and when records merge on their own. Clean-up AED 200/hour.
 22 December 2026 · 9 min
@@ -4662,7 +4646,20 @@ CRM for a UAE car service centre: bay bookings, vehicle history, WhatsApp servic
 ### How to choose a Bitrix24 partner in the UAE
 Choosing a Bitrix24 partner in the UAE: vendor directory listing, contract and AED invoices, a fixed estimate, access ownership, support. 8 checks and a table.
 10 November 2026 · 7 min
+## Calls
+### UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24
+UAE business telephony for CRM: SIP trunk or cloud PBX from du and e&, which suits a sales team, du prices as of 23 December 2026 and the Bitrix24 connection.
+23 December 2026 · 5 min
+### Call recording for business in the UAE: setup and cost
+What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
+21 December 2026 · 5 min
+### Call recording in UAE sales teams: consent and rules
+Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
+17 November 2026 · 7 min
 ## AI agents
+### How to implement generative AI in business processes: five task types and a 50-example test
+How to implement generative AI in business processes: five task types where it helps, a test on 50 real examples, a time saving and a budget in AED.
+23 December 2026 · 5 min
 ### How to choose an AI agent development company in the UAE
 How to choose an AI agent development company in the UAE: 7 weighted criteria, one demo task for every vendor, pilot terms and signs you should walk away.
 21 December 2026 · 6 min
@@ -4690,13 +4687,31 @@ Where a business process needs an AI agent, where CRM automation will do and whe
 ### AI adoption plan for a company: the first 90 days
 A 90-day AI adoption plan for a UAE company: process, owner, data, access and a pilot. One-agent pilot AED 5,000 plus AED 500 a month for support.
 11 November 2026 · 7 min
-## Calls
-### Call recording for business in the UAE: setup and cost
-What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
+## Analytics
+### Quarterly sales plan in CRM: how to split it by month and by rep
+How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
+22 December 2026 · 9 min
+### Sales analytics software: how to choose one for your team
+Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
 21 December 2026 · 5 min
-### Call recording in UAE sales teams: consent and rules
-Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
-17 November 2026 · 7 min
+### Deal loss reasons in CRM: how to set them up and use them
+Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
+15 December 2026 · 8 min
+### Owner dashboard: what to track every week
+An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
+8 December 2026 · 8 min
+### Sales forecasting from CRM data
+Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
+11 November 2026 · 7 min
+### End-to-end marketing analytics: from ad click to payment
+End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
+11 November 2026 · 7 min
+### Why CRM reports lie and how to fix them
+Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
+11 November 2026 · 7 min
+### BI implementation: stages, timeline and roles
+BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
+11 November 2026 · 7 min
 ## Documents
 ### AI document processing for procurement: from request to payment
 AI document processing for procurement: six documents in one purchase, matching order, delivery note and invoice, what people check and the cost in AED.
@@ -4739,6 +4754,290 @@ Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documen
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/why-sales-team-not-using-crm
+Title: Why sales teams do not use the CRM and how to fix it | MakeBiz
+
+Journal · Bitrix24
+# Why your sales team does not use the CRM: six causes and how to check each in a day
+When a manager says "the reps do not want to use the CRM", they are usually describing a symptom. The cause is almost always that the CRM takes time from the rep and gives nothing back. The good news: the cause shows up in the portal's own data, and fixing it more often means configuration than a new system.
+Sales reps avoid the CRM when it adds work and gives nothing back: too many required fields, calls and WhatsApp outside the portal, no mobile app, and a manager who reviews a spreadsheet instead of CRM reports. You can find the cause in a day from the portal's own data, and the fix is usually configuration and rules, not a new CRM.
+MakeBiz Technologies · 23 December 2026 · 5 min read
+## Six causes and how to check them
+| Cause | How to check | What to fix
+| Too many required fields | How many fields it takes to create a deal | Keep only the fields you make decisions on
+| Chats and calls bypass the portal | Whether deals contain calls and WhatsApp messages | Connect telephony and WhatsApp to the record
+| No mobile app | How many reps logged in from a phone last month | Install the app and show three actions
+| The manager reviews a spreadsheet | Where the numbers at the sales meeting come from | Run the meeting from a CRM report
+| No next step | Share of open deals with no scheduled activity | An automation rule that adds an activity when the stage changes
+| No training, or training only once | When the last session was and who joined since | Short role-based training and a one-page guide
+The fourth cause is the most underrated. If the sales meeting discusses a spreadsheet the rep built by hand, the CRM is a second job for them. Once the meeting runs from a portal report, deals start getting updated on their own.
+## How to check in one day
+- Create a test deal as a sales rep and time it. More than two minutes means it is time to cut fields.
+- Open the last ten deals and see whether they contain calls and chats.
+- Count the share of open deals with no scheduled activity.
+- Ask two reps where they actually keep today's list of customers.
+- Check where the manager took the numbers from at the last sales meeting.
+Five answers usually reveal one or two main causes. Start with those.
+### We will find out why the CRM sits empty
+We review your Bitrix24 portal and deal data, show the causes and what to fix first
+Order a portal review
+## Illustrative example: deals with no next step
+An illustrative company in Dubai with 12 sales reps and 300 open deals. 90 of them have no scheduled activity, which is 30%. Nobody is working those deals: the customer gets no call, and the manager finds out at the end of the month.
+The target for the first month is no more than 10%, or 30 deals without an activity. Three steps help: a rule adds an activity when the stage changes, every morning each rep sees the "no activity" list, and the sales meeting goes through exactly that list. Such a rule can be set up within a support package, from AED 1,250 a month for 5 hours. Where to start with automation is covered in the guide on the first Bitrix24 automation rules .
+## What does not help
+- Penalties for empty fields. Reps will fill them with anything, and reports will get worse.
+- A new CRM. If the cause is the process, it moves with the team.
+- One big training session. Half of it is forgotten in a month, and new hires miss it.
+- An email from the director saying "from Monday everyone works in the CRM". It lasts a week.
+New hires do better with a short two-week plan, set out in the guide on getting a new rep working in the CRM . For the existing team, role-based training helps, and a portal audit if it is unclear where to start.
+## When the problem is not the CRM
+If deals are few and the rep remembers every customer, the CRM really gives them little. Its value appears when there are more customers than anyone can keep in their head, or when the manager needs to see the work without asking. In a team of two or three, start with one pipeline and WhatsApp and add the rest later.
+## Questions and answers
+**Why do sales reps not use the CRM?**
+Most often because the CRM adds work and gives nothing back: many fields, calls and chats outside the portal, and meeting reports built by hand.
+**How do you get a sales team to use the CRM?**
+Not by forcing it but by removing the causes: cut fields, connect telephony and WhatsApp, run sales meetings from CRM reports and set up a rule that schedules the next activity.
+**What share of deals without an activity is normal?**
+Aim for 10% or less. If a third of deals have no activity, customers are left without a next step and reports do not show the real picture.
+**Should we change the CRM if nobody uses it?**
+Usually not. Check the six causes in this guide first. Switching helps only if the current system genuinely cannot do what you need.
+**How much does it cost to fix the portal setup?**
+It depends on the scope. Small fixes are done within support packages from AED 1,250 a month for 5 hours, or at AED 200 an hour.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/uae-business-telephony-crm
+Title: UAE business telephony for CRM: du, e& and setups | MakeBiz
+
+Journal · Calls
+# UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24
+Choosing telephony for a CRM in the UAE is simpler than it looks: only two operators may provide voice over the internet on public networks. The real question is not who to buy the line from, but which setup to choose and how calls will land in the customer record.
+For a CRM in the UAE you take the line from a licensed operator, du or e&, in one of three forms: a SIP trunk to your own PBX, the operator's cloud PBX or a cloud office number for a small team. Bitrix24 connects to any of them. du's SIP trunk with 10 channels and 100 numbers costs AED 580 a month plus 5% VAT and a one-off AED 1,000 activation, per du.ae on 23 December 2026.
+MakeBiz Technologies · 23 December 2026 · 5 min read
+## Why only du and e&
+Under the TDRA VoIP policy, voice services over the internet in the country are provided by licensed operators, which in practice means du and e&. An operator may block an unlicensed service. The policy is published on the TDRA website , and what it means for a sales team is covered in our note on telephony for CRM .
+For a sales team the conclusion is simple: the number customers call should be with du or e&. A foreign SIP number may work for a month and then stop without warning.
+## Three setups and where to get them
+| Setup | What it is | At du | At e& | Who it suits
+| SIP trunk | A line with channels and numbers that connects to your PBX | Business SIP Trunk | TrustTalk, a managed SIP trunk | Companies with their own PBX or contact centre
+| Operator cloud PBX | PBX features hosted by the operator, no equipment of your own | Hosted Voice | CloudTalk | Offices that do not want to run a PBX
+| Cloud number for small business | A number, cloud PBX and mobile app in one package | | Office Presence | Teams of a few people
+Product names are taken from du.ae and eand.ae as of 23 December 2026. Operators change their packages, so check the details with your operator's account manager before ordering.
+## du SIP trunk prices
+| du plan | Channels | Numbers | Per month, excl. VAT
+| Business SIP 10 | 10 | 100 | AED 580
+| Business SIP 20 | 20 | 100 | AED 1,120
+| Business SIP 30 | 30 | 100 | AED 1,650
+| Business SIP 60 | 60 | 100 | AED 3,180
+| Business SIP 100 | 100 | 200 | AED 5,000
+Prices from du.ae/siptrunk as of 23 December 2026: 5% VAT is added to the monthly price, activation is AED 1,000 one-off, the contract runs 12 months, and local and national calls are unlimited. e& prices depend on the package and are not listed here.
+A channel is one simultaneous call. Ten channels are enough if no more than ten people talk at once, inbound calls included.
+## How telephony fits into Bitrix24
+Bitrix24 connects to a SIP trunk or cloud PBX through the SIP connector or a Marketplace app. The call, the recording and the responsible person appear in the customer record, and a missed inbound call becomes a task. The connection options are shown on the Bitrix24 telephony page.
+### We will pick the telephony setup for your CRM
+We review your numbers and PBX, choose a du or e& connection and quote the work in AED before we start
+Discuss the connection
+## Illustrative example: a team of ten sales reps
+An illustrative trading company in Dubai with ten sales reps and its own office PBX. It takes du Business SIP 10: AED 580 a month, AED 6,960 a year, or AED 7,960 with activation, excluding VAT. With 5% VAT on the monthly part the year comes to AED 7,308 plus activation.
+Connecting telephony to a working Bitrix24 portal is billed at our rate of AED 200 an hour. If the work takes six hours, that is AED 1,200. The company pays du for the line directly; we do not resell it.
+## What to ask the operator before signing
+- How many channels you need, counting inbound calls at peak hours
+- Whether existing numbers can be ported and how long it takes
+- How the line connects to your PBX or cloud PBX and who configures it
+- Whether call recording happens on the operator side or in the CRM
+- What happens when the office internet fails: forwarding to mobiles or a backup line
+## When you do not need a setup at all
+If the team is two or three people and every call goes from mobiles, start with a rule: call customers from the work number in the app. A trunk and PBX become worth it when call volume grows or you need recordings in the customer record.
+## Questions and answers
+**Which telephony should I choose for a CRM in the UAE?**
+A line from du or e&: a SIP trunk if you have your own PBX, or the operator's cloud PBX if you do not. Bitrix24 connects to both.
+**How much does a du SIP trunk cost?**
+Per du.ae on 23 December 2026, Business SIP 10 with 10 channels and 100 numbers costs AED 580 a month plus 5% VAT, with AED 1,000 activation and a 12-month contract.
+**Can I connect a foreign SIP number to the CRM?**
+Technically yes, but under the TDRA policy an operator may block unlicensed VoIP. A du or e& line is the safer choice for a sales number.
+**How much does it cost to connect telephony to Bitrix24?**
+In a new portal it is part of the CRM setup from AED 10,000; in a working portal it is AED 200 an hour. The line is paid to the operator separately.
+**Can we record customer calls?**
+Yes, with consent. How to inform the customer and where to keep recordings is covered in the guide on recording consent .
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/generative-ai-business-processes
+Title: Generative AI in business processes: 5 task types | MakeBiz
+
+Journal · AI agents
+# How to implement generative AI in business processes: five task types and a 50-example test
+Generative AI helps in the process steps where a person reads or writes text by clear rules. Once you break a process into steps and find those, implementation becomes an engineering task rather than an experiment.
+Generative AI is built into a process not as a whole but into individual steps of five types: drafting text, extracting fields from documents, sorting incoming requests, summarising and answering from a knowledge base. Each step is first tested on 50 real examples from your own work and compared with a person. One AI agent from MakeBiz Technologies starts at AED 5,000, with maintenance at 10% of the implementation cost a month.
+MakeBiz Technologies · 23 December 2026 · 5 min read
+## Five task types
+| Task type | Example in a process | How to check it | Cost of an error
+| Drafting text | A reply to a customer, a quote, a letter to a supplier | A person reads and sends it | Low, if a person checks
+| Extracting fields | Invoice number, amount, TRN and dates from a document | Comparison with the original | Medium: a wrong amount reaches the books
+| Sorting incoming items | Email topic, department, urgency of a request | Share routed correctly | Low: the request gets forwarded
+| Summarising | Outcome of a meeting, call or chat | A participant confirms it | Low
+| Answering from a knowledge base | An answer to an employee on internal rules, with a link | Link to the source | Medium: an outdated article gives an outdated answer
+Steps where AI makes a decision with a high cost of error on its own, such as approving a payment, are best left out at the start. How to split process steps between a CRM rule, an agent and a person is covered in the guide on where an AI agent fits .
+## How to test a step on 50 examples
+- Take 50 real examples from last month: emails, requests or documents.
+- Record what a person did with each one: where the request went, which fields were entered, what the reply said.
+- Run the same 50 examples through AI.
+- Compare: how many results match the person, how many need editing, how many are wrong.
+- Set the threshold in advance. For example, 90% correct for sorting emails, 98% for extracting amounts with a mandatory check.
+Fifty examples are too few for statistics but enough to decide whether to go further. If AI gets every fifth item wrong, the problem is usually not the model but the fact that the process rules are not written down.
+### We will test your process on real examples
+We show AI working on your own emails, requests or documents in 30-40 minutes, the demo is free
+Book a demo
+## Illustrative example: incoming email
+An illustrative service company in Dubai receives 900 emails a month at a shared address. An employee spends 3 minutes on each: read it, understand the topic, forward it to the right team. That is 2,700 minutes, or 45 hours a month.
+AI sorts the emails and a person checks each one in 30 seconds. That is 450 minutes, or 7.5 hours. The saving is 37.5 hours a month.
+First-year budget: one agent at AED 5,000 one-off and maintenance at 10% of the implementation cost, AED 500 a month. Over a year that is 5,000 + 500 × 12 = AED 11,000. The company is illustrative; prices exclude VAT and come from our pricing page .
+## What to prepare before you start
+- A description of the step: input, output and rules
+- 50 examples with the correct answers
+- An owner who checks the results during the pilot
+- Access to the mailbox, CRM or document folder
+- The number that will tell you whether the pilot worked
+A week-by-week sequence for the first three months is in the guide on a 90-day AI adoption plan .
+## Who owns the result
+Every AI step needs an owner in the team: they check results during the pilot, collect errors and decide when to scale. Without such a person the pilot soon turns into a demo nobody uses. Usually it is the head of the department where the process runs, not IT.
+## When you do not need generative AI
+If the volume is small and the rule fits an "if this, then that" pattern, a CRM automation rule is enough. If the process rules change every week, write them down first. And decisions with a high cost of error, such as choosing a supplier for a large contract, stay with a person whatever the level of AI.
+## Questions and answers
+**How do you implement generative AI in business processes?**
+Break the process into steps, find those where a person reads or writes text by rules, and test AI on 50 real examples. Scale only after the result reaches a threshold you set in advance.
+**Which tasks suit generative AI best?**
+Drafting texts, extracting fields from documents, sorting incoming items, summarising meetings and answering from a knowledge base.
+**Do AI results need checking?**
+Yes, especially at the start. Once the error rate is low and stable, checks can become selective, but an accountable person stays in place.
+**How much does generative AI implementation cost?**
+One AI agent from MakeBiz Technologies starts at AED 5,000, a team of agents is AED 10,000, and maintenance is 10% of the implementation cost a month.
+**How is generative AI different from a CRM automation rule?**
+A rule follows "if this, then that". Generative AI understands the meaning of text: it can read an email, extract fields from a document or draft a reply.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/excel-to-crm-migration
+Title: Moving from Excel to a CRM: a four-week plan | MakeBiz
+
+Journal · Bitrix24
+# Moving from Excel to a CRM: how to move a customer spreadsheet into Bitrix24 in four weeks
+A customer spreadsheet works while one person uses it. With three sales reps it soon holds three versions of the same customer, a cell colour stands in for the deal stage, and chat history lives on personal phones. Moving to a CRM fixes this if you treat it as a project rather than a file upload.
+Moving from Excel to a CRM takes about four weeks: a week to review and clean the spreadsheet, a week to set up the pipeline and fields, a week to import and check, and a week of parallel work before the spreadsheet is closed. The main work is not the import but the clean-up: duplicates, phone numbers without a country code and columns nobody filled in.
+MakeBiz Technologies · 23 December 2026 · 5 min read
+## Four weeks of migration
+| Week | What happens | Result
+| 1 | Review the spreadsheet: columns, duplicates, formats | A clean file and a list of fields
+| 2 | Set up the pipeline, fields and access rights | A portal ready to receive data
+| 3 | Import and check on a sample | Customers and deals in the CRM
+| 4 | Parallel work, then the spreadsheet is locked for editing | The team works only in the CRM
+Week four is the hardest. If the spreadsheet is not locked, half the team will be back in it within a month.
+## Which columns go where
+| Spreadsheet column | Where in the CRM | What to check
+| Company name | Company | The same spelling in every row
+| Name, job title | Contact | One person per row
+| Phone | Contact, phone field | International format with country code, such as +971
+| Email | Contact | No spaces and no two addresses in one cell
+| Status, cell colour | Deal stage | Each colour maps to one stage
+| Amount | Deal amount | Currency: AED, USD or other
+| Sales rep | Responsible person | The name matches a portal user
+| Comments | Comment in the record | Move long notes as they are, no need to sort them
+Columns filled in for less than a tenth of rows are usually not needed. Keep them in an archive copy of the spreadsheet.
+## What the standard Bitrix24 import can do
+The built-in import takes a CSV file and creates leads, deals, contacts and companies. It only creates deals and cannot update existing ones, so a second upload of the same file goes through duplicate control. A deal with several products is described in several rows with the same ID. The import is run by an administrator or an employee with the right permissions. More on the limits and on moving history is in our note on changing CRM .
+### We will move your spreadsheet into Bitrix24
+We look at the spreadsheet, tell you what to move and what to leave, and quote the timeline and cost in AED
+Discuss the move
+## Illustrative example: a spreadsheet of 3,200 rows
+An illustrative company in Dubai keeps customers in one spreadsheet of 3,200 rows. The review shows that 12% of rows are duplicates: the same customer written twice with different spelling or with two numbers. That is 384 rows. After merging, 2,816 customers remain.
+Merging duplicates is easier in the file, while they are plain rows, than later in the portal, where every record already has activities attached. How to find and merge duplicates that did reach the CRM is shown in the guide on duplicate contacts .
+Data migration is priced separately from the standard CRM setup, which starts at AED 10,000: clean-up and import are billed at AED 200 an hour, and we name the number of hours after looking at the file. The company and figures are illustrative; prices are on the pricing page .
+## Five mistakes when moving from Excel
+- Moving everything, including customers from ten years ago.
+- Not bringing phone numbers to one format. Without it neither telephony nor search by number will work.
+- Leaving the spreadsheet open for editing "just in case".
+- Importing without first checking a sample of 20-30 rows.
+- Not naming who keeps the database clean after the move.
+## When it is too early to move
+If you have a few dozen customers, one sales rep and few new requests, the spreadsheet still copes. It is time to move when more than two people work in the spreadsheet, customers message you on WhatsApp and the manager needs reports without building them by hand. What a small team needs at the start is covered in the guide on CRM for small business .
+## Questions and answers
+**How long does it take to move from Excel to a CRM?**
+About four weeks: review and clean-up of the spreadsheet, CRM setup, import with checks and a week of parallel work, after which the spreadsheet is closed.
+**Can I just upload Excel into Bitrix24?**
+Yes, the standard import takes CSV and creates leads, deals, contacts and companies. But without cleaning duplicates and formats, the same mess moves into the CRM.
+**What should we do with duplicates in the spreadsheet?**
+Merge them before the import, while they are plain rows. Duplicates can be merged after the upload too, but by then activities and history are attached to them.
+**Do we need to move old customers?**
+Only those you work with or plan to work with. Leave the rest in an archive copy of the spreadsheet.
+**How much does moving from Excel to a CRM cost?**
+The standard CRM setup starts at AED 10,000, and migrating and cleaning the spreadsheet is priced separately at AED 200 an hour. The number of hours depends on the size and state of the file.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/crm-requirements-checklist
+Title: CRM requirements checklist before you ask for quotes | MakeBiz
+
+Journal · Bitrix24
+# CRM requirements checklist: eight sections to send vendors before they quote
+Send three vendors the same email saying "we need a CRM for the sales team" and you get three quotes that cannot be compared: one prices a single pipeline, another an accounting integration, the third five years of history migration. The problem is not the vendors but the request. The checklist below turns "we need a CRM" into a task everyone prices the same way.
+Before asking for CRM quotes, write your requirements in eight sections: users and roles, pipelines, channels, integrations, data migration, legal entities and currencies, reports, languages and training. Each section needs a number, not a "we need". With such a brief, vendors price the same scope and their quotes can be compared line by line.
+MakeBiz Technologies · 23 December 2026 · 5 min read
+## Eight sections of the checklist
+| Section | What to write down | Example
+| Users and roles | How many people and in which roles: sales reps, managers, finance | 25 users, 3 of them managers
+| Pipelines | How many pipelines and how they differ | 2 pipelines: new and repeat customers
+| Channels | Where requests come from | WhatsApp, website, phone, email
+| Integrations | Which accounting system and what to exchange | Zoho Books: customers, invoices, payments
+| Data migration | From where, how many records and for what period | 3,000 contacts from a spreadsheet, deals for 2 years
+| Legal entities and currencies | How many companies and which invoice currencies | 1 legal entity, AED and USD
+| Reports | Which numbers the manager reviews every week | Pipeline, plan versus actual, payments
+| Languages and training | Portal and training language, number of groups | English and Russian, 2 groups
+Write a number in every row. "We need an integration" will be read differently by each vendor; "Zoho Books, two-way exchange of customers, invoices and payments" will be read the same way.
+## What to add on top
+- Timing: when you need to go live and whether there is a hard reason, such as the start of a season
+- An owner on your side: who makes decisions and how many hours a week they can give the project
+- What already exists: a Bitrix24 portal, an old CRM, spreadsheets, telephony
+- What you do not need at the start. This line cuts the estimate more than any other
+## An illustrative brief and its budget
+An illustrative trading company in Dubai: 25 users, two pipelines, WhatsApp, a Zoho Books integration and contacts migrated from a spreadsheet. At our list prices the first year looks like this:
+| Item | AED
+| Standard CRM setup | 10,000
+| Accounting integration | 10,000
+| WhatsApp | 500
+| Bitrix24 Standard licence, 12 months billed annually | 4,368
+| First-year total | 24,868
+MakeBiz Technologies prices exclude VAT; the licence is at the bitrix24.ae price as of 23 October 2026 at a rate of 3.6725. The second pipeline, reports and a small spreadsheet migration are discussed during the survey: if they go beyond the standard setup, the work is billed at AED 200 an hour. The company is illustrative. All prices are on the pricing page .
+### Send us your brief and we will quote
+Fill in what you can; we will clarify the rest on a call and send an itemised estimate in AED
+Get an estimate
+## How to compare vendor replies
+- Ask every vendor to reply against the same eight sections, row by row.
+- Check that each quote includes the licence, integration and support, or states clearly that it does not.
+- Compare the whole first year, not the setup fee. The guide on CRM implementation cost in Dubai shows how.
+- Ask for the hourly rate beyond the estimate and what counts as a change of scope.
+- Ask to see a similar portal on screen rather than a slide deck.
+What else to check about the vendor itself is in the guide on choosing a Bitrix24 partner .
+## Common mistakes in requirements
+- A list of a hundred features with no priorities. The vendor prices everything and the quote triples.
+- No volumes. "Migrate the database" can be an hour of work or two weeks.
+- Requirements written only by IT or only by sales. You need both: one knows the systems, the other the process.
+- Access rights forgotten. Who sees other people's deals and numbers is best decided before launch.
+## When you do not need a detailed checklist
+If the team is up to five people with one pipeline and no accounting system, a short email is enough: how many people, where requests come from, whether you need WhatsApp. Such a project fits the standard setup, and a detailed specification would cost more than the work itself.
+## Questions and answers
+**What should CRM requirements include?**
+Users and roles, pipelines, request channels, integrations, data migration, legal entities and currencies, reports, languages and training. A number for each section, not a general description.
+**Why write requirements before asking for quotes?**
+So vendors price the same work. Then you can compare quotes line by line rather than by the bottom line.
+**Who should write CRM requirements?**
+The head of sales together with someone who knows the accounting system and IT. The person paying for the project signs them off.
+**How much does a CRM cost for such a brief?**
+For an illustrative 25-person company with WhatsApp and an accounting integration, the first year comes to about AED 24,900 at our list prices excluding VAT.
+**Can we start without the accounting integration?**
+Yes. It often makes sense to launch sales on the standard setup and add the integration a month or two later, once the team is used to the CRM.
 
 ---
 

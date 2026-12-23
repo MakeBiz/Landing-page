@@ -1,0 +1,114 @@
+{
+ "slug": "crm-requirements-checklist",
+ "date": "2026-12-23",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Требования к CRM: чек-лист перед запросом смет | MakeBiz",
+  "desc": "Требования к CRM перед запросом смет: восемь разделов чек-листа, какие цифры подготовить, условный бриф с бюджетом в AED и как сравнить ответы подрядчиков.",
+  "h1": "Требования к CRM: чек-лист из восьми разделов, который стоит отправить подрядчикам до сметы",
+  "crumb": "Требования к CRM: чек-лист",
+  "lead": "Три подрядчика по одному письму «нужна CRM для отдела продаж» пришлют три сметы, которые нельзя сравнить: один посчитает одну воронку, другой интеграцию с учётом, третий перенос пяти лет истории. Проблема не в подрядчиках, а в запросе. Чек-лист ниже превращает «нужна CRM» в задачу, которую все посчитают одинаково.",
+  "answer": "Перед запросом смет на CRM запишите требования в восьми разделах: пользователи и роли, воронки, каналы, интеграции, перенос данных, юрлица и валюты, отчёты, языки и обучение. По каждому нужна цифра, а не «нужно». С таким брифом подрядчики считают одно и то же, и их сметы можно сравнить построчно.",
+  "body": "<h2>Восемь разделов чек-листа</h2>\n<table><thead><tr><th>Раздел</th><th>Что записать</th><th>Пример цифры</th></tr></thead><tbody>\n<tr><td><b>Пользователи и роли</b></td><td>Сколько человек и в каких ролях: менеджеры, руководители, бухгалтерия</td><td>25 пользователей, из них 3 руководителя</td></tr>\n<tr><td><b>Воронки</b></td><td>Сколько воронок и чем они отличаются</td><td>2 воронки: новые клиенты и повторные</td></tr>\n<tr><td><b>Каналы</b></td><td>Откуда приходят заявки</td><td>WhatsApp, сайт, телефон, почта</td></tr>\n<tr><td><b>Интеграции</b></td><td>С какой учётной системой и чем обмениваться</td><td>Zoho Books: клиенты, счета, оплаты</td></tr>\n<tr><td><b>Перенос данных</b></td><td>Откуда, сколько записей и за какой период</td><td>3 000 контактов из таблицы, сделки за 2 года</td></tr>\n<tr><td><b>Юрлица и валюты</b></td><td>Сколько компаний и в каких валютах счета</td><td>1 юрлицо, AED и USD</td></tr>\n<tr><td><b>Отчёты</b></td><td>Какие цифры руководитель смотрит каждую неделю</td><td>Воронка, план-факт, оплаты</td></tr>\n<tr><td><b>Языки и обучение</b></td><td>На каком языке портал и обучение, сколько групп</td><td>Английский и русский, 2 группы</td></tr>\n</tbody></table>\n<p>По каждой строке пишите цифру. «Нужна интеграция» подрядчик поймёт по-своему, «Zoho Books, обмен клиентами, счетами и оплатами в обе стороны» поймут одинаково.</p>\n<h2>Что добавить сверху</h2>\n<ul>\n<li>Сроки: к какой дате нужен запуск и есть ли жёсткая причина, например начало сезона</li>\n<li>Ответственный с вашей стороны: кто принимает решения и сколько часов в неделю готов на проект</li>\n<li>Что уже есть: портал Битрикс24, старая CRM, таблицы, телефония</li>\n<li>Что не нужно на старте. Этот пункт сокращает смету сильнее всего</li>\n</ul>\n<h2>Условный бриф и его бюджет</h2>\n<p>Условная торговая компания в Дубае: 25 пользователей, две воронки, WhatsApp, интеграция с Zoho Books, перенос контактов из таблицы. По нашему прайсу первый год выглядит так:</p>\n<table><thead><tr><th>Статья</th><th>AED</th></tr></thead><tbody>\n<tr><td><b>Стандартная настройка CRM</b></td><td>10 000</td></tr>\n<tr><td><b>Интеграция с учётом</b></td><td>10 000</td></tr>\n<tr><td><b>WhatsApp</b></td><td>500</td></tr>\n<tr><td><b>Лицензия Битрикс24 Standard, 12 месяцев при оплате за год</b></td><td>4 368</td></tr>\n<tr><td><b>Итого за первый год</b></td><td>24 868</td></tr>\n</tbody></table>\n<p>Цены MakeBiz Technologies без НДС, лицензия по цене bitrix24.ae на 23 октября 2026, курс 3,6725. Вторая воронка, отчёты и перенос небольшой таблицы обсуждаются при обследовании: если они выходят за стандартную настройку, работы идут по 200 AED в час. Компания условная. Все цены на <a href=\"/ceny\">странице цен</a>.</p>\n<!--cta-->\n<h2>Как сравнить ответы подрядчиков</h2>\n<ol>\n<li>Попросите всех ответить по тем же восьми разделам, строка в строку.</li>\n<li>Проверьте, что в каждой смете есть лицензия, интеграция и поддержка, или явно сказано, что их нет.</li>\n<li>Сравнивайте первый год целиком, а не цену настройки. Как это сделать, показано в гайде <a href=\"/journal/crm-implementation-cost-dubai\">о стоимости внедрения CRM в Дубае</a>.</li>\n<li>Спросите цену часа сверх сметы и что считается изменением задачи.</li>\n<li>Попросите показать похожий портал на экране, а не презентацию.</li>\n</ol>\n<p>Что ещё проверить у самого подрядчика, собрано в гайде <a href=\"/journal/choose-bitrix24-partner-uae\">о выборе партнёра Битрикс24</a>.</p>\n<h2>Частые ошибки в требованиях</h2>\n<ul>\n<li>Список из ста функций без приоритета. Подрядчик посчитает всё, и смета вырастет втрое.</li>\n<li>Нет цифр по объёму. «Перенести базу» может быть работой на час или на две недели.</li>\n<li>Требования пишет только ИТ или только продажи. Нужны оба: один знает системы, другой процесс.</li>\n<li>Забыты права доступа. Кто видит чужие сделки и цифры, лучше решить до запуска.</li>\n</ul>\n<h2>Когда подробный чек-лист не нужен</h2>\n<p>Если в команде до пяти человек, одна воронка и нет учётной системы, хватит короткого письма: сколько людей, откуда заявки, нужен ли WhatsApp. Такой проект укладывается в стандартную настройку, и подробное ТЗ будет стоить дороже самой работы.</p>",
+  "mid": [
+   "Пришлите бриф, посчитаем смету",
+   "Заполните разделы как получится, остальное уточним на созвоне и пришлём смету в AED с перечнем работ",
+   "Получить смету"
+  ],
+  "faq": [
+   [
+    "Что включить в требования к CRM?",
+    "Пользователей и роли, воронки, каналы заявок, интеграции, перенос данных, юрлица и валюты, отчёты, языки и обучение. По каждому разделу цифру, а не общее описание."
+   ],
+   [
+    "Зачем писать требования до запроса смет?",
+    "Чтобы подрядчики считали одну и ту же работу. Тогда сметы можно сравнить построчно, а не по итоговой цифре."
+   ],
+   [
+    "Кто должен писать требования к CRM?",
+    "Руководитель продаж вместе с человеком, который знает учётную систему и ИТ. Окончательно утверждает тот, кто платит за проект."
+   ],
+   [
+    "Сколько стоит CRM по такому брифу?",
+    "Для условной компании на 25 человек с WhatsApp и интеграцией с учётом первый год выходит около 24 900 AED по нашему прайсу без НДС."
+   ],
+   [
+    "Можно ли начать без интеграции с учётом?",
+    "Да. Часто разумно запустить продажи на стандартной настройке, а интеграцию добавить через месяц-два, когда команда привыкнет к CRM."
+   ]
+  ],
+  "cta": [
+   "Поможем собрать требования к CRM",
+   "Напишите, сколько у вас пользователей, воронок и учётная система. Пришлём заготовку брифа и предварительную смету в AED"
+  ],
+  "related": [
+   [
+    "/journal/crm-implementation-cost-dubai",
+    "Сколько стоит внедрение CRM в Дубае"
+   ],
+   [
+    "/journal/choose-bitrix24-partner-uae",
+    "Как выбрать партнёра Битрикс24 в ОАЭ"
+   ],
+   [
+    "/journal/bitrix24-plan-10-25-50-users",
+    "Тариф Битрикс24 на 10, 25 или 50 человек"
+   ]
+  ]
+ },
+ "en": {
+  "title": "CRM requirements checklist before you ask for quotes | MakeBiz",
+  "desc": "CRM requirements checklist to send before asking for quotes: eight sections, the numbers to prepare, a sample brief in AED and how to compare vendors.",
+  "h1": "CRM requirements checklist: eight sections to send vendors before they quote",
+  "crumb": "CRM requirements checklist",
+  "lead": "Send three vendors the same email saying \"we need a CRM for the sales team\" and you get three quotes that cannot be compared: one prices a single pipeline, another an accounting integration, the third five years of history migration. The problem is not the vendors but the request. The checklist below turns \"we need a CRM\" into a task everyone prices the same way.",
+  "answer": "Before asking for CRM quotes, write your requirements in eight sections: users and roles, pipelines, channels, integrations, data migration, legal entities and currencies, reports, languages and training. Each section needs a number, not a \"we need\". With such a brief, vendors price the same scope and their quotes can be compared line by line.",
+  "body": "<h2>Eight sections of the checklist</h2>\n<table><thead><tr><th>Section</th><th>What to write down</th><th>Example</th></tr></thead><tbody>\n<tr><td><b>Users and roles</b></td><td>How many people and in which roles: sales reps, managers, finance</td><td>25 users, 3 of them managers</td></tr>\n<tr><td><b>Pipelines</b></td><td>How many pipelines and how they differ</td><td>2 pipelines: new and repeat customers</td></tr>\n<tr><td><b>Channels</b></td><td>Where requests come from</td><td>WhatsApp, website, phone, email</td></tr>\n<tr><td><b>Integrations</b></td><td>Which accounting system and what to exchange</td><td>Zoho Books: customers, invoices, payments</td></tr>\n<tr><td><b>Data migration</b></td><td>From where, how many records and for what period</td><td>3,000 contacts from a spreadsheet, deals for 2 years</td></tr>\n<tr><td><b>Legal entities and currencies</b></td><td>How many companies and which invoice currencies</td><td>1 legal entity, AED and USD</td></tr>\n<tr><td><b>Reports</b></td><td>Which numbers the manager reviews every week</td><td>Pipeline, plan versus actual, payments</td></tr>\n<tr><td><b>Languages and training</b></td><td>Portal and training language, number of groups</td><td>English and Russian, 2 groups</td></tr>\n</tbody></table>\n<p>Write a number in every row. \"We need an integration\" will be read differently by each vendor; \"Zoho Books, two-way exchange of customers, invoices and payments\" will be read the same way.</p>\n<h2>What to add on top</h2>\n<ul>\n<li>Timing: when you need to go live and whether there is a hard reason, such as the start of a season</li>\n<li>An owner on your side: who makes decisions and how many hours a week they can give the project</li>\n<li>What already exists: a Bitrix24 portal, an old CRM, spreadsheets, telephony</li>\n<li>What you do not need at the start. This line cuts the estimate more than any other</li>\n</ul>\n<h2>An illustrative brief and its budget</h2>\n<p>An illustrative trading company in Dubai: 25 users, two pipelines, WhatsApp, a Zoho Books integration and contacts migrated from a spreadsheet. At our list prices the first year looks like this:</p>\n<table><thead><tr><th>Item</th><th>AED</th></tr></thead><tbody>\n<tr><td><b>Standard CRM setup</b></td><td>10,000</td></tr>\n<tr><td><b>Accounting integration</b></td><td>10,000</td></tr>\n<tr><td><b>WhatsApp</b></td><td>500</td></tr>\n<tr><td><b>Bitrix24 Standard licence, 12 months billed annually</b></td><td>4,368</td></tr>\n<tr><td><b>First-year total</b></td><td>24,868</td></tr>\n</tbody></table>\n<p>MakeBiz Technologies prices exclude VAT; the licence is at the bitrix24.ae price as of 23 October 2026 at a rate of 3.6725. The second pipeline, reports and a small spreadsheet migration are discussed during the survey: if they go beyond the standard setup, the work is billed at AED 200 an hour. The company is illustrative. All prices are on the <a href=\"/ceny\">pricing page</a>.</p>\n<!--cta-->\n<h2>How to compare vendor replies</h2>\n<ol>\n<li>Ask every vendor to reply against the same eight sections, row by row.</li>\n<li>Check that each quote includes the licence, integration and support, or states clearly that it does not.</li>\n<li>Compare the whole first year, not the setup fee. The guide <a href=\"/journal/crm-implementation-cost-dubai\">on CRM implementation cost in Dubai</a> shows how.</li>\n<li>Ask for the hourly rate beyond the estimate and what counts as a change of scope.</li>\n<li>Ask to see a similar portal on screen rather than a slide deck.</li>\n</ol>\n<p>What else to check about the vendor itself is in the guide <a href=\"/journal/choose-bitrix24-partner-uae\">on choosing a Bitrix24 partner</a>.</p>\n<h2>Common mistakes in requirements</h2>\n<ul>\n<li>A list of a hundred features with no priorities. The vendor prices everything and the quote triples.</li>\n<li>No volumes. \"Migrate the database\" can be an hour of work or two weeks.</li>\n<li>Requirements written only by IT or only by sales. You need both: one knows the systems, the other the process.</li>\n<li>Access rights forgotten. Who sees other people's deals and numbers is best decided before launch.</li>\n</ul>\n<h2>When you do not need a detailed checklist</h2>\n<p>If the team is up to five people with one pipeline and no accounting system, a short email is enough: how many people, where requests come from, whether you need WhatsApp. Such a project fits the standard setup, and a detailed specification would cost more than the work itself.</p>",
+  "mid": [
+   "Send us your brief and we will quote",
+   "Fill in what you can; we will clarify the rest on a call and send an itemised estimate in AED",
+   "Get an estimate"
+  ],
+  "faq": [
+   [
+    "What should CRM requirements include?",
+    "Users and roles, pipelines, request channels, integrations, data migration, legal entities and currencies, reports, languages and training. A number for each section, not a general description."
+   ],
+   [
+    "Why write requirements before asking for quotes?",
+    "So vendors price the same work. Then you can compare quotes line by line rather than by the bottom line."
+   ],
+   [
+    "Who should write CRM requirements?",
+    "The head of sales together with someone who knows the accounting system and IT. The person paying for the project signs them off."
+   ],
+   [
+    "How much does a CRM cost for such a brief?",
+    "For an illustrative 25-person company with WhatsApp and an accounting integration, the first year comes to about AED 24,900 at our list prices excluding VAT."
+   ],
+   [
+    "Can we start without the accounting integration?",
+    "Yes. It often makes sense to launch sales on the standard setup and add the integration a month or two later, once the team is used to the CRM."
+   ]
+  ],
+  "cta": [
+   "We will help you write CRM requirements",
+   "Tell us how many users and pipelines you have and which accounting system you use. We will send a brief template and an initial estimate in AED"
+  ],
+  "related": [
+   [
+    "/journal/crm-implementation-cost-dubai",
+    "CRM implementation cost in Dubai"
+   ],
+   [
+    "/journal/choose-bitrix24-partner-uae",
+    "How to choose a Bitrix24 partner in the UAE"
+   ],
+   [
+    "/journal/bitrix24-plan-10-25-50-users",
+    "Bitrix24 plan for 10, 25 or 50 users"
+   ]
+  ]
+ }
+}

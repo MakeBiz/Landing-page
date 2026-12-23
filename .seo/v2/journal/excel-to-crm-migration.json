@@ -1,0 +1,114 @@
+{
+ "slug": "excel-to-crm-migration",
+ "date": "2026-12-23",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Переход с Excel на CRM: план на четыре недели | MakeBiz",
+  "desc": "Переход с Excel на CRM за четыре недели: какие колонки куда переносить, как почистить таблицу, условный пример с дублями и что умеет штатный импорт Битрикс24.",
+  "h1": "Переход с Excel на CRM: как перенести таблицу клиентов в Битрикс24 за четыре недели",
+  "crumb": "Переход с Excel на CRM",
+  "lead": "Таблица клиентов работает, пока с ней работает один человек. Когда менеджеров трое, в ней появляются три версии одного клиента, цвет ячейки заменяет статус сделки, а история переписки живёт в телефонах. Переезд в CRM решает это, если готовиться к нему как к проекту, а не как к загрузке файла.",
+  "answer": "Переход с Excel на CRM занимает около четырёх недель: неделя на разбор и чистку таблицы, неделя на настройку воронки и полей, неделя на импорт и проверку, неделя работы параллельно с последующим отключением таблицы. Главная работа не в импорте, а в чистке: дубли, телефоны без кода страны и колонки, которые никто не заполнял.",
+  "body": "<h2>Четыре недели переезда</h2>\n<table><thead><tr><th>Неделя</th><th>Что делаем</th><th>Результат</th></tr></thead><tbody>\n<tr><td><b>1</b></td><td>Разбираем таблицу: колонки, дубли, форматы</td><td>Чистый файл и список полей</td></tr>\n<tr><td><b>2</b></td><td>Настраиваем воронку, поля и права в CRM</td><td>Портал, в который есть куда загружать</td></tr>\n<tr><td><b>3</b></td><td>Импорт и проверка на выборке</td><td>Клиенты и сделки в CRM</td></tr>\n<tr><td><b>4</b></td><td>Работа параллельно, затем таблицу закрывают на запись</td><td>Команда работает только в CRM</td></tr>\n</tbody></table>\n<p>Четвёртая неделя самая трудная. Если таблицу не закрыть на запись, через месяц половина команды снова будет в ней.</p>\n<h2>Какие колонки куда переносить</h2>\n<table><thead><tr><th>Колонка в таблице</th><th>Куда в CRM</th><th>Что проверить</th></tr></thead><tbody>\n<tr><td><b>Название компании</b></td><td>Компания</td><td>Одинаковое написание у всех строк</td></tr>\n<tr><td><b>Имя, должность</b></td><td>Контакт</td><td>Один человек в одной строке</td></tr>\n<tr><td><b>Телефон</b></td><td>Контакт, поле телефона</td><td>Международный формат с кодом страны, например +971</td></tr>\n<tr><td><b>Email</b></td><td>Контакт</td><td>Без пробелов и двух адресов в одной ячейке</td></tr>\n<tr><td><b>Статус, цвет ячейки</b></td><td>Стадия сделки</td><td>Каждому цвету соответствует одна стадия</td></tr>\n<tr><td><b>Сумма</b></td><td>Сумма сделки</td><td>Валюта: AED, USD или другая</td></tr>\n<tr><td><b>Менеджер</b></td><td>Ответственный</td><td>Имя совпадает с пользователем в портале</td></tr>\n<tr><td><b>Комментарии</b></td><td>Комментарий в карточке</td><td>Длинные заметки переносим как есть, разбирать не нужно</td></tr>\n</tbody></table>\n<p>Колонки, которые заполнены меньше чем в десятой части строк, обычно не нужны. Их можно оставить в архивной копии таблицы.</p>\n<h2>Что умеет штатный импорт Битрикс24</h2>\n<p>Встроенный импорт принимает файл CSV и создаёт лиды, сделки, контакты и компании. Сделки он только создаёт, обновлять существующие не умеет, поэтому повторную загрузку того же файла делают через контроль дублей. Сделку с несколькими товарами описывают несколькими строками с одинаковым идентификатором. Запускает импорт администратор или сотрудник с нужными правами. Подробнее об ограничениях и переносе истории в <a href=\"/news/chto-perenosit-pri-smene-crm\">заметке о смене CRM</a>.</p>\n<!--cta-->\n<h2>Условный пример: таблица на 3 200 строк</h2>\n<p>Условная компания в Дубае ведёт клиентов в одной таблице на 3 200 строк. При разборе выясняется, что 12% строк это дубли: один клиент записан дважды с разным написанием или с двумя номерами. Это 384 строки. После склейки остаётся 2 816 клиентов.</p>\n<p>Склеивать дубли проще в файле, пока это обычные строки, чем потом в портале, где к каждой карточке уже привязаны дела. Как искать и объединять дубли, если они всё же попали в CRM, показано в гайде <a href=\"/journal/crm-duplicate-contacts-merge\">о дублях контактов</a>.</p>\n<p>Перенос данных считается отдельно от стандартной настройки CRM от 10 000 AED: чистка и импорт идут по ставке 200 AED в час, а число часов мы называем после того, как посмотрим файл. Компания и цифры условные, цены на <a href=\"/ceny\">странице цен</a>.</p>\n<h2>Пять ошибок при переходе с Excel</h2>\n<ul>\n<li>Переносить всё подряд, включая клиентов десятилетней давности.</li>\n<li>Не приводить телефоны к одному формату. Без этого не заработают ни телефония, ни поиск по номеру.</li>\n<li>Оставить таблицу открытой на запись «на всякий случай».</li>\n<li>Делать импорт без проверки на выборке из 20-30 строк.</li>\n<li>Не назначить, кто отвечает за чистоту базы после переезда.</li>\n</ul>\n<h2>Когда переходить рано</h2>\n<p>Если клиентов несколько десятков, менеджер один и новых заявок мало, таблица пока справляется. Переходить стоит, когда в таблице работают больше двух человек, клиенты пишут в WhatsApp и руководителю нужны отчёты без ручной сборки. Что нужно небольшой команде на старте, разобрано в гайде <a href=\"/journal/small-business-crm-uae\">о CRM для малого бизнеса</a>.</p>",
+  "mid": [
+   "Перенесём вашу таблицу в Битрикс24",
+   "Посмотрим таблицу, скажем, что переносить, а что оставить, и назовём срок и смету в AED",
+   "Обсудить переезд"
+  ],
+  "faq": [
+   [
+    "Сколько времени занимает переход с Excel на CRM?",
+    "Около четырёх недель: разбор и чистка таблицы, настройка CRM, импорт с проверкой и неделя параллельной работы, после которой таблицу закрывают."
+   ],
+   [
+    "Можно ли просто загрузить Excel в Битрикс24?",
+    "Да, штатный импорт принимает CSV и создаёт лиды, сделки, контакты и компании. Но без чистки дублей и форматов в CRM переедет тот же беспорядок."
+   ],
+   [
+    "Что делать с дублями в таблице?",
+    "Склеить их до импорта, пока это обычные строки. После загрузки дубли тоже объединяются, но к ним уже привязаны дела и история."
+   ],
+   [
+    "Нужно ли переносить старых клиентов?",
+    "Только тех, с кем вы работаете или собираетесь работать. Остальных лучше оставить в архивной копии таблицы."
+   ],
+   [
+    "Сколько стоит переход с Excel на CRM?",
+    "Стандартная настройка CRM стоит от 10 000 AED, перенос и чистка таблицы считаются отдельно по 200 AED в час. Число часов зависит от объёма и состояния файла."
+   ]
+  ],
+  "cta": [
+   "Переедем с Excel на CRM без потерь",
+   "Пришлите описание таблицы: сколько строк, какие колонки и кто в ней работает. Предложим план переезда и смету в AED"
+  ],
+  "related": [
+   [
+    "/news/chto-perenosit-pri-smene-crm",
+    "Что переносить при смене CRM"
+   ],
+   [
+    "/journal/crm-duplicate-contacts-merge",
+    "Дубли контактов в CRM: как найти и объединить"
+   ],
+   [
+    "/journal/small-business-crm-uae",
+    "CRM для малого бизнеса в ОАЭ"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Moving from Excel to a CRM: a four-week plan | MakeBiz",
+  "desc": "Moving from Excel to a CRM in four weeks: which columns go where, how to clean the spreadsheet, a duplicates example and what Bitrix24 import can do.",
+  "h1": "Moving from Excel to a CRM: how to move a customer spreadsheet into Bitrix24 in four weeks",
+  "crumb": "Moving from Excel to a CRM",
+  "lead": "A customer spreadsheet works while one person uses it. With three sales reps it soon holds three versions of the same customer, a cell colour stands in for the deal stage, and chat history lives on personal phones. Moving to a CRM fixes this if you treat it as a project rather than a file upload.",
+  "answer": "Moving from Excel to a CRM takes about four weeks: a week to review and clean the spreadsheet, a week to set up the pipeline and fields, a week to import and check, and a week of parallel work before the spreadsheet is closed. The main work is not the import but the clean-up: duplicates, phone numbers without a country code and columns nobody filled in.",
+  "body": "<h2>Four weeks of migration</h2>\n<table><thead><tr><th>Week</th><th>What happens</th><th>Result</th></tr></thead><tbody>\n<tr><td><b>1</b></td><td>Review the spreadsheet: columns, duplicates, formats</td><td>A clean file and a list of fields</td></tr>\n<tr><td><b>2</b></td><td>Set up the pipeline, fields and access rights</td><td>A portal ready to receive data</td></tr>\n<tr><td><b>3</b></td><td>Import and check on a sample</td><td>Customers and deals in the CRM</td></tr>\n<tr><td><b>4</b></td><td>Parallel work, then the spreadsheet is locked for editing</td><td>The team works only in the CRM</td></tr>\n</tbody></table>\n<p>Week four is the hardest. If the spreadsheet is not locked, half the team will be back in it within a month.</p>\n<h2>Which columns go where</h2>\n<table><thead><tr><th>Spreadsheet column</th><th>Where in the CRM</th><th>What to check</th></tr></thead><tbody>\n<tr><td><b>Company name</b></td><td>Company</td><td>The same spelling in every row</td></tr>\n<tr><td><b>Name, job title</b></td><td>Contact</td><td>One person per row</td></tr>\n<tr><td><b>Phone</b></td><td>Contact, phone field</td><td>International format with country code, such as +971</td></tr>\n<tr><td><b>Email</b></td><td>Contact</td><td>No spaces and no two addresses in one cell</td></tr>\n<tr><td><b>Status, cell colour</b></td><td>Deal stage</td><td>Each colour maps to one stage</td></tr>\n<tr><td><b>Amount</b></td><td>Deal amount</td><td>Currency: AED, USD or other</td></tr>\n<tr><td><b>Sales rep</b></td><td>Responsible person</td><td>The name matches a portal user</td></tr>\n<tr><td><b>Comments</b></td><td>Comment in the record</td><td>Move long notes as they are, no need to sort them</td></tr>\n</tbody></table>\n<p>Columns filled in for less than a tenth of rows are usually not needed. Keep them in an archive copy of the spreadsheet.</p>\n<h2>What the standard Bitrix24 import can do</h2>\n<p>The built-in import takes a CSV file and creates leads, deals, contacts and companies. It only creates deals and cannot update existing ones, so a second upload of the same file goes through duplicate control. A deal with several products is described in several rows with the same ID. The import is run by an administrator or an employee with the right permissions. More on the limits and on moving history is in our <a href=\"/news/chto-perenosit-pri-smene-crm\">note on changing CRM</a>.</p>\n<!--cta-->\n<h2>Illustrative example: a spreadsheet of 3,200 rows</h2>\n<p>An illustrative company in Dubai keeps customers in one spreadsheet of 3,200 rows. The review shows that 12% of rows are duplicates: the same customer written twice with different spelling or with two numbers. That is 384 rows. After merging, 2,816 customers remain.</p>\n<p>Merging duplicates is easier in the file, while they are plain rows, than later in the portal, where every record already has activities attached. How to find and merge duplicates that did reach the CRM is shown in the guide <a href=\"/journal/crm-duplicate-contacts-merge\">on duplicate contacts</a>.</p>\n<p>Data migration is priced separately from the standard CRM setup, which starts at AED 10,000: clean-up and import are billed at AED 200 an hour, and we name the number of hours after looking at the file. The company and figures are illustrative; prices are on the <a href=\"/ceny\">pricing page</a>.</p>\n<h2>Five mistakes when moving from Excel</h2>\n<ul>\n<li>Moving everything, including customers from ten years ago.</li>\n<li>Not bringing phone numbers to one format. Without it neither telephony nor search by number will work.</li>\n<li>Leaving the spreadsheet open for editing \"just in case\".</li>\n<li>Importing without first checking a sample of 20-30 rows.</li>\n<li>Not naming who keeps the database clean after the move.</li>\n</ul>\n<h2>When it is too early to move</h2>\n<p>If you have a few dozen customers, one sales rep and few new requests, the spreadsheet still copes. It is time to move when more than two people work in the spreadsheet, customers message you on WhatsApp and the manager needs reports without building them by hand. What a small team needs at the start is covered in the guide <a href=\"/journal/small-business-crm-uae\">on CRM for small business</a>.</p>",
+  "mid": [
+   "We will move your spreadsheet into Bitrix24",
+   "We look at the spreadsheet, tell you what to move and what to leave, and quote the timeline and cost in AED",
+   "Discuss the move"
+  ],
+  "faq": [
+   [
+    "How long does it take to move from Excel to a CRM?",
+    "About four weeks: review and clean-up of the spreadsheet, CRM setup, import with checks and a week of parallel work, after which the spreadsheet is closed."
+   ],
+   [
+    "Can I just upload Excel into Bitrix24?",
+    "Yes, the standard import takes CSV and creates leads, deals, contacts and companies. But without cleaning duplicates and formats, the same mess moves into the CRM."
+   ],
+   [
+    "What should we do with duplicates in the spreadsheet?",
+    "Merge them before the import, while they are plain rows. Duplicates can be merged after the upload too, but by then activities and history are attached to them."
+   ],
+   [
+    "Do we need to move old customers?",
+    "Only those you work with or plan to work with. Leave the rest in an archive copy of the spreadsheet."
+   ],
+   [
+    "How much does moving from Excel to a CRM cost?",
+    "The standard CRM setup starts at AED 10,000, and migrating and cleaning the spreadsheet is priced separately at AED 200 an hour. The number of hours depends on the size and state of the file."
+   ]
+  ],
+  "cta": [
+   "Move from Excel to a CRM without losing data",
+   "Describe your spreadsheet: how many rows, which columns and who works in it. We will propose a migration plan and an estimate in AED"
+  ],
+  "related": [
+   [
+    "/news/chto-perenosit-pri-smene-crm",
+    "What to move when changing CRM"
+   ],
+   [
+    "/journal/crm-duplicate-contacts-merge",
+    "Duplicate contacts in CRM: how to find and merge"
+   ],
+   [
+    "/journal/small-business-crm-uae",
+    "CRM for small business in the UAE"
+   ]
+  ]
+ }
+}

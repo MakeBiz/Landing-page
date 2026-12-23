@@ -1,0 +1,114 @@
+{
+ "slug": "generative-ai-business-processes",
+ "date": "2026-12-23",
+ "rubric_ru": "ИИ-агенты",
+ "rubric_en": "AI agents",
+ "ru": {
+  "title": "Генеративный ИИ в бизнес-процессах: 5 типов задач | MakeBiz",
+  "desc": "Как внедрить генеративный ИИ в бизнес-процессы: пять типов задач, где он полезен, проверка на 50 реальных примерах, условный расчёт часов и бюджет в AED.",
+  "h1": "Как внедрить генеративный ИИ в бизнес-процессы: пять типов задач и проверка на 50 примерах",
+  "crumb": "Генеративный ИИ в бизнес-процессах",
+  "lead": "Генеративный ИИ полезен в тех шагах процесса, где человек читает или пишет текст по понятным правилам. Если разложить процесс на шаги и найти такие, внедрение становится инженерной задачей, а не экспериментом.",
+  "answer": "Генеративный ИИ встраивают в процесс не целиком, а в отдельные шаги одного из пяти типов: черновик текста, извлечение полей из документа, сортировка входящих, сводка и ответ по базе знаний. Каждый шаг сначала проверяют на 50 реальных примерах из своей работы и сравнивают с человеком. Один ИИ-агент у MakeBiz Technologies стоит от 5 000 AED, поддержка 10% от стоимости внедрения в месяц.",
+  "body": "<h2>Пять типов задач</h2>\n<table><thead><tr><th>Тип задачи</th><th>Пример в процессе</th><th>Как проверять</th><th>Цена ошибки</th></tr></thead><tbody>\n<tr><td><b>Черновик текста</b></td><td>Ответ клиенту, коммерческое предложение, письмо поставщику</td><td>Человек читает и отправляет</td><td>Низкая, если человек проверяет</td></tr>\n<tr><td><b>Извлечение полей</b></td><td>Номер счёта, сумма, TRN, сроки из документа</td><td>Сверка с оригиналом</td><td>Средняя: ошибка в сумме попадёт в учёт</td></tr>\n<tr><td><b>Сортировка входящих</b></td><td>Тема письма, отдел, срочность заявки</td><td>Доля верно направленных</td><td>Низкая: заявку переадресуют</td></tr>\n<tr><td><b>Сводка</b></td><td>Итог встречи, звонка, переписки</td><td>Участник подтверждает</td><td>Низкая</td></tr>\n<tr><td><b>Ответ по базе знаний</b></td><td>Ответ сотруднику по внутренним правилам со ссылкой</td><td>Ссылка на источник</td><td>Средняя: устаревшая статья даст устаревший ответ</td></tr>\n</tbody></table>\n<p>Задачи, где ИИ сам принимает решение с высокой ценой ошибки, например одобряет платёж, на старте лучше не брать. Как разделить шаги процесса между роботом CRM, агентом и человеком, разобрано в гайде <a href=\"/journal/ai-agent-in-business-process\">о месте ИИ-агента в процессе</a>.</p>\n<h2>Как проверить шаг на 50 примерах</h2>\n<ol>\n<li>Возьмите 50 реальных примеров из прошлого месяца: писем, заявок или документов.</li>\n<li>Запишите, что с каждым сделал человек: куда отправил заявку, какие поля внёс, что ответил.</li>\n<li>Пропустите те же 50 примеров через ИИ.</li>\n<li>Сравните: сколько результатов совпало с человеком, сколько требует правки, сколько неверных.</li>\n<li>Заранее назначьте порог. Например, для сортировки писем 90% верных, для извлечения сумм 98% с обязательной проверкой.</li>\n</ol>\n<p>Пятьдесят примеров мало для статистики, но достаточно, чтобы понять, стоит ли идти дальше. Если ИИ ошибается в каждом пятом, проблема обычно не в модели, а в том, что правила процесса не записаны.</p>\n<!--cta-->\n<h2>Условный пример: входящие письма</h2>\n<p>Условная сервисная компания в Дубае получает 900 писем в месяц на общий адрес. Сотрудник тратит 3 минуты на каждое: прочитать, понять тему, переслать в нужный отдел. Это 2 700 минут, 45 часов в месяц.</p>\n<p>ИИ сортирует письма, человек проверяет каждое за 30 секунд. Это 450 минут, 7,5 часа. Освобождается 37,5 часа в месяц.</p>\n<p>Бюджет первого года: один агент 5 000 AED разово и поддержка 10% от стоимости внедрения, 500 AED в месяц. За год 5 000 + 500 × 12 = 11 000 AED. Компания условная, цены без НДС по нашей <a href=\"/ceny\">странице цен</a>.</p>\n<h2>Что подготовить до старта</h2>\n<ul>\n<li>Описание шага: что на входе, что на выходе, какие правила</li>\n<li>50 примеров с правильными ответами</li>\n<li>Ответственного, который проверяет результаты в пилоте</li>\n<li>Доступы к почте, CRM или папке с документами</li>\n<li>Цифру, по которой решите, удался ли пилот</li>\n</ul>\n<p>Последовательность по неделям на первые три месяца собрана в гайде <a href=\"/journal/ai-adoption-plan\">о плане внедрения ИИ на 90 дней</a>.</p>\n<h2>Кто отвечает за результат</h2>\n<p>У каждого шага с ИИ должен быть владелец из команды: он проверяет результаты в пилоте, собирает ошибки и решает, когда расширять. Без такого человека пилот быстро превращается в демонстрацию, которой никто не пользуется. Обычно это руководитель отдела, где работает процесс, а не ИТ.</p>\n<h2>Когда генеративный ИИ не нужен</h2>\n<p>Если работы мало, правило простое и укладывается в «если, то», хватит робота CRM. Если правила процесса меняются каждую неделю, сначала их стоит записать. А решения с высокой ценой ошибки, например выбор поставщика на крупный контракт, остаются за человеком при любом уровне ИИ.</p>",
+  "mid": [
+   "Проверим ваш процесс на реальных примерах",
+   "Покажем ИИ на ваших письмах, заявках или документах за 30-40 минут, демо бесплатно",
+   "Записаться на демо"
+  ],
+  "faq": [
+   [
+    "Как внедрить генеративный ИИ в бизнес-процессы?",
+    "Разложите процесс на шаги, найдите те, где человек читает или пишет текст по правилам, и проверьте ИИ на 50 реальных примерах. Расширяйте только после того, как результат достиг заранее назначенного порога."
+   ],
+   [
+    "Какие задачи лучше всего отдавать генеративному ИИ?",
+    "Черновики текстов, извлечение полей из документов, сортировку входящих, сводки встреч и ответы по базе знаний."
+   ],
+   [
+    "Нужно ли проверять результаты ИИ?",
+    "Да, особенно на старте. Когда доля ошибок низкая и стабильная, проверку можно сделать выборочной, но ответственный человек остаётся."
+   ],
+   [
+    "Сколько стоит внедрение генеративного ИИ?",
+    "Один ИИ-агент у MakeBiz Technologies от 5 000 AED, пакет из нескольких агентов 10 000 AED, поддержка 10% от стоимости внедрения в месяц."
+   ],
+   [
+    "Чем генеративный ИИ отличается от робота CRM?",
+    "Робот выполняет правило «если, то». Генеративный ИИ понимает смысл текста: может прочитать письмо, извлечь поля из документа или написать черновик ответа."
+   ]
+  ],
+  "cta": [
+   "Найдём шаг процесса для генеративного ИИ",
+   "Опишите процесс и сколько единиц работы в месяц. Предложим, какой шаг отдать ИИ, и назовём бюджет в AED"
+  ],
+  "related": [
+   [
+    "/journal/ai-adoption-plan",
+    "Внедрение ИИ в компанию: план на 90 дней"
+   ],
+   [
+    "/journal/ai-agent-in-business-process",
+    "Где в бизнес-процессе встаёт ИИ-агент"
+   ],
+   [
+    "/journal/ai-agents-for-business-cost",
+    "ИИ-агенты для бизнеса: что входит и сколько стоит"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Generative AI in business processes: 5 task types | MakeBiz",
+  "desc": "How to implement generative AI in business processes: five task types where it helps, a test on 50 real examples, a time saving and a budget in AED.",
+  "h1": "How to implement generative AI in business processes: five task types and a 50-example test",
+  "crumb": "Generative AI in business processes",
+  "lead": "Generative AI helps in the process steps where a person reads or writes text by clear rules. Once you break a process into steps and find those, implementation becomes an engineering task rather than an experiment.",
+  "answer": "Generative AI is built into a process not as a whole but into individual steps of five types: drafting text, extracting fields from documents, sorting incoming requests, summarising and answering from a knowledge base. Each step is first tested on 50 real examples from your own work and compared with a person. One AI agent from MakeBiz Technologies starts at AED 5,000, with maintenance at 10% of the implementation cost a month.",
+  "body": "<h2>Five task types</h2>\n<table><thead><tr><th>Task type</th><th>Example in a process</th><th>How to check it</th><th>Cost of an error</th></tr></thead><tbody>\n<tr><td><b>Drafting text</b></td><td>A reply to a customer, a quote, a letter to a supplier</td><td>A person reads and sends it</td><td>Low, if a person checks</td></tr>\n<tr><td><b>Extracting fields</b></td><td>Invoice number, amount, TRN and dates from a document</td><td>Comparison with the original</td><td>Medium: a wrong amount reaches the books</td></tr>\n<tr><td><b>Sorting incoming items</b></td><td>Email topic, department, urgency of a request</td><td>Share routed correctly</td><td>Low: the request gets forwarded</td></tr>\n<tr><td><b>Summarising</b></td><td>Outcome of a meeting, call or chat</td><td>A participant confirms it</td><td>Low</td></tr>\n<tr><td><b>Answering from a knowledge base</b></td><td>An answer to an employee on internal rules, with a link</td><td>Link to the source</td><td>Medium: an outdated article gives an outdated answer</td></tr>\n</tbody></table>\n<p>Steps where AI makes a decision with a high cost of error on its own, such as approving a payment, are best left out at the start. How to split process steps between a CRM rule, an agent and a person is covered in the guide <a href=\"/journal/ai-agent-in-business-process\">on where an AI agent fits</a>.</p>\n<h2>How to test a step on 50 examples</h2>\n<ol>\n<li>Take 50 real examples from last month: emails, requests or documents.</li>\n<li>Record what a person did with each one: where the request went, which fields were entered, what the reply said.</li>\n<li>Run the same 50 examples through AI.</li>\n<li>Compare: how many results match the person, how many need editing, how many are wrong.</li>\n<li>Set the threshold in advance. For example, 90% correct for sorting emails, 98% for extracting amounts with a mandatory check.</li>\n</ol>\n<p>Fifty examples are too few for statistics but enough to decide whether to go further. If AI gets every fifth item wrong, the problem is usually not the model but the fact that the process rules are not written down.</p>\n<!--cta-->\n<h2>Illustrative example: incoming email</h2>\n<p>An illustrative service company in Dubai receives 900 emails a month at a shared address. An employee spends 3 minutes on each: read it, understand the topic, forward it to the right team. That is 2,700 minutes, or 45 hours a month.</p>\n<p>AI sorts the emails and a person checks each one in 30 seconds. That is 450 minutes, or 7.5 hours. The saving is 37.5 hours a month.</p>\n<p>First-year budget: one agent at AED 5,000 one-off and maintenance at 10% of the implementation cost, AED 500 a month. Over a year that is 5,000 + 500 × 12 = AED 11,000. The company is illustrative; prices exclude VAT and come from our <a href=\"/ceny\">pricing page</a>.</p>\n<h2>What to prepare before you start</h2>\n<ul>\n<li>A description of the step: input, output and rules</li>\n<li>50 examples with the correct answers</li>\n<li>An owner who checks the results during the pilot</li>\n<li>Access to the mailbox, CRM or document folder</li>\n<li>The number that will tell you whether the pilot worked</li>\n</ul>\n<p>A week-by-week sequence for the first three months is in the guide <a href=\"/journal/ai-adoption-plan\">on a 90-day AI adoption plan</a>.</p>\n<h2>Who owns the result</h2>\n<p>Every AI step needs an owner in the team: they check results during the pilot, collect errors and decide when to scale. Without such a person the pilot soon turns into a demo nobody uses. Usually it is the head of the department where the process runs, not IT.</p>\n<h2>When you do not need generative AI</h2>\n<p>If the volume is small and the rule fits an \"if this, then that\" pattern, a CRM automation rule is enough. If the process rules change every week, write them down first. And decisions with a high cost of error, such as choosing a supplier for a large contract, stay with a person whatever the level of AI.</p>",
+  "mid": [
+   "We will test your process on real examples",
+   "We show AI working on your own emails, requests or documents in 30-40 minutes, the demo is free",
+   "Book a demo"
+  ],
+  "faq": [
+   [
+    "How do you implement generative AI in business processes?",
+    "Break the process into steps, find those where a person reads or writes text by rules, and test AI on 50 real examples. Scale only after the result reaches a threshold you set in advance."
+   ],
+   [
+    "Which tasks suit generative AI best?",
+    "Drafting texts, extracting fields from documents, sorting incoming items, summarising meetings and answering from a knowledge base."
+   ],
+   [
+    "Do AI results need checking?",
+    "Yes, especially at the start. Once the error rate is low and stable, checks can become selective, but an accountable person stays in place."
+   ],
+   [
+    "How much does generative AI implementation cost?",
+    "One AI agent from MakeBiz Technologies starts at AED 5,000, a team of agents is AED 10,000, and maintenance is 10% of the implementation cost a month."
+   ],
+   [
+    "How is generative AI different from a CRM automation rule?",
+    "A rule follows \"if this, then that\". Generative AI understands the meaning of text: it can read an email, extract fields from a document or draft a reply."
+   ]
+  ],
+  "cta": [
+   "We will find the right step for generative AI",
+   "Describe the process and how many units of work you handle a month. We will suggest which step to give to AI and quote a budget in AED"
+  ],
+  "related": [
+   [
+    "/journal/ai-adoption-plan",
+    "AI adoption: a 90-day plan"
+   ],
+   [
+    "/journal/ai-agent-in-business-process",
+    "Where an AI agent fits in a business process"
+   ],
+   [
+    "/journal/ai-agents-for-business-cost",
+    "AI agents for business: scope and cost"
+   ]
+  ]
+ }
+}
