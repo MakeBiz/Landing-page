@@ -960,3 +960,221 @@ la_page(dict(path='/bitrix-security-systems', slug='bitrix-security-systems', cr
     svc=('CRM for security systems', 'Bitrix24 implementation for security system installation and maintenance companies in the UAE', 10000)))
 
 UPDATED, UPDATED_ISO = _LA_UPD4
+
+# ================================================================ Wave 5 (23.12.2026), EN
+# Sources and prices: see the RU block in landings_ae.py (Google results 23.12.2026, /ceny and /bitrix-licenses on 23.12.2026)
+LA_DATE5 = 'December 23, 2026'
+_LA_UPD5 = (UPDATED, UPDATED_ISO)
+UPDATED, UPDATED_ISO = LA_DATE5, '2026-12-23'
+
+def la5_tbl(rows, extra_note=''):
+    return la_tbl(['Work', 'Price', 'Terms'], rows, 'Prices as of ' + LA_DATE5 + ', excluding VAT' + extra_note + '. All prices on the ' + LA('/ceny', 'pricing page'))
+LA5_AGENT = ('AI agent on WhatsApp', 'from AED 5,000', 'one-off, maintenance 10% a month')
+LA5_SPEECH = ('Call speech analytics', 'from AED 1,000', 'a month for 5,000 minutes')
+
+# ---------------------------------------------------------------- 22. Law firms
+la_page(dict(path='/bitrix-law-firms', slug='bitrix-law-firms', crumb='CRM for law firms',
+    title='CRM for law firms in Dubai on Bitrix24 | MakeBiz',
+    desc='CRM for law firms and legal consultants in Dubai on Bitrix24: enquiries, consultations, matters, documents, deadlines, invoices. Setup from AED 10,000.',
+    eyebrow='CRM · law firms', h1='CRM for a <span>law firm</span>',
+    lead='Enquiries, matters, documents and invoices in one system with access rights',
+    answer='MakeBiz Technologies sets up CRM for law firms and legal consultants in Dubai on Bitrix24: enquiries from the website, WhatsApp and referrals, consultation booking, engagement letter and retainer, matters as a separate process with stages and deadlines, documents from templates, invoices and time tracking. Standard setup from AED 10,000, WhatsApp AED 500, processes for your practice AED 200 per hour. Prices as of ' + LA_DATE5 + '.',
+    cta='Discuss a practice CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 500', 'WhatsApp'), ('AED 200/hr', 'matters and documents'), ('Partner', 'Bitrix24')],
+    alt='CRM for a law firm',
+    sections=[
+        section('What we set up for a law firm', '', cards([
+            ('Enquiries', 'Website, WhatsApp, calls and referrals in one queue with the source'),
+            ('Consultation', 'Booking a lawyer slot, a reminder to the client, notes in the record'),
+            ('Engagement and retainer', 'Engagement letter from the deal, retainer invoice, payment check'),
+            ('Matters', 'A separate process with stages, a responsible lawyer and deadlines'),
+            ('Documents', 'Letters and powers of attorney from templates'),
+            ('Time and invoices', 'Lawyer time on tasks, client invoices by hours or stages'),
+        ], 3)),
+        section('Where a practice loses clients and money', '', cards([
+            ('An enquiry left unanswered', 'A WhatsApp message in the evening, another firm by morning'),
+            ('A deadline in one calendar', 'The lawyer is on leave and nobody remembers the matter deadline'),
+            ('Hours not recorded', 'Only half the work reached the invoice'),
+            ('Everyone sees everything', 'Client matters and documents are open to any employee'),
+        ], 2)),
+        section('Access, data and deadlines', '', la2_card('Matters run in ' + LA('/journal/bitrix24-smart-processes', 'smart processes') + ' with their own fields and rights: a lawyer sees their matters, a partner sees all. See our news on ' + LA('/news/prava-dostupa-v-crm-kto-chto-vidit', 'access rights') + ' and on ' + LA('/news/pdpl-i-crm-kakie-dannye-ne-sobirat', 'PDPL') + '. The lawyer sets deadlines, the CRM reminds. For a project model, see ' + LA('/bitrix-consulting', 'CRM for consulting firms')), tone='tint'),
+        section('Example: a practice with 8 lawyers', '', la2_card('An illustration, not a case. 8 lawyers and about 40 new enquiries a month. Setup AED 10,000, WhatsApp AED 500. Consultations, the matter process, document templates and time tracking at, say, 20 hours (AED 4,000): AED 14,500 one-off. Licence: Professional for 100 users AED 731 a month billed annually.')),
+    ],
+    table_title='What a law firm CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la5_tbl([LA2_SETUP, LA2_HOUR('Matters, document templates, time tracking'), LA2_WA, LA4_INT, LA2_SUP, LA2_LIC]),
+    mid=('We show how the CRM runs practice matters', 'Tell us about your practice, we show the scheme and the price', 'Book a demo'),
+    cases=['performia-crm', 'cdek-b2b', 'apartika-crm'],
+    faq=[
+        ('Does Bitrix24 work for a law firm?', 'Yes. Enquiries and engagements run in a pipeline, matters in a separate process with deadlines and rights, documents are built from templates.'),
+        ('How much does a law firm CRM cost in Dubai?', 'Standard setup from AED 10,000, WhatsApp AED 500, practice processes AED 200 per hour after a survey. The Bitrix24 licence is separate, from AED 180 a month.'),
+        ('Can access to matters be restricted?', 'Yes, rights are set by role: a lawyer sees their matters, an assistant only assigned ones, a partner the whole practice.'),
+        ('Can we bill by the hour?', 'Yes, lawyer time is recorded on matter tasks, and the client invoice is built from it by hours or by stages.'),
+    ],
+    form=('Let us discuss your practice CRM', 'Tell us how many lawyers you have and what matters you handle. We reply within a business day'),
+    svc=('CRM for law firms', 'Bitrix24 implementation for law firms and legal consultants in Dubai', 10000)))
+
+# ---------------------------------------------------------------- 23. Developers
+la_page(dict(path='/bitrix-developers', slug='bitrix-developers', crumb='CRM for developers',
+    title='CRM for real estate developers in the UAE: off-plan | MakeBiz',
+    desc='CRM for real estate developers in the UAE on Bitrix24: projects and units, reservations, brokers and commissions, payment plans, handover. From AED 10,000.',
+    eyebrow='CRM · real estate developers', h1='CRM for a <span>real estate developer</span>',
+    lead='Units, reservations, brokers and payment plans in one sales system',
+    answer='MakeBiz Technologies sets up CRM for real estate developers in the UAE on Bitrix24: projects, phases and units with statuses, leads from the website, portals and brokers, unit reservation, the sale agreement and buyer payment plan, broker commissions and handover. Standard setup from AED 10,000, sales processes AED 200 per hour, an AI agent on WhatsApp from AED 5,000. Prices as of ' + LA_DATE5 + '.',
+    cta='Discuss a developer CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 200/hr', 'units and payment plans'), ('from AED 5,000', 'AI agent on WhatsApp'), ('Partner', 'Bitrix24')],
+    alt='CRM for a real estate developer',
+    sections=[
+        section('What we set up for a developer', '', cards([
+            ('Projects and units', 'Phases, floors, types, price and status: available, reserved, sold'),
+            ('Leads', 'Website, portals, WhatsApp and brokers in one queue with the source'),
+            ('Reservation', 'A unit is held for a set period, then returns to sale'),
+            ('Brokers', 'Partner agencies and commission per sale'),
+            ('Payment plan', 'The buyer payment schedule, reminders and payment control'),
+            ('Handover', 'Inspection, handover act, transfer to service'),
+        ], 3)),
+        section('Where a developer loses sales', '', cards([
+            ('Inventory in a spreadsheet', 'Two sales managers promise the same unit'),
+            ('A broker left waiting', 'No update on the buyer they brought'),
+            ('A missed instalment', 'The next payment is late and nobody reminded the buyer'),
+            ('A launch without a queue', 'Hundreds of launch-day leads, nobody to sort them'),
+        ], 2)),
+        section('Brokers, currencies and launches', '', la2_card('Partner agencies work with their own deals, and sales sees who brought each buyer. Agencies should see ' + LA('/bitrix-real-estate', 'Bitrix24 for real estate agencies') + ' and our ' + LA('/journal/dubai-broker-pipeline-off-plan-secondary', 'broker pipeline guide') + '. Payments in AED and USD are covered in our news on ' + LA('/news/vyruchka-v-aed-i-usd-v-bitrix24', 'two currencies') + '. At launch an ' + LA('/ai-agents/rop', 'AI agent') + ' takes the first line on WhatsApp'), tone='tint'),
+        section('Example: a 300-unit project', '', la2_card('An illustration, not a case. 8 sales managers, 20 partner agencies. Setup AED 10,000, WhatsApp AED 500, inventory, reservations, payment plans and commissions at, say, 30 hours (AED 6,000): AED 16,500 one-off. Licence: Professional AED 731 a month billed annually.')),
+    ],
+    table_title='What a developer CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la5_tbl([LA2_SETUP, LA2_HOUR('Units, reservations, payment plans, brokers'), LA2_WA, LA5_AGENT, LA4_INT, LA2_LIC]),
+    mid=('We show inventory and payment plans in the CRM', 'Tell us about your projects, we show the scheme and the price', 'Book a demo'),
+    cases=['apartika-crm', 'cdek-b2b', 'performia-crm'],
+    faq=[
+        ('Does Bitrix24 work for a developer?', 'Yes. Units are kept as a catalogue with statuses, the sale runs in a pipeline, reservations and payment plans in separate processes, and brokers work with their own deals.'),
+        ('How much does a developer CRM cost in the UAE?', 'Standard setup from AED 10,000, sales processes AED 200 per hour after a survey, an AI agent from AED 5,000. The Bitrix24 licence is separate, from AED 180 a month.'),
+        ('Can we track broker commissions?', 'Yes, each deal has an agency and a rate, and a report shows accrued and paid amounts.'),
+        ('How is this different from an agency CRM?', 'An agency sells others\' properties, a developer sells its own inventory with reservations, payment plans and brokers.'),
+    ],
+    form=('Let us discuss your sales team CRM', 'Tell us how many projects and units are on sale and whether you work with brokers. We reply within a business day'),
+    svc=('CRM for real estate developers', 'Bitrix24 implementation for real estate developers in the UAE: units, reservations, brokers, payment plans', 10000)))
+
+# ---------------------------------------------------------------- 24. E-commerce
+la_page(dict(path='/bitrix-ecommerce', slug='bitrix-ecommerce', crumb='CRM for e-commerce',
+    title='CRM for e-commerce in the UAE on Bitrix24 | MakeBiz',
+    desc='CRM for online stores in the UAE on Bitrix24: website and WhatsApp orders, delivery, cash on delivery, returns, repeat sales. Setup from AED 10,000.',
+    eyebrow='CRM · e-commerce', h1='CRM for an <span>online store</span>',
+    lead='Orders, delivery, cash on delivery and returns in one system',
+    answer='MakeBiz Technologies sets up CRM for online stores in the UAE on Bitrix24: orders from the website and WhatsApp, order confirmation, delivery statuses, cash on delivery control, returns and exchanges, a customer base and repeat sales. Standard setup from AED 10,000, WhatsApp AED 500, store connection AED 200 per hour, an AI agent from AED 5,000. Prices as of ' + LA_DATE5 + '.',
+    cta='Discuss a store CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 500', 'WhatsApp'), ('AED 200/hr', 'store connection'), ('Partner', 'Bitrix24')],
+    alt='CRM for an online store',
+    sections=[
+        section('What we set up for an online store', '', cards([
+            ('Orders', 'Website and WhatsApp orders land in the CRM with products and amount'),
+            ('Confirmation', 'A message to the buyer before dispatch'),
+            ('Delivery', 'Courier status in the order, a task when delivery is late'),
+            ('Cash on delivery', 'Courier cash is matched to orders, the gap is visible'),
+            ('Returns', 'Request, reason, decision and refund'),
+            ('Repeat sales', 'Customer segments, reminders and campaigns'),
+        ], 3)),
+        section('Where a store loses money', '', cards([
+            ('A WhatsApp order lost', 'Nobody replied and the order went elsewhere'),
+            ('Refused deliveries', 'An unconfirmed order, a wasted courier trip'),
+            ('Courier cash not matched', 'Missing cash shows up a month later'),
+            ('One-time buyers', 'The customer base is not used and there are no repeat sales'),
+        ], 2)),
+        section('Store and accounting connection', '', la2_card('Orders come from your platform through a Market app, if one exists, or the API. ' + LA4_REST + '. Accounting exchange is an ' + LA('/bitrix-integrations', 'accounting integration') + '. An ' + LA('/ai-agents/rop', 'AI agent') + ' can answer on WhatsApp about stock and order status. WhatsApp message prices are in our ' + LA('/news/skolko-stoit-whatsapp-business-v-oae', 'news')), tone='tint'),
+        section('Example: a store with 3 operators', '', la2_card('An illustration, not a case. 3 operators. Setup AED 10,000, WhatsApp AED 500, store connection, delivery, cash matching and returns at, say, 15 hours (AED 3,000): AED 13,500 one-off. Licence: Standard for 50 users AED 364 a month billed annually.')),
+    ],
+    table_title='What an online store CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la5_tbl([LA2_SETUP, LA2_HOUR('Store connection, delivery, returns'), LA2_WA, LA5_AGENT, LA4_INT, LA2_LIC]),
+    mid=('We show the order path from WhatsApp to payment', 'Tell us about your store, we show the scheme and the price', 'Book a demo'),
+    cases=['cdek-b2b', 'apartika-crm', 'unilin-crm'],
+    faq=[
+        ('Does Bitrix24 work for an online store?', 'Yes. Orders run as deals with products, delivery statuses and returns in separate stages, and buyers build up a base for repeat sales.'),
+        ('How much does an online store CRM cost in the UAE?', 'Standard setup from AED 10,000, WhatsApp AED 500, store connection AED 200 per hour. An AI agent from AED 5,000. The Bitrix24 licence is separate, from AED 180 a month.'),
+        ('Can my website be connected?', 'Yes, through a ready Market app for your platform or through the API. A cloud portal needs a Vibe+ plan with REST API.'),
+        ('How do we control cash on delivery?', 'Each such order gets a payment status, and matching with the courier shows what has not arrived.'),
+    ],
+    form=('Let us discuss your store CRM', 'Tell us your store platform and how many orders you get a day. We reply within a business day'),
+    svc=('CRM for e-commerce', 'Bitrix24 implementation for online stores in the UAE: orders, delivery, cash on delivery, returns', 10000)))
+
+# ---------------------------------------------------------------- 25. Holiday homes
+la_page(dict(path='/bitrix-holiday-homes', slug='bitrix-holiday-homes', crumb='CRM for holiday homes',
+    title='CRM for holiday home operators in Dubai | MakeBiz',
+    desc='CRM for short-term rental operators in Dubai on Bitrix24: owners, units, bookings, guests on WhatsApp, cleaning, owner reports. Setup from AED 10,000.',
+    eyebrow='CRM · short-term rentals', h1='CRM for <span>holiday homes</span>',
+    lead='Owners, units, bookings, guests, cleaning and owner reports in one system',
+    answer='MakeBiz Technologies sets up CRM for holiday home operators in Dubai on Bitrix24: owner acquisition and management agreements, units with statuses, bookings from your booking system, guests on WhatsApp, cleaning and repairs between stays, and monthly owner reports. Standard setup from AED 10,000, WhatsApp AED 500, processes AED 200 per hour. Prices as of ' + LA_DATE5 + '.',
+    cta='Discuss a holiday homes CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 500', 'WhatsApp'), ('Apartika', '1,000+ properties in one CRM'), ('Partner', 'Bitrix24')],
+    alt='CRM for holiday homes',
+    sections=[
+        section('What we set up for holiday homes', '', cards([
+            ('Owners', 'An acquisition pipeline, income estimate and management agreement'),
+            ('Units', 'Address, photos, access and status'),
+            ('Bookings', 'Check-ins and check-outs from your booking system in the unit record'),
+            ('Guests', 'Pre-arrival questions, instructions and reviews on WhatsApp, guest history'),
+            ('Cleaning and repairs', 'A cleaner task after check-out, photos, repair requests'),
+            ('Owner report', 'Bookings, income and costs per unit'),
+        ], 3)),
+        section('Where an operator loses money', '', cards([
+            ('Cleaning not done', 'The guest arrived before the cleaner and the rating dropped'),
+            ('Owners in Excel', 'The monthly report takes a week'),
+            ('Guest questions at night', 'A guest writes at 2 am and nobody answers'),
+            ('No pipeline for new units', 'Owner enquiries get lost in the inbox'),
+        ], 2)),
+        section('Bookings, guests and real experience', '', la2_card('Bookings stay in the booking system; the CRM pulls check-ins through its API, if available, and builds tasks around them. A similar system is in the ' + LA('/keysy/apartika-crm', 'Apartika case') + ': over a thousand rental properties in one CRM and an AI agent that qualifies enquiries. An ' + LA('/ai-agents/rop', 'AI agent') + ' can answer guests on WhatsApp, cleaning runs in ' + LA('/journal/bitrix24-smart-processes', 'smart processes') + '. For long-term lettings see ' + LA('/bitrix-property-management', 'property management')), tone='tint'),
+        section('Example: an operator with 60 units', '', la2_card('An illustration, not a case. 60 units, 4 guest service staff and cleaning contractors. Setup AED 10,000, WhatsApp AED 500. Units, owners, cleaning and reports at, say, 20 hours (AED 4,000): AED 14,500 one-off, an AI agent for guests from AED 5,000. Licence: Standard AED 364 a month billed annually.')),
+    ],
+    table_title='What a holiday homes CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la5_tbl([LA2_SETUP, LA2_HOUR('Units, owners, cleaning, reports'), LA2_WA, LA5_AGENT, LA2_SUP, LA2_LIC]),
+    mid=('We show units, bookings and cleaning in one CRM', 'Tell us about your units, we show the scheme and the price', 'Book a demo'),
+    cases=['apartika-crm', 'cdek-b2b', 'performia-crm'],
+    faq=[
+        ('Does the CRM replace the booking system?', 'No, it stays. The CRM runs owners, guests, cleaning and reports and pulls check-ins through the API, if available.'),
+        ('How much does a holiday homes CRM cost in Dubai?', 'Standard setup from AED 10,000, WhatsApp AED 500, processes AED 200 per hour after a survey, an AI agent from AED 5,000. The Bitrix24 licence is separate, from AED 180 a month.'),
+        ('Can we send reports to owners?', 'Yes, a unit report is built from bookings, income and costs for the month and sent to the owner from a template.'),
+        ('How do cleaners and technicians work?', 'Through the Bitrix24 mobile app: they see tasks per unit, mark them done and attach photos.'),
+    ],
+    form=('Let us discuss a CRM for your units', 'Tell us how many units you run and which booking system you use. We reply within a business day'),
+    svc=('CRM for holiday homes', 'Bitrix24 implementation for holiday home operators in Dubai: owners, units, bookings, guests, cleaning', 10000)))
+
+# ---------------------------------------------------------------- 26. Car dealers
+la_page(dict(path='/bitrix-car-dealers', slug='bitrix-car-dealers', crumb='CRM for car dealers',
+    title='CRM for car dealers in Dubai on Bitrix24 | MakeBiz',
+    desc='CRM for car dealers and showrooms in Dubai on Bitrix24: leads, test drives, trade-in, finance, call monitoring. Setup from AED 10,000.',
+    eyebrow='CRM · car dealers', h1='CRM for a <span>car dealer</span>',
+    lead='Leads, test drives, trade-in and finance in one pipeline, every call checked',
+    answer='MakeBiz Technologies sets up CRM for car dealers and showrooms in Dubai on Bitrix24: leads from the website, portals, calls and WhatsApp, test drive booking, pipelines for new and used cars, trade-in, finance and insurance, handover and service. Standard setup from AED 10,000, WhatsApp AED 500, speech analytics from AED 1,000 a month. Prices as of ' + LA_DATE5 + '.',
+    cta='Discuss a dealer CRM', vis=V_BOARD,
+    chips=[('from AED 10,000', 'setup'), ('AED 500', 'WhatsApp'), ('HAVAL', '300,000+ call minutes a month'), ('Partner', 'Bitrix24')],
+    alt='CRM for a car dealer',
+    sections=[
+        section('What we set up for a car dealer', '', cards([
+            ('Leads', 'Website, portals, calls and WhatsApp in one queue'),
+            ('Test drive', 'Booking, a reminder, a follow-up task'),
+            ('Pipelines', 'New, used, trade-in, corporate'),
+            ('Finance', 'Bank and insurer stages, documents in the record'),
+            ('Handover and service', 'After handover the client moves to service'),
+            ('Call monitoring', 'Every call is scored against the script, ' + LA('/ai-agents/zvonki', 'speech analytics')),
+        ], 3)),
+        section('Where a dealer loses buyers', '', cards([
+            ('A reply a day later', 'The buyer is already at the showroom next door'),
+            ('A test drive with no call', 'No next contact after the drive'),
+            ('Trade-in on the side', 'The valuation lives outside the deal'),
+            ('Nobody listens to calls', 'A handful checked out of hundreds'),
+        ], 2)),
+        section('Call monitoring across a dealer network', '', la2_card('In the ' + LA('/keysy/haval-vector', 'HAVAL case') + ' speech analytics checks over 300,000 minutes of dealership calls a month against 40+ criteria, and weak calls go to a senior manager. The project is in Russia; the approach works for a UAE dealer too. Calls reach the record through telephony, see our news on ' + LA('/news/telefoniya-v-oae-dlya-crm', 'UAE telephony') + '. For rentals see ' + LA('/bitrix-car-rental', 'CRM for car rental')), tone='tint'),
+        section('Example: a showroom with 10 sales staff', '', la2_card('An illustration, not a case. 10 sales staff. Setup AED 10,000, WhatsApp AED 500, test drives, trade-in and finance at, say, 15 hours (AED 3,000): AED 13,500 one-off. Speech analytics AED 1,000 a month. Licence: Professional AED 731 a month billed annually.')),
+    ],
+    table_title='What a car dealer CRM costs', table_sub='Our work, the Bitrix24 licence is separate',
+    table=la5_tbl([LA2_SETUP, LA2_HOUR('Test drive, trade-in, finance'), LA2_WA, LA5_SPEECH, LA2_SUP, LA2_LIC]),
+    mid=('We review the buyer path in your showroom', 'Show us how a lead goes from the call to handover and we tell you where buyers are lost', 'Book a review'),
+    cases=['haval-vector', 'apartika-crm', 'cdek-b2b'],
+    faq=[
+        ('Does Bitrix24 work for a car dealer?', 'Yes. Leads, test drives, trade-in and finance are set up with pipelines and fields, calls and chats are saved in the deal, service runs in a separate pipeline.'),
+        ('How much does a car dealer CRM cost in Dubai?', 'Standard setup from AED 10,000, WhatsApp AED 500, custom work AED 200 per hour. Speech analytics from AED 1,000 a month. The Bitrix24 licence is separate, from AED 180 a month.'),
+        ('Can we run several showrooms?', 'Yes, each showroom has its own pipeline and management sees all.'),
+        ('How do we check sales calls?', 'Speech analytics scores every call against your script and shows the weak ones, as in the HAVAL network.'),
+    ],
+    form=('Let us discuss a CRM for your showroom', 'Tell us how many sales staff you have and where leads come from. We reply within a business day'),
+    svc=('CRM for car dealers', 'Bitrix24 implementation for car dealers and showrooms in Dubai', 10000)))
+
+UPDATED, UPDATED_ISO = _LA_UPD5

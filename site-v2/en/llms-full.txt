@@ -179,7 +179,7 @@ Bitrix24 for the way business runs in Dubai: industries, tax, calls, migration
 Real estate Real estate agency in Dubai Property Finder, Bayut and Dubizzle in the CRM, Trakheesi permits, RERA forms and commissions in AED Tax VAT, dirhams and e-invoicing 5% VAT, TRN and currencies in the CRM, ready for electronic invoices from 2027 Calls Telephony in the UAE Through a licensed du or e& line: calls from the CRM, call recordings, tasks for missed calls Choosing a CRM Bitrix24 or Zoho CRM An honest comparison: per-company or per-user pricing, own server, Zoho Books accounting Distribution Distribution and wholesale Warehouses and reservations, AED and USD price lists, dealers with credit limits and PDCs, sourcing with IntDoc Migration Moving from another CRM Kommo, HubSpot and spreadsheets: clients, deals and history move without stopping sales Health and beauty Clinics and salons Online booking, WhatsApp reminders, client consents and health data under UAE law Corporate services Business setup and consulting Long sales cycles, client documents, licence and visa deadlines, beneficial owners and KYC
 ## By task and industry
 Dedicated pages with scope and prices in AED
-Bitrix24 vs HubSpot Comparison for a UAE company Bitrix24 audit Portal review and fix plan Team training Bitrix24 by role, EN and RU CRM for car rental Bookings, deposits, WhatsApp CRM for logistics Quotes, shipments, B2B clients CRM for training centres Enrolment, payments, groups CRM for recruitment Candidates, jobs, clients AI-powered CRM CoPilot and AI agents Bitrix24 development REST API and integrations CRM for travel agencies Enquiries, bookings, payments CRM for event companies Budgets, vendors, projects CRM for agencies Retainers, tasks, hours CRM for insurance brokers Policies, renewals, claims CRM for property management Units, tenants, maintenance CRM for facility management Contracts, visits, technicians CRM for IT companies Renewals, support, projects CRM for accounting firms Retainers, deadlines, documents CRM for consulting firms Proposals, projects, hours CRM for manufacturers RFQs, dealers, orders CRM for solar companies Surveys, installs, maintenance CRM for security systems Quotes, installs, service calls
+Bitrix24 vs HubSpot Comparison for a UAE company Bitrix24 audit Portal review and fix plan Team training Bitrix24 by role, EN and RU CRM for car rental Bookings, deposits, WhatsApp CRM for logistics Quotes, shipments, B2B clients CRM for training centres Enrolment, payments, groups CRM for recruitment Candidates, jobs, clients AI-powered CRM CoPilot and AI agents Bitrix24 development REST API and integrations CRM for travel agencies Enquiries, bookings, payments CRM for event companies Budgets, vendors, projects CRM for agencies Retainers, tasks, hours CRM for insurance brokers Policies, renewals, claims CRM for property management Units, tenants, maintenance CRM for facility management Contracts, visits, technicians CRM for IT companies Renewals, support, projects CRM for accounting firms Retainers, deadlines, documents CRM for consulting firms Proposals, projects, hours CRM for manufacturers RFQs, dealers, orders CRM for solar companies Surveys, installs, maintenance CRM for security systems Quotes, installs, service calls CRM for law firms Consultations, matters, documents CRM for developers Units, reservations, payment plans CRM for e-commerce Orders, delivery, returns CRM for holiday homes Owners, bookings, cleaning CRM for car dealers Test drives, trade-in, calls
 ## Cases
 CDEK
 5 AI agents at work
@@ -4116,6 +4116,471 @@ Standard setup from AED 10,000, WhatsApp AED 500, processes AED 200 per hour aft
 Yes. A call has a deadline under the contract, the job goes to a technician, and the manager sees overdue calls.
 **Can we keep the equipment history of a site?**
 Yes, the site record holds the installed systems, work dates and photos, so it shows what is due for replacement.
+## Second direction: AI agents
+Once the CRM is set up, the next step is removing routine. Agents work inside Bitrix24, WhatsApp and Telegram
+### AI agents for sales, finance and procurement
+They answer clients on WhatsApp, review calls, watch the pipeline and the money. One agent from AED 5,000
+See AI agents
+
+---
+
+Page: https://makebiztechnologies.com/en/bitrix-law-firms
+Title: CRM for law firms in Dubai on Bitrix24 | MakeBiz
+
+CRM · law firms
+# CRM for a law firm
+Enquiries, matters, documents and invoices in one system with access rights
+MakeBiz Technologies sets up CRM for law firms and legal consultants in Dubai on Bitrix24: enquiries from the website, WhatsApp and referrals, consultation booking, engagement letter and retainer, matters as a separate process with stages and deadlines, documents from templates, invoices and time tracking. Standard setup from AED 10,000, WhatsApp AED 500, processes for your practice AED 200 per hour. Prices as of December 23, 2026.
+## What we set up for a law firm
+### Enquiries
+Website, WhatsApp, calls and referrals in one queue with the source
+### Consultation
+Booking a lawyer slot, a reminder to the client, notes in the record
+### Engagement and retainer
+Engagement letter from the deal, retainer invoice, payment check
+### Matters
+A separate process with stages, a responsible lawyer and deadlines
+### Documents
+Letters and powers of attorney from templates
+### Time and invoices
+Lawyer time on tasks, client invoices by hours or stages
+## What a law firm CRM costs
+Our work, the Bitrix24 licence is separate
+| Work | Price | Terms
+| Standard CRM setup | from AED 10,000 | up to 20 users, from 14 days
+| Matters, document templates, time tracking | AED 200 per hour | estimate before start
+| WhatsApp or another messenger | AED 500 | provider subscription separate
+| Accounting system integration | from AED 10,000 | Zoho Books, QuickBooks, Odoo
+| Support after launch | from AED 1,250 | a month, 5 hours
+| Bitrix24 licence | from AED 180 | a month, Basic for 5 users, billed annually
+Prices as of December 23, 2026, excluding VAT. All prices on the pricing page
+### We show how the CRM runs practice matters
+Tell us about your practice, we show the scheme and the price
+Book a demo
+## Where a practice loses clients and money
+### An enquiry left unanswered
+A WhatsApp message in the evening, another firm by morning
+### A deadline in one calendar
+The lawyer is on leave and nobody remembers the matter deadline
+### Hours not recorded
+Only half the work reached the invoice
+### Everyone sees everything
+Client matters and documents are open to any employee
+## Access, data and deadlines
+Matters run in smart processes with their own fields and rights: a lawyer sees their matters, a partner sees all. See our news on access rights and on PDPL . The lawyer sets deadlines, the CRM reminds. For a project model, see CRM for consulting firms
+## Example: a practice with 8 lawyers
+An illustration, not a case. 8 lawyers and about 40 new enquiries a month. Setup AED 10,000, WhatsApp AED 500. Consultations, the matter process, document templates and time tracking at, say, 20 hours (AED 4,000): AED 14,500 one-off. Licence: Professional for 100 users AED 731 a month billed annually.
+## Cases
+Real MakeBiz projects
+Performia
+110 working days to launch
+### sales, training, finance and end to end analytics
+Before sales, courses and finance lived apart
+After the whole cycle and end to end analytics in one window
+Education · Services · Bitrix24 and CRM · BI and analytics
+CDEK
+5 AI agents at work
+### corporate B2B on Bitrix24 with agents and analytics
+Before corporate clients spread across systems and handled by hand
+After management, support and analytics in one loop
+Sales and B2B · Logistics · Bitrix24 and CRM · AI agents · BI and analytics
+Apartico
+1,000+ properties in one CRM
+### property rental across Russia in one CRM
+Before listings, portals and enquiries handled by hand and apart
+After posting, enquiries, bookings and analytics in one CRM
+Real estate · Services · Bitrix24 and CRM · AI agents · BI and analytics
+## Contract and guarantees
+What you get besides the work itself
+### Under contract
+Contract with MakeBiz Technologies FZE LLC, invoices in dirhams, payment to a UAE company account. We can send the draft contract before the call
+### Fixed estimate
+Standard work at list price, complex work after a short survey: you see the scope and price before we start
+### Access and data stay yours
+Portal, server and accounts belong to your company. We work under a separate account and close access at the end
+### One team
+Implementation, support, integrations and AI agents by one team, no need to gather contractors
+## Questions and answers
+**Does Bitrix24 work for a law firm?**
+Yes. Enquiries and engagements run in a pipeline, matters in a separate process with deadlines and rights, documents are built from templates.
+**How much does a law firm CRM cost in Dubai?**
+Standard setup from AED 10,000, WhatsApp AED 500, practice processes AED 200 per hour after a survey. The Bitrix24 licence is separate, from AED 180 a month.
+**Can access to matters be restricted?**
+Yes, rights are set by role: a lawyer sees their matters, an assistant only assigned ones, a partner the whole practice.
+**Can we bill by the hour?**
+Yes, lawyer time is recorded on matter tasks, and the client invoice is built from it by hours or by stages.
+## Second direction: AI agents
+Once the CRM is set up, the next step is removing routine. Agents work inside Bitrix24, WhatsApp and Telegram
+### AI agents for sales, finance and procurement
+They answer clients on WhatsApp, review calls, watch the pipeline and the money. One agent from AED 5,000
+See AI agents
+
+---
+
+Page: https://makebiztechnologies.com/en/bitrix-developers
+Title: CRM for real estate developers in the UAE: off-plan | MakeBiz
+
+CRM · real estate developers
+# CRM for a real estate developer
+Units, reservations, brokers and payment plans in one sales system
+MakeBiz Technologies sets up CRM for real estate developers in the UAE on Bitrix24: projects, phases and units with statuses, leads from the website, portals and brokers, unit reservation, the sale agreement and buyer payment plan, broker commissions and handover. Standard setup from AED 10,000, sales processes AED 200 per hour, an AI agent on WhatsApp from AED 5,000. Prices as of December 23, 2026.
+## What we set up for a developer
+### Projects and units
+Phases, floors, types, price and status: available, reserved, sold
+### Leads
+Website, portals, WhatsApp and brokers in one queue with the source
+### Reservation
+A unit is held for a set period, then returns to sale
+### Brokers
+Partner agencies and commission per sale
+### Payment plan
+The buyer payment schedule, reminders and payment control
+### Handover
+Inspection, handover act, transfer to service
+## What a developer CRM costs
+Our work, the Bitrix24 licence is separate
+| Work | Price | Terms
+| Standard CRM setup | from AED 10,000 | up to 20 users, from 14 days
+| Units, reservations, payment plans, brokers | AED 200 per hour | estimate before start
+| WhatsApp or another messenger | AED 500 | provider subscription separate
+| AI agent on WhatsApp | from AED 5,000 | one-off, maintenance 10% a month
+| Accounting system integration | from AED 10,000 | Zoho Books, QuickBooks, Odoo
+| Bitrix24 licence | from AED 180 | a month, Basic for 5 users, billed annually
+Prices as of December 23, 2026, excluding VAT. All prices on the pricing page
+### We show inventory and payment plans in the CRM
+Tell us about your projects, we show the scheme and the price
+Book a demo
+## Where a developer loses sales
+### Inventory in a spreadsheet
+Two sales managers promise the same unit
+### A broker left waiting
+No update on the buyer they brought
+### A missed instalment
+The next payment is late and nobody reminded the buyer
+### A launch without a queue
+Hundreds of launch-day leads, nobody to sort them
+## Brokers, currencies and launches
+Partner agencies work with their own deals, and sales sees who brought each buyer. Agencies should see Bitrix24 for real estate agencies and our broker pipeline guide . Payments in AED and USD are covered in our news on two currencies . At launch an AI agent takes the first line on WhatsApp
+## Example: a 300-unit project
+An illustration, not a case. 8 sales managers, 20 partner agencies. Setup AED 10,000, WhatsApp AED 500, inventory, reservations, payment plans and commissions at, say, 30 hours (AED 6,000): AED 16,500 one-off. Licence: Professional AED 731 a month billed annually.
+## Cases
+Real MakeBiz projects
+Apartico
+1,000+ properties in one CRM
+### property rental across Russia in one CRM
+Before listings, portals and enquiries handled by hand and apart
+After posting, enquiries, bookings and analytics in one CRM
+Real estate · Services · Bitrix24 and CRM · AI agents · BI and analytics
+CDEK
+5 AI agents at work
+### corporate B2B on Bitrix24 with agents and analytics
+Before corporate clients spread across systems and handled by hand
+After management, support and analytics in one loop
+Sales and B2B · Logistics · Bitrix24 and CRM · AI agents · BI and analytics
+Performia
+110 working days to launch
+### sales, training, finance and end to end analytics
+Before sales, courses and finance lived apart
+After the whole cycle and end to end analytics in one window
+Education · Services · Bitrix24 and CRM · BI and analytics
+## Contract and guarantees
+What you get besides the work itself
+### Under contract
+Contract with MakeBiz Technologies FZE LLC, invoices in dirhams, payment to a UAE company account. We can send the draft contract before the call
+### Fixed estimate
+Standard work at list price, complex work after a short survey: you see the scope and price before we start
+### Access and data stay yours
+Portal, server and accounts belong to your company. We work under a separate account and close access at the end
+### One team
+Implementation, support, integrations and AI agents by one team, no need to gather contractors
+## Questions and answers
+**Does Bitrix24 work for a developer?**
+Yes. Units are kept as a catalogue with statuses, the sale runs in a pipeline, reservations and payment plans in separate processes, and brokers work with their own deals.
+**How much does a developer CRM cost in the UAE?**
+Standard setup from AED 10,000, sales processes AED 200 per hour after a survey, an AI agent from AED 5,000. The Bitrix24 licence is separate, from AED 180 a month.
+**Can we track broker commissions?**
+Yes, each deal has an agency and a rate, and a report shows accrued and paid amounts.
+**How is this different from an agency CRM?**
+An agency sells others' properties, a developer sells its own inventory with reservations, payment plans and brokers.
+## Second direction: AI agents
+Once the CRM is set up, the next step is removing routine. Agents work inside Bitrix24, WhatsApp and Telegram
+### AI agents for sales, finance and procurement
+They answer clients on WhatsApp, review calls, watch the pipeline and the money. One agent from AED 5,000
+See AI agents
+
+---
+
+Page: https://makebiztechnologies.com/en/bitrix-ecommerce
+Title: CRM for e-commerce in the UAE on Bitrix24 | MakeBiz
+
+CRM · e-commerce
+# CRM for an online store
+Orders, delivery, cash on delivery and returns in one system
+MakeBiz Technologies sets up CRM for online stores in the UAE on Bitrix24: orders from the website and WhatsApp, order confirmation, delivery statuses, cash on delivery control, returns and exchanges, a customer base and repeat sales. Standard setup from AED 10,000, WhatsApp AED 500, store connection AED 200 per hour, an AI agent from AED 5,000. Prices as of December 23, 2026.
+## What we set up for an online store
+### Orders
+Website and WhatsApp orders land in the CRM with products and amount
+### Confirmation
+A message to the buyer before dispatch
+### Delivery
+Courier status in the order, a task when delivery is late
+### Cash on delivery
+Courier cash is matched to orders, the gap is visible
+### Returns
+Request, reason, decision and refund
+### Repeat sales
+Customer segments, reminders and campaigns
+## What an online store CRM costs
+Our work, the Bitrix24 licence is separate
+| Work | Price | Terms
+| Standard CRM setup | from AED 10,000 | up to 20 users, from 14 days
+| Store connection, delivery, returns | AED 200 per hour | estimate before start
+| WhatsApp or another messenger | AED 500 | provider subscription separate
+| AI agent on WhatsApp | from AED 5,000 | one-off, maintenance 10% a month
+| Accounting system integration | from AED 10,000 | Zoho Books, QuickBooks, Odoo
+| Bitrix24 licence | from AED 180 | a month, Basic for 5 users, billed annually
+Prices as of December 23, 2026, excluding VAT. All prices on the pricing page
+### We show the order path from WhatsApp to payment
+Tell us about your store, we show the scheme and the price
+Book a demo
+## Where a store loses money
+### A WhatsApp order lost
+Nobody replied and the order went elsewhere
+### Refused deliveries
+An unconfirmed order, a wasted courier trip
+### Courier cash not matched
+Missing cash shows up a month later
+### One-time buyers
+The customer base is not used and there are no repeat sales
+## Store and accounting connection
+Orders come from your platform through a Market app, if one exists, or the API. An exchange with a cloud portal needs a Vibe+ plan, since REST API was switched off in Essentials on November 30, see our REST API news . Accounting exchange is an accounting integration . An AI agent can answer on WhatsApp about stock and order status. WhatsApp message prices are in our news
+## Example: a store with 3 operators
+An illustration, not a case. 3 operators. Setup AED 10,000, WhatsApp AED 500, store connection, delivery, cash matching and returns at, say, 15 hours (AED 3,000): AED 13,500 one-off. Licence: Standard for 50 users AED 364 a month billed annually.
+## Cases
+Real MakeBiz projects
+CDEK
+5 AI agents at work
+### corporate B2B on Bitrix24 with agents and analytics
+Before corporate clients spread across systems and handled by hand
+After management, support and analytics in one loop
+Sales and B2B · Logistics · Bitrix24 and CRM · AI agents · BI and analytics
+Apartico
+1,000+ properties in one CRM
+### property rental across Russia in one CRM
+Before listings, portals and enquiries handled by hand and apart
+After posting, enquiries, bookings and analytics in one CRM
+Real estate · Services · Bitrix24 and CRM · AI agents · BI and analytics
+Unilin
+4 BI analytics views
+### Bitrix24 for field managers and market analytics
+Before field managers and regions outside a single system
+After the whole region in CRM from a phone, analytics on every cut
+Manufacturing and wholesale · Sales and B2B · Bitrix24 and CRM · BI and analytics
+## Contract and guarantees
+What you get besides the work itself
+### Under contract
+Contract with MakeBiz Technologies FZE LLC, invoices in dirhams, payment to a UAE company account. We can send the draft contract before the call
+### Fixed estimate
+Standard work at list price, complex work after a short survey: you see the scope and price before we start
+### Access and data stay yours
+Portal, server and accounts belong to your company. We work under a separate account and close access at the end
+### One team
+Implementation, support, integrations and AI agents by one team, no need to gather contractors
+## Questions and answers
+**Does Bitrix24 work for an online store?**
+Yes. Orders run as deals with products, delivery statuses and returns in separate stages, and buyers build up a base for repeat sales.
+**How much does an online store CRM cost in the UAE?**
+Standard setup from AED 10,000, WhatsApp AED 500, store connection AED 200 per hour. An AI agent from AED 5,000. The Bitrix24 licence is separate, from AED 180 a month.
+**Can my website be connected?**
+Yes, through a ready Market app for your platform or through the API. A cloud portal needs a Vibe+ plan with REST API.
+**How do we control cash on delivery?**
+Each such order gets a payment status, and matching with the courier shows what has not arrived.
+## Second direction: AI agents
+Once the CRM is set up, the next step is removing routine. Agents work inside Bitrix24, WhatsApp and Telegram
+### AI agents for sales, finance and procurement
+They answer clients on WhatsApp, review calls, watch the pipeline and the money. One agent from AED 5,000
+See AI agents
+
+---
+
+Page: https://makebiztechnologies.com/en/bitrix-holiday-homes
+Title: CRM for holiday home operators in Dubai | MakeBiz
+
+CRM · short-term rentals
+# CRM for holiday homes
+Owners, units, bookings, guests, cleaning and owner reports in one system
+MakeBiz Technologies sets up CRM for holiday home operators in Dubai on Bitrix24: owner acquisition and management agreements, units with statuses, bookings from your booking system, guests on WhatsApp, cleaning and repairs between stays, and monthly owner reports. Standard setup from AED 10,000, WhatsApp AED 500, processes AED 200 per hour. Prices as of December 23, 2026.
+## What we set up for holiday homes
+### Owners
+An acquisition pipeline, income estimate and management agreement
+### Units
+Address, photos, access and status
+### Bookings
+Check-ins and check-outs from your booking system in the unit record
+### Guests
+Pre-arrival questions, instructions and reviews on WhatsApp, guest history
+### Cleaning and repairs
+A cleaner task after check-out, photos, repair requests
+### Owner report
+Bookings, income and costs per unit
+## What a holiday homes CRM costs
+Our work, the Bitrix24 licence is separate
+| Work | Price | Terms
+| Standard CRM setup | from AED 10,000 | up to 20 users, from 14 days
+| Units, owners, cleaning, reports | AED 200 per hour | estimate before start
+| WhatsApp or another messenger | AED 500 | provider subscription separate
+| AI agent on WhatsApp | from AED 5,000 | one-off, maintenance 10% a month
+| Support after launch | from AED 1,250 | a month, 5 hours
+| Bitrix24 licence | from AED 180 | a month, Basic for 5 users, billed annually
+Prices as of December 23, 2026, excluding VAT. All prices on the pricing page
+### We show units, bookings and cleaning in one CRM
+Tell us about your units, we show the scheme and the price
+Book a demo
+## Where an operator loses money
+### Cleaning not done
+The guest arrived before the cleaner and the rating dropped
+### Owners in Excel
+The monthly report takes a week
+### Guest questions at night
+A guest writes at 2 am and nobody answers
+### No pipeline for new units
+Owner enquiries get lost in the inbox
+## Bookings, guests and real experience
+Bookings stay in the booking system; the CRM pulls check-ins through its API, if available, and builds tasks around them. A similar system is in the Apartika case : over a thousand rental properties in one CRM and an AI agent that qualifies enquiries. An AI agent can answer guests on WhatsApp, cleaning runs in smart processes . For long-term lettings see property management
+## Example: an operator with 60 units
+An illustration, not a case. 60 units, 4 guest service staff and cleaning contractors. Setup AED 10,000, WhatsApp AED 500. Units, owners, cleaning and reports at, say, 20 hours (AED 4,000): AED 14,500 one-off, an AI agent for guests from AED 5,000. Licence: Standard AED 364 a month billed annually.
+## Cases
+Real MakeBiz projects
+Apartico
+1,000+ properties in one CRM
+### property rental across Russia in one CRM
+Before listings, portals and enquiries handled by hand and apart
+After posting, enquiries, bookings and analytics in one CRM
+Real estate · Services · Bitrix24 and CRM · AI agents · BI and analytics
+CDEK
+5 AI agents at work
+### corporate B2B on Bitrix24 with agents and analytics
+Before corporate clients spread across systems and handled by hand
+After management, support and analytics in one loop
+Sales and B2B · Logistics · Bitrix24 and CRM · AI agents · BI and analytics
+Performia
+110 working days to launch
+### sales, training, finance and end to end analytics
+Before sales, courses and finance lived apart
+After the whole cycle and end to end analytics in one window
+Education · Services · Bitrix24 and CRM · BI and analytics
+## Contract and guarantees
+What you get besides the work itself
+### Under contract
+Contract with MakeBiz Technologies FZE LLC, invoices in dirhams, payment to a UAE company account. We can send the draft contract before the call
+### Fixed estimate
+Standard work at list price, complex work after a short survey: you see the scope and price before we start
+### Access and data stay yours
+Portal, server and accounts belong to your company. We work under a separate account and close access at the end
+### One team
+Implementation, support, integrations and AI agents by one team, no need to gather contractors
+## Questions and answers
+**Does the CRM replace the booking system?**
+No, it stays. The CRM runs owners, guests, cleaning and reports and pulls check-ins through the API, if available.
+**How much does a holiday homes CRM cost in Dubai?**
+Standard setup from AED 10,000, WhatsApp AED 500, processes AED 200 per hour after a survey, an AI agent from AED 5,000. The Bitrix24 licence is separate, from AED 180 a month.
+**Can we send reports to owners?**
+Yes, a unit report is built from bookings, income and costs for the month and sent to the owner from a template.
+**How do cleaners and technicians work?**
+Through the Bitrix24 mobile app: they see tasks per unit, mark them done and attach photos.
+## Second direction: AI agents
+Once the CRM is set up, the next step is removing routine. Agents work inside Bitrix24, WhatsApp and Telegram
+### AI agents for sales, finance and procurement
+They answer clients on WhatsApp, review calls, watch the pipeline and the money. One agent from AED 5,000
+See AI agents
+
+---
+
+Page: https://makebiztechnologies.com/en/bitrix-car-dealers
+Title: CRM for car dealers in Dubai on Bitrix24 | MakeBiz
+
+CRM · car dealers
+# CRM for a car dealer
+Leads, test drives, trade-in and finance in one pipeline, every call checked
+MakeBiz Technologies sets up CRM for car dealers and showrooms in Dubai on Bitrix24: leads from the website, portals, calls and WhatsApp, test drive booking, pipelines for new and used cars, trade-in, finance and insurance, handover and service. Standard setup from AED 10,000, WhatsApp AED 500, speech analytics from AED 1,000 a month. Prices as of December 23, 2026.
+## What we set up for a car dealer
+### Leads
+Website, portals, calls and WhatsApp in one queue
+### Test drive
+Booking, a reminder, a follow-up task
+### Pipelines
+New, used, trade-in, corporate
+### Finance
+Bank and insurer stages, documents in the record
+### Handover and service
+After handover the client moves to service
+### Call monitoring
+Every call is scored against the script, speech analytics
+## What a car dealer CRM costs
+Our work, the Bitrix24 licence is separate
+| Work | Price | Terms
+| Standard CRM setup | from AED 10,000 | up to 20 users, from 14 days
+| Test drive, trade-in, finance | AED 200 per hour | estimate before start
+| WhatsApp or another messenger | AED 500 | provider subscription separate
+| Call speech analytics | from AED 1,000 | a month for 5,000 minutes
+| Support after launch | from AED 1,250 | a month, 5 hours
+| Bitrix24 licence | from AED 180 | a month, Basic for 5 users, billed annually
+Prices as of December 23, 2026, excluding VAT. All prices on the pricing page
+### We review the buyer path in your showroom
+Show us how a lead goes from the call to handover and we tell you where buyers are lost
+Book a review
+## Where a dealer loses buyers
+### A reply a day later
+The buyer is already at the showroom next door
+### A test drive with no call
+No next contact after the drive
+### Trade-in on the side
+The valuation lives outside the deal
+### Nobody listens to calls
+A handful checked out of hundreds
+## Call monitoring across a dealer network
+In the HAVAL case speech analytics checks over 300,000 minutes of dealership calls a month against 40+ criteria, and weak calls go to a senior manager. The project is in Russia; the approach works for a UAE dealer too. Calls reach the record through telephony, see our news on UAE telephony . For rentals see CRM for car rental
+## Example: a showroom with 10 sales staff
+An illustration, not a case. 10 sales staff. Setup AED 10,000, WhatsApp AED 500, test drives, trade-in and finance at, say, 15 hours (AED 3,000): AED 13,500 one-off. Speech analytics AED 1,000 a month. Licence: Professional AED 731 a month billed annually.
+## Cases
+Real MakeBiz projects
+HAVAL
+300,000+ call minutes a month
+### speech analytics for a dealer network
+Before hundreds of thousands of call minutes went unchecked
+After 40+ criteria on every call and escalation on risk
+Automotive · Sales and B2B · BI and analytics · AI agents
+Apartico
+1,000+ properties in one CRM
+### property rental across Russia in one CRM
+Before listings, portals and enquiries handled by hand and apart
+After posting, enquiries, bookings and analytics in one CRM
+Real estate · Services · Bitrix24 and CRM · AI agents · BI and analytics
+CDEK
+5 AI agents at work
+### corporate B2B on Bitrix24 with agents and analytics
+Before corporate clients spread across systems and handled by hand
+After management, support and analytics in one loop
+Sales and B2B · Logistics · Bitrix24 and CRM · AI agents · BI and analytics
+## Contract and guarantees
+What you get besides the work itself
+### Under contract
+Contract with MakeBiz Technologies FZE LLC, invoices in dirhams, payment to a UAE company account. We can send the draft contract before the call
+### Fixed estimate
+Standard work at list price, complex work after a short survey: you see the scope and price before we start
+### Access and data stay yours
+Portal, server and accounts belong to your company. We work under a separate account and close access at the end
+### One team
+Implementation, support, integrations and AI agents by one team, no need to gather contractors
+## Questions and answers
+**Does Bitrix24 work for a car dealer?**
+Yes. Leads, test drives, trade-in and finance are set up with pipelines and fields, calls and chats are saved in the deal, service runs in a separate pipeline.
+**How much does a car dealer CRM cost in Dubai?**
+Standard setup from AED 10,000, WhatsApp AED 500, custom work AED 200 per hour. Speech analytics from AED 1,000 a month. The Bitrix24 licence is separate, from AED 180 a month.
+**Can we run several showrooms?**
+Yes, each showroom has its own pipeline and management sees all.
+**How do we check sales calls?**
+Speech analytics scores every call against your script and shows the weak ones, as in the HAVAL network.
 ## Second direction: AI agents
 Once the CRM is set up, the next step is removing routine. Agents work inside Bitrix24, WhatsApp and Telegram
 ### AI agents for sales, finance and procurement

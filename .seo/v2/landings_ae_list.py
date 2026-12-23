@@ -33,3 +33,11 @@ LANDINGS_AE += [
     ('/bitrix-solar', 'CRM для солнечной компании', 'Осмотр, монтаж, обслуживание', 'CRM for solar companies', 'Surveys, installs, maintenance'),
     ('/bitrix-security-systems', 'CRM для систем безопасности', 'Сметы, монтаж, вызовы', 'CRM for security systems', 'Quotes, installs, service calls'),
 ]
+# Волна 5 (23.12.2026): 26 карточек на /bitrix
+LANDINGS_AE += [
+    ('/bitrix-law-firms', 'CRM для юридической компании', 'Консультации, дела, документы', 'CRM for law firms', 'Consultations, matters, documents'),
+    ('/bitrix-developers', 'CRM для девелопера', 'Юниты, брони, платёжные планы', 'CRM for developers', 'Units, reservations, payment plans'),
+    ('/bitrix-ecommerce', 'CRM для интернет-магазина', 'Заказы, доставка, возвраты', 'CRM for e-commerce', 'Orders, delivery, returns'),
+    ('/bitrix-holiday-homes', 'CRM для holiday homes', 'Собственники, брони, уборки', 'CRM for holiday homes', 'Owners, bookings, cleaning'),
+    ('/bitrix-car-dealers', 'CRM для автодилера', 'Тест-драйвы, трейд-ин, звонки', 'CRM for car dealers', 'Test drives, trade-in, calls'),
+]

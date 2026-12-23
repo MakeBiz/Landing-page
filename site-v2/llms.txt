@@ -53,6 +53,11 @@ Key facts:
 - [CRM for manufacturers](https://makebiztechnologies.com/en/bitrix-manufacturing): RFQs, dealers, orders
 - [CRM for solar companies](https://makebiztechnologies.com/en/bitrix-solar): Surveys, installs, maintenance
 - [CRM for security systems](https://makebiztechnologies.com/en/bitrix-security-systems): Quotes, installs, service calls
+- [CRM for law firms](https://makebiztechnologies.com/en/bitrix-law-firms): Consultations, matters, documents
+- [CRM for developers](https://makebiztechnologies.com/en/bitrix-developers): Units, reservations, payment plans
+- [CRM for e-commerce](https://makebiztechnologies.com/en/bitrix-ecommerce): Orders, delivery, returns
+- [CRM for holiday homes](https://makebiztechnologies.com/en/bitrix-holiday-homes): Owners, bookings, cleaning
+- [CRM for car dealers](https://makebiztechnologies.com/en/bitrix-car-dealers): Test drives, trade-in, calls
 
 ## Bitrix24 solutions for the UAE
 
