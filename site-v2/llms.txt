@@ -25,6 +25,7 @@ Key facts:
 ## AI agents
 
 - [AI agents for business](https://makebiztechnologies.com/en/ai-agents): one agent from AED 5,000; packages Start AED 5,000, Business AED 10,000, Holding priced individually; maintenance 10% of the implementation cost per month; demo free
+- [Claude implementation for companies in the UAE](https://makebiztechnologies.com/en/claude-implementation): Claude implementation for companies in the UAE: team setup, connectors to Bitrix24 and Zoho Books, skills, AI agents. Claude for the team from AED 8,000, 2 weeks; one agent from AED 5,000. MakeBiz is an independent integrator, Claude is a product of Anthropic
 - [AI sales head](https://makebiztechnologies.com/en/ai-agents/rop): drafts replies, takes over a chat after 15 minutes of silence, reviews manager chats, tracks the sales plan
 - [Call speech analytics](https://makebiztechnologies.com/en/ai-agents/zvonki): every call scored by your script; AED 1,000 a month for 5,000 minutes, AED 1,700 for 10,000 minutes, from AED 4,000 for 30,000+ minutes
 - [HR agent](https://makebiztechnologies.com/en/ai-agents/hr), [procurement agent](https://makebiztechnologies.com/en/ai-agents/zakupki), [marketing agent](https://makebiztechnologies.com/en/ai-agents/marketing), [finance agent](https://makebiztechnologies.com/en/ai-agents/finansy), [liaison agent](https://makebiztechnologies.com/en/ai-agents/svyaznoy)
@@ -140,23 +141,23 @@ Key facts:
 
 ## Latest news
 
-- [An AI agent on WhatsApp: handling inbound leads · MakeBiz](https://makebiztechnologies.com/en/news/ai-agent-v-whatsapp-vhodyashchie-zayavki)
-- [The AI you don't notice · MakeBiz](https://makebiztechnologies.com/en/news/ai-kotorogo-vy-ne-zamechaete)
-- [Bitrix24 from 30 November: REST API moves to Vibe+ · MakeBiz](https://makebiztechnologies.com/en/news/bitrix24-essentials-30-noyabrya-rest-api)
+- [UAE e-invoicing: what the MoF excluded on 21 December · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-isklyucheniya-reshenie-269)
 - [Bitrix24 Unity: what the Cowork agent costs in AED · MakeBiz](https://makebiztechnologies.com/en/news/bitrix24-unity-agent-cowork-cena)
 - [Bitrix24 Vibe+ after the offer: new AED prices · MakeBiz](https://makebiztechnologies.com/en/news/bitrix24-vibe-plus-ceny-posle-akcii)
-- [AI agent or automation rule: the difference · MakeBiz](https://makebiztechnologies.com/en/news/chem-ai-agent-otlichaetsya-ot-robota-v-crm)
-- [Which processes Dubai companies automate first · MakeBiz](https://makebiztechnologies.com/en/news/chto-avtomatiziruyut-pervym-v-dubae)
-- [What to migrate when you switch CRM, and what to leave · MakeBiz](https://makebiztechnologies.com/en/news/chto-perenosit-pri-smene-crm)
-- [What Is an AI Agent, and How Is It Different From a Chatbot · MakeBiz](https://makebiztechnologies.com/en/news/chto-takoe-ai-agent-i-chem-otlichaetsya-ot-chat-bota)
-- [What the call knows and the CRM record does not · MakeBiz](https://makebiztechnologies.com/en/news/chto-teryaetsya-mezhdu-zvonkom-i-kartochkoy-sdelki)
-- [CRM for a Dubai broker: portal leads and duplicates · MakeBiz](https://makebiztechnologies.com/en/news/crm-dlya-brokera-nedvizhimosti-v-dubae)
-- [UAE corporate tax: the CRM data your return relies on · MakeBiz](https://makebiztechnologies.com/en/news/dannye-crm-dlya-korporativnogo-naloga-oae)
-- [UAE e-invoicing: what the MoF excluded on 21 December · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-isklyucheniya-reshenie-269)
-- [UAE e-invoicing: appoint your provider by 30 October · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-srok-30-oktyabrya)
+- [UAE VAT and cash: AED 100,000 limit from 2027 · MakeBiz](https://makebiztechnologies.com/en/news/vozvrat-vat-pri-oplate-nalichnymi-oae)
 - [UAE e-invoicing v2.1: which CRM fields to check · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-versiya-2-1-polya-crm)
-- [Free zone and mainland: one Bitrix24 or two · MakeBiz](https://makebiztechnologies.com/en/news/free-zone-i-mainland-v-odnom-bitrix24)
-- [Where the Sales Team Loses a Client During a Call · MakeBiz](https://makebiztechnologies.com/en/news/gde-otdel-prodazh-teryaet-klienta-vnutri-zvonka)
-- [Where procurement loses money comparing suppliers · MakeBiz](https://makebiztechnologies.com/en/news/gde-v-zakupkah-teryayutsya-dengi)
+- [Bitrix24 from 30 November: REST API moves to Vibe+ · MakeBiz](https://makebiztechnologies.com/en/news/bitrix24-essentials-30-noyabrya-rest-api)
 - [AI agent or operator: which is cheaper for inbound? · MakeBiz](https://makebiztechnologies.com/en/news/ii-agent-ili-operator-chto-deshevle)
 - [AI agent in Arabic and English: setup and cost · MakeBiz](https://makebiztechnologies.com/en/news/ii-agent-na-arabskom-i-angliyskom)
+- [CRM for a Dubai broker: portal leads and duplicates · MakeBiz](https://makebiztechnologies.com/en/news/crm-dlya-brokera-nedvizhimosti-v-dubae)
+- [AED and USD in one Bitrix24: counting revenue right · MakeBiz](https://makebiztechnologies.com/en/news/vyruchka-v-aed-i-usd-v-bitrix24)
+- [PDPL and your CRM: client data to stop collecting · MakeBiz](https://makebiztechnologies.com/en/news/pdpl-i-crm-kakie-dannye-ne-sobirat)
+- [AI agent payback: run the numbers yourself · MakeBiz](https://makebiztechnologies.com/en/news/okupaemost-ai-agenta-kak-schitat)
+- [UAE corporate tax: the CRM data your return relies on · MakeBiz](https://makebiztechnologies.com/en/news/dannye-crm-dlya-korporativnogo-naloga-oae)
+- [Free zone and mainland: one Bitrix24 or two · MakeBiz](https://makebiztechnologies.com/en/news/free-zone-i-mainland-v-odnom-bitrix24)
+- [UAE CRM rollout timeline: work back from July 2027 · MakeBiz](https://makebiztechnologies.com/en/news/sroki-vnedreniya-crm-v-oae)
+- [WhatsApp Business pricing in the UAE after 1 October · MakeBiz](https://makebiztechnologies.com/en/news/skolko-stoit-whatsapp-business-v-oae)
+- [Hiring an AI vendor in the UAE? Ask these 7 first · MakeBiz](https://makebiztechnologies.com/en/news/voprosy-podryadchiku-po-ii-do-dogovora)
+- [UAE business telephony for your CRM: check this first · MakeBiz](https://makebiztechnologies.com/en/news/telefoniya-v-oae-dlya-crm)
+- [UAE e-invoicing: appoint your provider by 30 October · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-srok-30-oktyabrya)
+- [Cloud or on-premise CRM in the UAE: how to choose · MakeBiz](https://makebiztechnologies.com/en/news/oblako-ili-svoy-server-dlya-crm-v-oae)

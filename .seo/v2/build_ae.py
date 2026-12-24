@@ -50,6 +50,7 @@ BITRIX_MENU = [
 ]
 AI_MENU = [
     ('/ai-agents', 'Внедрение ИИ-агентов', 'Агенты в продажах, финансах, закупках'),
+    ('/claude-implementation', 'Внедрение Claude', 'Команда, коннекторы, скиллы'),
     ('/ai-agents/rop', 'ИИ-РОП', 'Переписки, план, разбор ошибок'),
     ('/ai-agents/svyaznoy', 'Связной', 'Контакты и отношения'),
     ('/ai-agents/zvonki', 'Речевая аналитика', 'Оценка каждого звонка'),
@@ -110,7 +111,7 @@ def footer():
       <p>IT-интегратор в ОАЭ и официальный партнёр Битрикс24. Внедряем ИИ-агентов и Битрикс24 для компаний в Дубае и по всем Эмиратам. 8 лет в IT, работаем на русском и английском</p>
       <p class="ftr-contacts"><a href="tel:{PHONE_TEL}">{PHONE}</a><br><a href="https://wa.me/{WA}">WhatsApp</a> · <a href="https://t.me/{TG}">Telegram @{TG}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></p>
     </div>
-    <div><div class="ftr-t">ИИ-агенты</div><a href="{U('/ai-agents')}">Внедрение ИИ-агентов</a><a href="{U('/ai-agents/rop')}">ИИ-РОП</a><a href="{U('/ai-agents/zvonki')}">Речевая аналитика</a><a href="{U('/ai-agents/hr')}">HR-агент</a><a href="{U('/ai-agents/marketing')}">Маркетолог</a></div>
+    <div><div class="ftr-t">ИИ-агенты</div><a href="{U('/ai-agents')}">Внедрение ИИ-агентов</a><a href="{U('/claude-implementation')}">Внедрение Claude</a><a href="{U('/ai-agents/rop')}">ИИ-РОП</a><a href="{U('/ai-agents/zvonki')}">Речевая аналитика</a><a href="{U('/ai-agents/hr')}">HR-агент</a><a href="{U('/ai-agents/marketing')}">Маркетолог</a></div>
     <div><div class="ftr-t">Битрикс24</div>{''.join(f'<a href="{U(p)}">{esc(t)}</a>' for p,t,_ in BITRIX_MENU)}</div>
     <div><div class="ftr-t">Компания</div><a href="{U('/o-kompanii')}">О компании</a><a href="{U('/ceny')}">Цены</a><a href="{U('/keysy')}">Кейсы</a><a href="{U('/vps')}">Серверы и VPS</a><a href="{U('/news')}">Новости</a><a href="{U('/journal')}">Журнал</a><a href="{U('/partners')}">Партнёрам</a><a href="https://t.me/makebizchannel">Telegram-канал</a><a href="{U('/contacts')}">Контакты</a><a href="https://makebizgroup.com/" rel="noopener">MakeBiz Group</a><a href="https://makebiz.life/" rel="noopener">MakeBiz в России</a><a href="https://chernobaev.pro/" rel="noopener">Антон Чернобаев, основатель</a><a href="{BASE}/en">English version</a></div>
   </div>
@@ -299,7 +300,7 @@ ORG = {
     "areaServed": [{"@type": "City", "name": "Dubai"}, {"@type": "Country", "name": "United Arab Emirates"}],
     "knowsLanguage": ["ru", "en"],
     "founder": {"@type": "Person", "@id": SITE + "/#founder", "name": "Антон Чернобаев"},
-    "knowsAbout": ["Битрикс24", "внедрение CRM в ОАЭ", "коробочный Битрикс24", "интеграция Битрикс24 с Zoho Books", "WhatsApp в CRM", "VAT в CRM", "BI-аналитика", "ИИ-агенты", "речевая аналитика звонков"],
+    "knowsAbout": ["Битрикс24", "внедрение CRM в ОАЭ", "коробочный Битрикс24", "интеграция Битрикс24 с Zoho Books", "WhatsApp в CRM", "VAT в CRM", "BI-аналитика", "ИИ-агенты", "речевая аналитика звонков", "Claude", "AI agents", "Model Context Protocol", "Bitrix24"],
     "disambiguatingDescription": "Официальный партнёр и интегратор Битрикс24 в ОАЭ: Битрикс24, ИИ-агенты и BI. Не занимается регистрацией компаний, визами и лицензиями",
     "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "Официальный партнёр Битрикс24", "credentialCategory": "partner"},
     "sameAs": ["https://t.me/makebizchannel", "https://makebiz.life/"],
@@ -467,7 +468,7 @@ home_body = f'''
 </section>
 
 <section class="sec" id="agents"><div class="wrap"><div class="aiblk"><div><span class="eyebrow">Направление · ИИ-агенты</span>
-  <h2 style="margin-top:4px">ИИ-агенты, которые <span>работают внутри бизнеса</span></h2><p>Агенты забирают рутину: отвечают клиентам в WhatsApp, разбирают звонки, следят за воронкой и деньгами. Подключаем к вашей CRM и мессенджерам. Один агент от 5 000 AED</p>
+  <h2 style="margin-top:4px">ИИ-агенты, которые <span>работают внутри бизнеса</span></h2><p>Агенты забирают рутину: отвечают клиентам в WhatsApp, разбирают звонки, следят за воронкой и деньгами. Подключаем к вашей CRM и мессенджерам. Один агент от 5 000 AED</p><p>Новых агентов строим на Claude от Anthropic и настраиваем его для команд: <a href="{U('/claude-implementation')}">внедрение Claude</a></p>
   <a class="btn btn-ghost" href="{U('/ai-agents')}">Подробнее об агентах</a></div>
   <ul><li><a href="{U('/ai-agents/rop')}">ИИ-РОП<small>ответ, если менеджер молчит</small></a></li><li><a href="{U('/ai-agents/zvonki')}">Звонки<small>оценка каждого разговора</small></a></li>
   <li><a href="{U('/ai-agents/hr')}">Найм<small>бот проводит первое собеседование</small></a></li><li><a href="{U('/ai-agents/marketing')}">Маркетинг<small>SEO, GEO и реклама</small></a></li></ul></div></div></section>
@@ -1081,20 +1082,22 @@ def agent_grid(exclude=None):
 ai_faq = [
     ('Чем ИИ-агент отличается от чат-бота?', 'Чат-бот отвечает на вопрос и забывает его. У агента есть роль, память и доступ к вашим системам: он сам ведёт процесс и доводит его до результата, например подхватывает диалог, если менеджер не ответил.'),
     ('Сколько стоит внедрение ИИ-агентов?', 'Один агент от 5 000 AED. Пакеты: Старт 5 000 AED, Бизнес 10 000 AED, для холдингов считаем индивидуально. Обслуживание 10% от стоимости внедрения в месяц. Демонстрацию на вашем процессе проводим бесплатно.'),
-    ('Где работают агенты?', 'В WhatsApp, Telegram и в вашей CRM. Система разворачивается на вашем сервере, в том числе в ОАЭ, доступы остаются у вас.'),
+    ('Где работают агенты?', 'В WhatsApp, Telegram и в вашей CRM. Система агентов стоит на вашем сервере, в том числе в ОАЭ, доступы остаются у вас. Запросы к Claude обрабатываются в облаке Anthropic. Если данные не должны покидать контур, ставим <a href="' + U('/local-llm') + '">локальную модель</a> на вашем сервере в ОАЭ.'),
     ('На каком языке работают агенты?', 'На английском и русском, с клиентами на языке клиента, при необходимости на арабском. Суммы считают в дирхамах.'),
     ('С какими системами работают агенты?', 'Битрикс24, WhatsApp, Telegram, Zoho Books, QuickBooks, Odoo, 1С, банковские выписки, телефония, Google Ads, Google Analytics, Search Console. Остальное подключаем по задаче.'),
     ('С чего начать?', 'С одного агента там, где больше всего рутины или потерь: переписки, звонки, найм или закупки. Запускаем, меряем результат и добавляем следующих.'),
 ]
+_u = (UPDATED, UPDATED_ISO); UPDATED, UPDATED_ISO = '24 декабря 2026', '2026-12-24'
 ai_body = hero('ИИ-агенты · внедрение', 'ИИ-агенты, которые <span>работают внутри бизнеса</span>',
     'Не чат-бот на сайте, а команда цифровых сотрудников: РОП, связной, речевая аналитика, HR, закупки, маркетинг и финансы',
     'MakeBiz Technologies разрабатывает и внедряет ИИ-агентов для компаний в Дубае и ОАЭ: РОП ведёт переписки в WhatsApp и план продаж, Связной следит за контактами, агент звонков оценивает каждый разговор, HR-агент проводит первое собеседование, агенты закупок, маркетинга и финансов работают на BI-дашбордах. Один агент от 5 000 AED.',
     ('#form', 'Записаться на демонстрацию'), ('#agenty', 'Все агенты'), V_AGENTS,
-    [('7 агентов', 'по отделам'), ('от 5 000 AED', 'один агент'), ('Ваш сервер', 'данные у вас'), ('EN · RU', 'языки работы')], 'Команда ИИ-агентов за работой')
+    [('7 агентов', 'по отделам'), ('от 5 000 AED', 'один агент'), ('Аккаунты', 'принадлежат вам'), ('EN · RU', 'языки работы')], 'Команда ИИ-агентов за работой')
 ai_body += section('Наши агенты', 'Нашей компанией сами управляют эти агенты: они встроены в CRM, банки, продажи, маркетинг, найм и закупки. Каждого можно внедрить отдельно, один агент от 5 000 AED', agent_grid(), id_='agenty')
 ai_body += video_block()
 ai_body += section('Агент, а не чат-бот', '', '''<div class="vs"><div class="vs-col"><h3>Чат-бот</h3><ul><li>Отвечает по сценарию и забывает разговор</li><li>Живёт на сайте, не видит CRM</li><li>Не доводит задачу до конца</li><li>Ждёт, пока к нему придут</li></ul></div>
 <div class="vs-col vs-good"><h3>ИИ-агент</h3><ul><li>Помнит клиента и историю</li><li>Работает в CRM, WhatsApp, учёте и банке</li><li>Сам ведёт процесс до результата</li><li>Сам замечает проблему и подключает человека</li></ul></div></div>''', tone='tint')
+ai_body += section('На чём строим агентов', '', f'<div class="cross"><div><h3>Claude или локальная модель</h3><p>Новых агентов строим на Claude от Anthropic. Если данные не должны покидать контур, ставим <a href="{U("/local-llm")}">локальную модель</a> на вашем сервере в ОАЭ</p></div><a class="btn" href="{U("/claude-implementation")}">Внедрение Claude</a></div>')
 ai_body += section('Пакеты внедрения', 'Малый вход: один агент, понятный результат, потом расширяем. Демонстрация на вашем процессе бесплатно', prices([
     ('Старт', '5 000 AED', 'разово', ['Один агент на ключевом процессе', 'Подключение CRM и мессенджеров', 'Замер результата'], False),
     ('Бизнес', '10 000 AED', 'разово', ['Команда агентов для нескольких отделов', 'Общие данные и дашборд', 'Запуск по очереди'], True),
@@ -1113,6 +1116,7 @@ built.append(page('/ai-agents', 'ai-agents', 'ИИ-агенты для бизн�
     'ai', ai_body, [service_ld('Внедрение ИИ-агентов', 'Разработка и внедрение ИИ-агентов для бизнеса в ОАЭ', '/ai-agents', 5000), VIDEO_LD,
                     {"@type": "ItemList", "name": "ИИ-агенты MakeBiz", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": a['name'], "url": SITE + agent_url(a['slug'])} for i, a in enumerate(AGENTS)]}],
     [('/', 'Главная'), ('/ai-agents', 'ИИ-агенты')], ai_faq))
+UPDATED, UPDATED_ISO = _u
 
 for a in AGENTS:
     s = a['slug']
@@ -1253,7 +1257,8 @@ CE_ROWS = [
                    ('Облако Enterprise, 250 пользователей', aed(399), 'в месяц при оплате за год ($399)', '/bitrix-licenses'),
                    ('Коробка Business, 50 пользователей', aed(3590), 'лицензия на год ($3 590)', '/bitrix-korobka'),
                    ('Коробка Enterprise, от 1 000 пользователей', aed(24990), 'лицензия на год ($24 990)', '/bitrix-korobka')]),
-    ('ИИ-агенты', [('Пакет Старт, один агент', '5 000 AED', 'разово', '/ai-agents'),
+    ('ИИ-агенты', [('Claude для команды', 'от 8 000 AED', 'разово, срок 2 недели', '/claude-implementation'),
+                   ('Пакет Старт, один агент', '5 000 AED', 'разово', '/ai-agents'),
                    ('Пакет Бизнес, команда агентов', '10 000 AED', 'разово', '/ai-agents'),
                    ('Пакет Холдинг', 'индивидуально', 'по смете', '/ai-agents'),
                    ('Обслуживание агентов', '10%', 'от стоимости внедрения в месяц', '/ai-agents'),
@@ -1330,6 +1335,9 @@ built.append(page('/vps', 'vps', 'VPS и серверы для бизнеса в
 
 # ---------- ЛОКАЛЬНАЯ НЕЙРОСЕТЬ (/local-llm): калькулятор, купить или арендовать, партнёры
 LLM_PY = 'ru'; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'landing_llm.py'), encoding='utf-8').read())
+
+# ---------- ВНЕДРЕНИЕ CLAUDE (/claude-implementation)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'claude_ae.py'), encoding='utf-8').read())
 
 # ---------- О КОМПАНИИ
 ab_faq = [

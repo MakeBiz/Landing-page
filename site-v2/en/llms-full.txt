@@ -15,6 +15,7 @@ MakeBiz Technologies, an IT integrator and official Bitrix24 partner, implements
 Area · AI agents
 ## AI agents that work inside your business
 Agents take over the routine: they answer clients on WhatsApp, review calls, watch the pipeline and the money. We connect them to your CRM and messengers. One agent from AED 5,000
+We build new agents on Claude by Anthropic and set it up for teams: Claude implementation
 More about agents
 - AI sales head replies when a manager is silent
 - Calls every conversation scored
@@ -859,6 +860,7 @@ At MakeBiz Technologies standard Bitrix24 CRM setup starts from AED 10,000, an h
 | On-premise Enterprise, 1,000+ users | AED 91,776 | license per year ($24,990)
 ### AI agents
 | Service | Price | Terms
+| Claude for the team | from AED 8,000 | one-off, 2 weeks
 | Start package, one agent | AED 5,000 | one-off
 | Business package, team of agents | AED 10,000 | one-off
 | Holding package | individual | by estimate
@@ -919,6 +921,10 @@ This is how MakeBiz is run from the inside: money, sales, calls, hiring, marketi
 - Works in the CRM, WhatsApp, accounting and the bank
 - Runs the process to the result
 - Notices a problem and brings in a person
+## What we build agents on
+### Claude or a local model
+We build new agents on Claude by Anthropic. Where data must not leave your perimeter, we deploy a local model on your server in the UAE
+Claude implementation
 ## Implementation packages
 Small entry: one agent, a clear result, then we expand. A demo on your process is free
 Start
@@ -988,7 +994,7 @@ A chatbot answers a question and forgets it. An agent has a role, memory and acc
 **How much does AI agent implementation cost?**
 One agent from AED 5,000. Packages: Start AED 5,000, Business AED 10,000, Holding priced individually. Maintenance is 10% of the implementation cost per month. A demo on your process is free.
 **Where do the agents work?**
-In WhatsApp, Telegram and your CRM. The system is deployed on your server, including in the UAE, access stays with you.
+In WhatsApp, Telegram and your CRM. The agent system runs on your server, including in the UAE, access stays with you. Requests to Claude are processed in Anthropic's cloud. Where data must not leave your perimeter, we deploy a local model on your server in the UAE.
 **Which systems do agents work with?**
 Bitrix24, WhatsApp, Telegram, Zoho Books, QuickBooks, Odoo, 1C, bank statements, telephony, Google Ads, Google Analytics, Search Console. Others on request.
 **Do the agents work in English?**
@@ -1992,6 +1998,100 @@ It depends on hardware delivery and on the number of tasks and integrations. On 
 Three options a month: “Self” $620 (monitoring on request), “Help” $1,480 (updates and assistance), “24×7 SLA” $3,090 (on-call team and response times).
 **How is the price calculated?**
 Server of the chosen class with assembly and test, installation $3,700, setup of each task and integrations; for “No downtime” a standby server is added. Services are shown as a range. Monthly costs are support and, if you rent, the rent. Prices as of November 2026, the exact quote follows a technical meeting.
+
+---
+
+Page: https://makebiztechnologies.com/en/claude-implementation
+Title: Claude implementation for companies in the UAE | MakeBiz Technologies
+
+Claude · implementation in the UAE
+# Claude implementation for companies in the UAE
+MakeBiz Technologies FZE LLC is an IT integrator in the UAE that implements Claude, the AI model by Anthropic, for companies in Dubai and across the Emirates. We set up Claude for your team, connect it to your CRM and documents, turn your routines into skills and build AI agents on top. One agent on a key process starts at AED 5,000. We work in English and Russian.
+## What we set up
+### Claude for the team
+Choice of plan, accounts, access rights, shared projects and clear rules for staff
+### Connectors
+Claude linked to Bitrix24, Zoho Books, Google Workspace, mail and calendars, so it works with your real data
+### Skills
+Your recurring work (proposals, audits, reports, process maps) packaged as reusable instructions that Claude applies the same way every time
+### AI agents
+Agents for sales, call review, document processing and hiring. Each agent has a named owner, an action log and approval before it sends, pays or deletes anything
+### Training
+Sessions for managers and staff on their own tasks
+### We run our own company on Claude
+Our proposals, CRM audits and process maps are prepared with more than ten skills we wrote for ourselves. We implement for clients what we use every day
+## How it works
+- 1
+### Diagnostic
+A free demo on your process. We find where Claude pays off fastest
+- 2
+### Setup
+Accounts, access, connectors and the first skills or agent
+- 3
+### Launch
+The team starts working, we watch quality and fix what gets in the way
+- 4
+### Growth
+More processes, more agents, staff training
+## Prices
+A demo on your process is free, the estimate is fixed before we start
+Claude for the team
+from AED 8,000
+one-off, 2 weeks
+- Accounts, access rights and rules
+- Two connectors to your systems
+- Three skills for your processes
+- Team training
+Start
+AED 5,000
+one-off
+- One agent on a key process
+- CRM and messenger connection
+- Result measurement
+Business
+AED 10,000
+one-off
+- A team of agents for several departments
+- Shared data and dashboard
+- Launched one by one
+Maintenance: 10% of the implementation cost per month. The Claude subscription is paid by your company directly to Anthropic, accounts belong to you. All prices are on the AED pricing page
+## Data and security
+### Accounts are yours
+Accounts and settings belong to your company. We work under a separate account and close our access at the end of the project
+### Where requests are processed
+Claude processes requests in Anthropic's cloud. Where data must not leave your perimeter, we deploy a local model on your own server in the UAE
+### A UAE contract
+The contract is with MakeBiz Technologies FZE LLC, invoices are in dirhams
+## Team and track record
+### Anton Chernobaev
+Founder of MakeBiz, Dubai. Reviews client processes in person at the start of projects. About the company
+### Track record
+8 years in IT and CRM, more than 150 implementation projects. Our clients include CDEK, HAVAL and Unilin. Company cases
+### Bitrix24
+Official Bitrix24 partner in the UAE. Bitrix24 implementation
+## Questions and answers
+**Who implements Claude for companies in Dubai?**
+MakeBiz Technologies FZE LLC, an IT integrator registered in the UAE. We set up Claude for teams, connect it to CRM and build AI agents for companies in Dubai and across the Emirates.
+**Is Claude available in the UAE?**
+Yes, the United Arab Emirates is on Anthropic's list of supported countries. There is an ownership limit: under Anthropic's rules , Claude is not available to companies that are majority-owned by persons or entities in unsupported countries, Russia among them, or controlled from there. We check this before the start, and if Claude is not an option, we offer a local model on your server.
+**How much does it cost to implement Claude?**
+One agent on a key process starts at AED 5,000. Team setup starts at AED 8,000. The Claude subscription is paid separately to Anthropic.
+**How long does it take?**
+Team setup takes 2 weeks: access, two connectors, three skills and training. The timeline for agents and non-standard integrations is stated in the estimate before we start.
+**Can Claude work with Bitrix24?**
+Yes. We connect Claude to Bitrix24 so it reads deals, tasks and calls and prepares actions. Sensitive actions wait for a person's approval. A cloud portal needs a Vibe+ plan, since REST API was switched off in Essentials on November 30, see our REST API news .
+**How is a Claude agent different from a chatbot?**
+A chatbot answers questions. An agent does the work inside your systems: it has its own access, a named owner, a log of actions and approval points.
+**Where is our data?**
+With Claude, requests are processed in Anthropic's cloud and your accounts belong to you. For closed contours we deploy a local model on your server in the UAE.
+**What languages do you work in?**
+English and Russian. Agents can reply to your clients in Arabic where needed.
+## Second direction: Bitrix24
+Agents work better when processes live in a CRM
+### Bitrix24 implementation and support
+CRM, pipelines, WhatsApp, accounting integrations, licenses and BI analytics. Standard setup from AED 10,000
+See Bitrix24
+Claude is a product of Anthropic. MakeBiz Technologies FZE LLC is an independent integrator
 
 ---
 

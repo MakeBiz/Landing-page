@@ -14,7 +14,7 @@ SITE = 'https://makebiztechnologies.com'
 AG = ['rop', 'svyaznoy', 'zvonki', 'hr', 'zakupki', 'marketing', 'finansy']
 CASES = ['cdek-b2b', 'unilin-crm', 'haval-vector', 'performia-crm', 'apartika-crm']
 NEW = ['/', '/bitrix', '/bitrix-support', '/bitrix-messengers', '/bitrix-integrations', '/bitrix-licenses', '/bitrix-korobka', '/bi-analitika', '/ceny',
-       '/ai-agents'] + ['/ai-agents/' + a for a in AG] + ['/keysy'] + ['/keysy/' + c for c in CASES] + ['/vps', '/local-llm', '/o-kompanii', '/partners', '/contacts']
+       '/ai-agents'] + ['/ai-agents/' + a for a in AG] + ['/keysy'] + ['/keysy/' + c for c in CASES] + ['/vps', '/local-llm', '/claude-implementation', '/o-kompanii', '/partners', '/contacts']
 from landings_ae_list import LANDINGS_AE
 NEW += [x[0] for x in LANDINGS_AE]
 from journal_src import JOURNAL, jpath
@@ -25,9 +25,14 @@ def ru_file(p, base=None): return os.path.join(base or NEWD, 'index.html' if p =
 def en_file(p):
     e = en_path(p)
     return os.path.join(NEWD, 'en', 'index.html') if e == '/en' else os.path.join(NEWD, e.strip('/') + '.html')
-def mtime(f):
-    try: return datetime.date.fromtimestamp(os.path.getmtime(f)).isoformat()
-    except OSError: return D
+# дата правки для sitemap.xml: dateModified самой страницы; у страниц без неё прежняя дата из sitemap.xml, у новых дата сборки.
+# Время файла не годится: в свежем клоне git оно у всех файлов одинаковое
+try: OLD = dict(re.findall(r'<loc>([^<]+)</loc>.*?<lastmod>([^<]+)</lastmod>', open(os.path.join(NEWD, 'sitemap.xml'), encoding='utf-8').read()))
+except OSError: OLD = {}
+def mtime(f, url=''):
+    try: m = re.findall(r'"dateModified": ?"(\d{4}-\d\d-\d\d)', open(f, encoding='utf-8').read())
+    except OSError: m = []
+    return max(m) if m else OLD.get(SITE + url, D)
 def title_of(f):
     try: return html.unescape(re.search(r'<title>(.*?)</title>', open(f, encoding='utf-8').read(), re.S).group(1)).strip()
     except Exception: return ''
@@ -58,13 +63,15 @@ for f in sorted(os.listdir(nd)) if os.path.isdir(nd) else []:
 for p in ('/privacy', '/terms'):
     pairs.append((p, '/en' + p, ru_file(p, ROOT), os.path.join(ROOT, 'en', p.strip('/') + '.html'), '0.3', 'yearly'))
 
+def lm(u, f):  # лента живёт датой последней новости
+    return max([mtime(x[1]) for x in NEWS], default=D) if u in ('/news', '/en/news') else mtime(f, u)
 out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
 n = 0
 for ru, en, fr, fe, pr, cf in pairs:
     if not os.path.exists(fr): continue
-    out.append(f'  <url><loc>{SITE}{ru}</loc>{alt(ru, en)}<lastmod>{mtime(fr)}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority></url>'); n += 1
+    out.append(f'  <url><loc>{SITE}{ru}</loc>{alt(ru, en)}<lastmod>{lm(ru, fr)}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority></url>'); n += 1
     if en and fe and os.path.exists(fe):
-        out.append(f'  <url><loc>{SITE}{en}</loc>{alt(ru, en)}<lastmod>{mtime(fe)}</lastmod><changefreq>{cf}</changefreq><priority>{max(float(pr) - 0.1, 0.1):.1f}</priority></url>'); n += 1
+        out.append(f'  <url><loc>{SITE}{en}</loc>{alt(ru, en)}<lastmod>{lm(en, fe)}</lastmod><changefreq>{cf}</changefreq><priority>{max(float(pr) - 0.1, 0.1):.1f}</priority></url>'); n += 1
 sm = '\n'.join(out) + '\n</urlset>\n'
 import xml.dom.minidom; xml.dom.minidom.parseString(sm.encode())
 open(os.path.join(NEWD, 'sitemap.xml'), 'w', encoding='utf-8').write(sm)
@@ -93,6 +100,7 @@ L = ['# MakeBiz Technologies', '',
      f'- [Servers and VPS]({U("/vps")}): VPS selection from vetted providers (same list as servercalc.com, including UAE locations), deployment of on-premise Bitrix24 and AI agents, setup AED 200 per hour', '',
      '## AI agents', '',
      f'- [AI agents for business]({U("/ai-agents")}): one agent from AED 5,000; packages Start AED 5,000, Business AED 10,000, Holding priced individually; maintenance 10% of the implementation cost per month; demo free',
+     f'- [Claude implementation for companies in the UAE]({U("/claude-implementation")}): Claude implementation for companies in the UAE: team setup, connectors to Bitrix24 and Zoho Books, skills, AI agents. Claude for the team from AED 8,000, 2 weeks; one agent from AED 5,000. MakeBiz is an independent integrator, Claude is a product of Anthropic',
      f'- [AI sales head]({U("/ai-agents/rop")}): drafts replies, takes over a chat after 15 minutes of silence, reviews manager chats, tracks the sales plan',
      f'- [Call speech analytics]({U("/ai-agents/zvonki")}): every call scored by your script; AED 1,000 a month for 5,000 minutes, AED 1,700 for 10,000 minutes, from AED 4,000 for 30,000+ minutes',
      f'- [HR agent]({U("/ai-agents/hr")}), [procurement agent]({U("/ai-agents/zakupki")}), [marketing agent]({U("/ai-agents/marketing")}), [finance agent]({U("/ai-agents/finansy")}), [liaison agent]({U("/ai-agents/svyaznoy")})',

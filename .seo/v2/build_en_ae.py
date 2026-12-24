@@ -50,6 +50,7 @@ BITRIX_MENU = [
 ]
 AI_MENU = [
     ('/ai-agents', 'AI agent implementation', 'Agents in sales, finance, procurement'),
+    ('/claude-implementation', 'Claude implementation', 'Team setup, connectors, skills'),
     ('/ai-agents/rop', 'AI sales head', 'Chats, plan, error review'),
     ('/ai-agents/svyaznoy', 'Liaison agent', 'Contacts and relationships'),
     ('/ai-agents/zvonki', 'Speech analytics', 'Every call scored'),
@@ -103,7 +104,7 @@ def footer():
       <p>IT integrator in the UAE and official Bitrix24 partner. We implement AI agents and Bitrix24 for companies in Dubai and across the Emirates. 8 years in IT, we work in English and Russian</p>
       <p class="ftr-contacts"><a href="tel:{PHONE_TEL}">{PHONE}</a><br><a href="https://wa.me/{WA}">WhatsApp</a> · <a href="https://t.me/{TG}">Telegram @{TG}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></p>
     </div>
-    <div><div class="ftr-t">AI agents</div><a href="{U('/ai-agents')}">AI agent implementation</a><a href="{U('/ai-agents/rop')}">AI sales head</a><a href="{U('/ai-agents/zvonki')}">Speech analytics</a><a href="{U('/ai-agents/hr')}">HR agent</a><a href="{U('/ai-agents/marketing')}">Marketing agent</a></div>
+    <div><div class="ftr-t">AI agents</div><a href="{U('/ai-agents')}">AI agent implementation</a><a href="{U('/claude-implementation')}">Claude implementation</a><a href="{U('/ai-agents/rop')}">AI sales head</a><a href="{U('/ai-agents/zvonki')}">Speech analytics</a><a href="{U('/ai-agents/hr')}">HR agent</a><a href="{U('/ai-agents/marketing')}">Marketing agent</a></div>
     <div><div class="ftr-t">Bitrix24</div>{''.join(f'<a href="{U(p)}">{esc(t)}</a>' for p,t,_ in BITRIX_MENU)}</div>
     <div><div class="ftr-t">Company</div><a href="{U('/o-kompanii')}">About</a><a href="{U('/ceny')}">Pricing</a><a href="{U('/keysy')}">Cases</a><a href="{U('/vps')}">Servers and VPS</a><a href="{U('/en/news')}">News</a><a href="{U('/journal')}">Journal</a><a href="{U('/partners')}">Partners</a><a href="https://t.me/makebizchannel">Telegram channel</a><a href="{U('/contacts')}">Contacts</a><a href="https://makebizgroup.com/" rel="noopener">MakeBiz Group</a><a href="https://makebiz.life/en" rel="noopener">MakeBiz in Russia</a><a href="{RU('/')}" lang="ru">Русская версия</a></div>
   </div>
@@ -237,7 +238,7 @@ ORG = {
     "areaServed": [{"@type": "City", "name": "Dubai"}, {"@type": "Country", "name": "United Arab Emirates"}],
     "knowsLanguage": ["en", "ru"],
     "founder": {"@type": "Person", "@id": SITE + "/#founder", "name": "Anton Chernobaev"},
-    "knowsAbout": ["Bitrix24", "CRM implementation in the UAE", "on-premise Bitrix24", "Bitrix24 and Zoho Books integration", "WhatsApp in CRM", "VAT in CRM", "BI analytics", "AI agents", "call speech analytics"],
+    "knowsAbout": ["Bitrix24", "CRM implementation in the UAE", "on-premise Bitrix24", "Bitrix24 and Zoho Books integration", "WhatsApp in CRM", "VAT in CRM", "BI analytics", "AI agents", "call speech analytics", "Claude", "Model Context Protocol"],
     "disambiguatingDescription": "Official Bitrix24 partner and integrator in the UAE: Bitrix24, AI agents and BI. Does not provide company formation, visas or trade licenses",
     "hasCredential": {"@type": "EducationalOccupationalCredential", "name": "Official Bitrix24 partner", "credentialCategory": "partner"},
     "sameAs": ["https://t.me/makebizchannel", "https://makebiz.life/"],
@@ -443,7 +444,7 @@ home_body = f'''
   <div class="wrap">{STATS3}</div>
 </section>
 <section class="sec" id="agents"><div class="wrap"><div class="aiblk"><div><span class="eyebrow">Area · AI agents</span>
-  <h2 style="margin-top:4px">AI agents that <span>work inside your business</span></h2><p>Agents take over the routine: they answer clients on WhatsApp, review calls, watch the pipeline and the money. We connect them to your CRM and messengers. One agent from AED 5,000</p>
+  <h2 style="margin-top:4px">AI agents that <span>work inside your business</span></h2><p>Agents take over the routine: they answer clients on WhatsApp, review calls, watch the pipeline and the money. We connect them to your CRM and messengers. One agent from AED 5,000</p><p>We build new agents on Claude by Anthropic and set it up for teams: <a href="{U('/claude-implementation')}">Claude implementation</a></p>
   <a class="btn btn-ghost" href="{U('/ai-agents')}">More about agents</a></div>
   <ul><li><a href="{U('/ai-agents/rop')}">AI sales head<small>replies when a manager is silent</small></a></li><li><a href="{U('/ai-agents/zvonki')}">Calls<small>every conversation scored</small></a></li>
   <li><a href="{U('/ai-agents/hr')}">Hiring<small>a bot runs the first interview</small></a></li><li><a href="{U('/ai-agents/marketing')}">Marketing<small>content and AI visibility</small></a></li></ul></div></div></section>
@@ -995,20 +996,22 @@ def agent_grid(exclude=None):
 ai_faq = [
     ('How is an AI agent different from a chatbot?', 'A chatbot answers a question and forgets it. An agent has a role, memory and access to your systems: it runs a process to the result, for example takes over a chat if a manager has not replied.'),
     ('How much does AI agent implementation cost?', 'One agent from AED 5,000. Packages: Start AED 5,000, Business AED 10,000, Holding priced individually. Maintenance is 10% of the implementation cost per month. A demo on your process is free.'),
-    ('Where do the agents work?', 'In WhatsApp, Telegram and your CRM. The system is deployed on your server, including in the UAE, access stays with you.'),
+    ('Where do the agents work?', 'In WhatsApp, Telegram and your CRM. The agent system runs on your server, including in the UAE, access stays with you. Requests to Claude are processed in Anthropic\'s cloud. Where data must not leave your perimeter, we deploy a <a href="' + U('/local-llm') + '">local model</a> on your server in the UAE.'),
     ('Which systems do agents work with?', 'Bitrix24, WhatsApp, Telegram, Zoho Books, QuickBooks, Odoo, 1C, bank statements, telephony, Google Ads, Google Analytics, Search Console. Others on request.'),
     ('Do the agents work in English?', 'Yes. Agents talk to clients in their language (English, Russian, Arabic where needed) and count in dirhams.'),
     ('Where do we start?', 'With one agent where there is the most routine or loss: chats, calls, hiring or procurement. We launch, measure and add the next ones.'),
 ]
+_u = (UPDATED, UPDATED_ISO); UPDATED, UPDATED_ISO = 'December 24, 2026', '2026-12-24'
 ai_body = hero('AI agents · implementation', 'AI agents that <span>work inside your business</span>',
     'Not a chatbot on the website, but a team of digital employees: sales head, liaison, speech analytics, HR, procurement, marketing and finance',
     'MakeBiz Technologies builds and implements AI agents for companies in Dubai and the UAE: the sales head agent runs WhatsApp chats and the sales plan, the liaison agent watches contacts, the calls agent scores every conversation, the HR agent runs first interviews, and the procurement, marketing and finance agents work on BI dashboards. One agent from AED 5,000.',
     ('#form', 'Book a demo'), ('#agenty', 'All agents'), V_AGENTS,
-    [('7 agents', 'by department'), ('from AED 5,000', 'one agent'), ('Your server', 'your data'), ('EN · RU', 'working languages')], 'A team of AI agents at work')
+    [('7 agents', 'by department'), ('from AED 5,000', 'one agent'), ('Accounts', 'belong to you'), ('EN · RU', 'working languages')], 'A team of AI agents at work')
 ai_body += section('Our agents', 'Our own company is run by these agents: they are built into the CRM, banks, sales, marketing, hiring and procurement. Each can be implemented separately', agent_grid(), id_='agenty')
 ai_body += video_block()
 ai_body += section('An agent, not a chatbot', '', '''<div class="vs"><div class="vs-col"><h3>Chatbot</h3><ul><li>Answers by script and forgets the conversation</li><li>Lives on the website, does not see the CRM</li><li>Does not finish the task</li><li>Waits until someone comes</li></ul></div>
 <div class="vs-col vs-good"><h3>AI agent</h3><ul><li>Remembers the client and the history</li><li>Works in the CRM, WhatsApp, accounting and the bank</li><li>Runs the process to the result</li><li>Notices a problem and brings in a person</li></ul></div></div>''', tone='tint')
+ai_body += section('What we build agents on', '', f'<div class="cross"><div><h3>Claude or a local model</h3><p>We build new agents on Claude by Anthropic. Where data must not leave your perimeter, we deploy a <a href="{U("/local-llm")}">local model</a> on your server in the UAE</p></div><a class="btn" href="{U("/claude-implementation")}">Claude implementation</a></div>')
 ai_body += section('Implementation packages', 'Small entry: one agent, a clear result, then we expand. A demo on your process is free', prices([
     ('Start', 'AED 5,000', 'one-off', ['One agent on a key process', 'CRM and messenger connection', 'Result measurement'], False),
     ('Business', 'AED 10,000', 'one-off', ['A team of agents for several departments', 'Shared data and dashboard', 'Launched one by one'], True),
@@ -1027,6 +1030,7 @@ page('/ai-agents', 'ai-agents', 'AI agents for business in Dubai and the UAE | M
     'ai', ai_body, [service_ld('AI agent implementation', 'Development and implementation of AI agents for business in the UAE', '/ai-agents', 5000), VIDEO_LD,
                     {"@type": "ItemList", "name": "MakeBiz AI agents", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": a['name'], "url": SITE + en_path(agent_url(a['slug']))} for i, a in enumerate(AGENTS)]}],
     [('/', 'Home'), ('/ai-agents', 'AI agents')], ai_faq)
+UPDATED, UPDATED_ISO = _u
 
 for a in AGENTS:
     s = a['slug']
@@ -1158,7 +1162,7 @@ CE_ROWS = [
                   ('Cloud Enterprise, 250 users', lic(399), 'a month billed annually ($399)', '/bitrix-licenses'),
                   ('On-premise Business, 50 users', lic(3590), 'license per year ($3,590)', '/bitrix-korobka'),
                   ('On-premise Enterprise, 1,000+ users', lic(24990), 'license per year ($24,990)', '/bitrix-korobka')]),
-    ('AI agents', [('Start package, one agent', 'AED 5,000', 'one-off', '/ai-agents'), ('Business package, team of agents', 'AED 10,000', 'one-off', '/ai-agents'),
+    ('AI agents', [('Claude for the team', 'from AED 8,000', 'one-off, 2 weeks', '/claude-implementation'), ('Start package, one agent', 'AED 5,000', 'one-off', '/ai-agents'), ('Business package, team of agents', 'AED 10,000', 'one-off', '/ai-agents'),
                   ('Holding package', 'individual', 'by estimate', '/ai-agents'), ('Agent maintenance', '10%', 'of implementation cost a month', '/ai-agents'),
                   ('Demo on your process', 'free', '30-40 minutes', '/ai-agents')]),
     ('Call speech analytics', [('5,000 minutes', 'AED 1,000', 'a month', '/ai-agents/zvonki'), ('10,000 minutes', 'AED 1,700', 'a month', '/ai-agents/zvonki'),
@@ -1229,6 +1233,9 @@ page('/vps', 'vps', 'VPS and servers for business in the UAE: selection and setu
     'vps', vps_body, [service_ld('VPS selection and setup', 'VPS selection, Bitrix24 and AI agent deployment, server support', '/vps', 200),
         {"@type": "ItemList", "name": "VPS providers", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": d['name'], "url": d['href']} for i, d in enumerate(VPS)]}],
     [('/', 'Home'), ('/vps', 'Servers and VPS')], vps_faq)
+
+# ---------- CLAUDE IMPLEMENTATION (/en/claude-implementation)
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'claude_ae_en.py'), encoding='utf-8').read())
 
 # ---------- LOCAL LLM (/en/local-llm): calculator, buy or rent, partners
 LLM_PY = 'en'; exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'landing_llm.py'), encoding='utf-8').read())
