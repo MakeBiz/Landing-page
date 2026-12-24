@@ -152,6 +152,7 @@ Key facts:
 - [What the call knows and the CRM record does not · MakeBiz](https://makebiztechnologies.com/en/news/chto-teryaetsya-mezhdu-zvonkom-i-kartochkoy-sdelki)
 - [CRM for a Dubai broker: portal leads and duplicates · MakeBiz](https://makebiztechnologies.com/en/news/crm-dlya-brokera-nedvizhimosti-v-dubae)
 - [UAE corporate tax: the CRM data your return relies on · MakeBiz](https://makebiztechnologies.com/en/news/dannye-crm-dlya-korporativnogo-naloga-oae)
+- [UAE e-invoicing: what the MoF excluded on 21 December · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-isklyucheniya-reshenie-269)
 - [UAE e-invoicing: appoint your provider by 30 October · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-srok-30-oktyabrya)
 - [UAE e-invoicing v2.1: which CRM fields to check · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-versiya-2-1-polya-crm)
 - [Free zone and mainland: one Bitrix24 or two · MakeBiz](https://makebiztechnologies.com/en/news/free-zone-i-mainland-v-odnom-bitrix24)
@@ -159,4 +160,3 @@ Key facts:
 - [Where procurement loses money comparing suppliers · MakeBiz](https://makebiztechnologies.com/en/news/gde-v-zakupkah-teryayutsya-dengi)
 - [AI agent or operator: which is cheaper for inbound? · MakeBiz](https://makebiztechnologies.com/en/news/ii-agent-ili-operator-chto-deshevle)
 - [AI agent in Arabic and English: setup and cost · MakeBiz](https://makebiztechnologies.com/en/news/ii-agent-na-arabskom-i-angliyskom)
-- [CRM implementation cost in the UAE: what you pay for · MakeBiz](https://makebiztechnologies.com/en/news/iz-chego-skladyvaetsya-smeta-vnedreniya-crm)

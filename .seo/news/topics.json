@@ -353,6 +353,16 @@
    "note": "Вне очереди: свежий повод. Цены мест из документации vibecode.bitrix24.com от 19.07.2026, сверено 21.12.2026",
    "used_slug": "bitrix24-unity-agent-cowork-cena",
    "used_date": "2026-12-21"
+  },
+  {
+   "key": "einvoicing-exclusions-md269",
+   "cat": "it",
+   "status": "used",
+   "angle": "Решение Минфина № 269 of 2026: какие сделки вышли из e-invoicing и что пометить в CRM до 1 января 2027",
+   "query": "исключения e-invoicing оаэ",
+   "note": "Вне очереди: свежий повод. Объявление Минфина 21.12.2026 (mof.gov.ae) и PDF решения № 269 of 2026; вступает с публикации в официальном вестнике, дата не названа. Сверено 24.12.2026",
+   "used_slug": "e-invoicing-oae-isklyucheniya-reshenie-269",
+   "used_date": "2026-12-24"
   }
  ],
  "skips": [
