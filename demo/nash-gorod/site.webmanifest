@@ -1,0 +1,1 @@
+{"name": "Наш город: бетонные погреба", "short_name": "Наш город", "start_url": "/demo/nash-gorod/", "display": "browser", "background_color": "#0e0b09", "theme_color": "#0e0b09", "icons": [{"src": "/demo/nash-gorod/img/icon-180.png", "sizes": "180x180", "type": "image/png"}, {"src": "/demo/nash-gorod/img/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
