@@ -1,5 +1,7 @@
 # CLAUDE.md: сайт MakeBiz
 
+> **Адреса с 25.12.2026: английский в корне, русский в `/ru`.** Файлы, сборщики и ссылки в исходниках пишем по-старому (русский без префикса, английский в `en/`), адреса переводит сервер (`en-root.js`, флаг `.en-root`). На живом сайте: EN `https://makebiztechnologies.com/news/<slug>`, RU `https://makebiztechnologies.com/ru/news/<slug>`. Старые `/en/...` отвечают 301, это не поломка. Подробно: `.seo/v2/README.md`
+
 ## Проект
 
 Многоязычный B2B-сайт MakeBiz Group. Статическая сборка, деплой из GitHub (ветка main) на Timeweb App Platform, сервер `timeweb-server.js`. Домен makebiztechnologies.com. Продукты: AI-агенты, Vector, IntDoc, внедрение Bitrix, BI-аналитика, хостинг.
