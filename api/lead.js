@@ -94,9 +94,9 @@ export default async function handler(req, res) {
 
     // язык / версия сайта
     let siteLabel;
-    if (/^\/en(\/|$)/.test(refPath)) siteLabel = 'Зарубежный (EN)';
-    else if (/^\/ru(\/|$)/.test(refPath)) siteLabel = 'Российский (копия /ru)';
-    else if (refPath) siteLabel = 'Российский (основной)';
+    // с 25.12.2026 английский в корне, русский в /ru (см. en-root.js)
+    if (/^\/ru(\/|$)/.test(refPath)) siteLabel = 'Российский (основной)';
+    else if (refPath) siteLabel = 'Зарубежный (EN)';
     else siteLabel = 'не определён';
 
     // ключ страницы: из адреса (убираем язык, слэши и .html), иначе из тела запроса

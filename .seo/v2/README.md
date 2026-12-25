@@ -8,3 +8,10 @@
 - Цены, контакты, юрлицо: константы в начале `build_ae.py` и `build_en_ae.py`. Лицензии Битрикс24: цены bitrix24.ae в USD, AED по курсу 3,6725
 - EN-адреса: `en_slugs.py` (/en/bitrix-on-premise, /en/bi-analytics, /en/cases, /en/pricing, /en/about)
 - Без длинных тире, без слова OpenClaw, Instagram и Facebook не называем (пишем «соцсети»)
+
+## Адреса с 25.12.2026: английский в корне, русский в /ru
+- Сборщики и файлы не изменились: русская страница без префикса, английская в `en/`, внутренние ссылки в исходниках пишем по-старому
+- Адреса переводит сервер при отдаче (`en-root.js`, включён файлом `.en-root`): файл `en/bitrix` это `/bitrix`, файл `bitrix` это `/ru/bitrix`. Старые `/en/*` ведут 301 на новые, sitemap, hreflang, canonical, llms.txt переводятся там же
+- Живую проверку, IndexNow и ссылки снаружи делать по новым адресам: EN `https://makebiztechnologies.com/<slug>`, RU `https://makebiztechnologies.com/ru/<slug>`. Сравнение «байт в байт со сборкой» больше не подходит, сверять H1 и дату
+- Проверка всего сайта: `PORT=3200 INDEXNOW=off node timeweb-server.js &` и `node .seo/en-root-test.mjs http://localhost:3200`
+- Откат: переименовать `.en-root` в `.en-root-off` и опубликовать

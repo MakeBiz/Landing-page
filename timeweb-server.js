@@ -22,6 +22,7 @@ import os from 'node:os';
 import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { toPublic, toInternal, mapHtml, mapSitemap, mapLlms, mapText, mapNotFound, mapLangJs, setResolver } from './en-root.js';
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 3000;
@@ -61,7 +62,7 @@ const CASE_RE = /^\/((?:en\/|ru\/)?keysy)\/([^/.]+)$/;
 function isPrivate(rel) {
   return /(^|\/)\./.test(rel) ||
     /^(node_modules|api|_to_delete|site-v2)(\/|$)/.test(rel) ||
-    /^(timeweb-server\.js|package\.json|package-lock\.json|vercel\.json|lead\.js)$/.test(rel) ||
+    /^(timeweb-server\.js|en-root\.js|package\.json|package-lock\.json|vercel\.json|lead\.js)$/.test(rel) ||
     /\.(command|md)$/i.test(rel);
 }
 
@@ -246,6 +247,25 @@ function skinFor(reqPath) {
   return null;
 }
 
+// ==== АНГЛИЙСКИЙ В КОРНЕ, РУССКИЙ В /ru ====
+// Правила и описание в en-root.js. Файлы и сборщики не меняются, адреса переводятся при отдаче
+const EN_ROOT = V2_LIVE && fs.existsSync(path.join(ROOT, '.en-root'));
+const isPage = (p) => !!(v2Route(p) || skinFor(p) || (route(p).file || '').endsWith('.html'));
+// русский адрес, которого нет в английской версии: уводим на /ru, чтобы старые ссылки открывали тот же текст
+const ruOnly = (p) => {
+  const gone = !isPage('/en' + p) && !v2Redirect('/en' + p) && !route('/en' + p).redirect;
+  return v2Redirect(p) || route(p).redirect ? gone : isPage(p) && (gone || !!v2Redirect('/en' + p));
+};
+if (EN_ROOT) setResolver((p) => v2Redirect(p) || (v2Route(p) || skinFor(p) ? null : route(p).redirect));
+const mapped = new Map();   // готовые страницы держим в памяти: между деплоями они не меняются
+function sendMapped(res, key, type, cache, make) {
+  let body = mapped.get(key);
+  if (body === undefined) { body = make(); mapped.set(key, body); }
+  res.setHeader('Cache-Control', cache);
+  return res.type(type).send(body);
+}
+const TEXT_MAPS = { 'sitemap.xml': mapSitemap, 'llms.txt': mapLlms, 'llms-full.txt': mapLlms, 'en/llms-full.txt': mapLlms, 'mb-faq.js': mapLangJs, 'rss.xml': mapText, 'en/rss.xml': mapText };
+
 const app = express();
 app.disable('x-powered-by');
 app.use(compression());
@@ -323,30 +343,64 @@ function sendPage(res, rel, status, next, versioned) {
 // страницы, файлы, редиректы
 app.use((req, res, next) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') return next();
-  if (V2_LIVE) {
-    const to = v2Redirect(req.path);
-    if (to) { const q = req.originalUrl.indexOf('?'); return res.redirect(301, to + (q === -1 ? '' : req.originalUrl.slice(q))); }
+  const qi = req.originalUrl.indexOf('?');
+  const query = qi === -1 ? '' : req.originalUrl.slice(qi);
+  // сутки в кэше браузера, а не навсегда: иначе после отката старые адреса у людей не откроются
+  const go = (to) => { if (EN_ROOT) res.setHeader('Cache-Control', 'public, max-age=86400'); return res.redirect(301, (EN_ROOT ? toPublic(to) : to) + query); };
+  let reqPath = req.path;
+  if (EN_ROOT) {
+    const t = toInternal(reqPath.replace(/\/{2,}/g, '/'), ruOnly);
+    if (t.redirect) {
+      // сразу на конечный адрес, без цепочки 301
+      const old = /^\/en(\/|$)/.test(reqPath) ? v2Redirect(reqPath) : null;   // /en/ceny раньше вела на /en/pricing
+      let to = old ? toPublic(old) : t.redirect;
+      for (let i = 0; i < 4; i++) {
+        const n = toInternal(to, ruOnly);
+        if (n.redirect) { to = n.redirect; continue; }
+        const v = v2Redirect(n.path) || (v2Route(n.path) || skinFor(n.path) ? null : route(n.path).redirect);
+        if (!v || toPublic(v) === to) break;
+        to = toPublic(v);
+      }
+      res.setHeader('Cache-Control', 'public, max-age=86400');
+      return res.redirect(301, to + query);
+    }
+    reqPath = t.path;
   }
-  const nv = V2_LIVE ? v2Route(req.path) : null;
+  if (V2_LIVE) {
+    const to = v2Redirect(reqPath);
+    if (to) return go(to);
+  }
+  const nv = V2_LIVE ? v2Route(reqPath) : null;
+  if (nv && EN_ROOT && (nv.endsWith('.html') || TEXT_MAPS[nv])) {
+    return sendMapped(res, 'v2:' + nv, path.extname(nv), cacheControlFor(nv, false),
+      () => (TEXT_MAPS[nv] || mapHtml)(fs.readFileSync(path.join(V2_DIR, nv), 'utf8')));
+  }
   if (nv) {
     res.setHeader('Cache-Control', cacheControlFor(nv, Object.prototype.hasOwnProperty.call(req.query || {}, 'v')));
     return res.sendFile(nv, { root: V2_DIR }, (err) => { if (err && !res.headersSent) next(err); });
   }
-  const sk = skinFor(req.path);
+  const sk = skinFor(reqPath);
   if (sk) {
     try {
+      if (EN_ROOT && !sk.base && mapped.has('skin:' + sk.file)) return sendMapped(res, 'skin:' + sk.file, 'html', 'public, max-age=120, stale-while-revalidate=600');
       const page = sk.file.replace(/^en\//, '').replace(/\.html$/, '').replace(/\//g, '-');
       const html = mbReskin(fs.readFileSync(path.join(ROOT, sk.file), 'utf8'), sk.chrome, sk.file.startsWith('en/'), page, sk.base, sk.file);
+      if (EN_ROOT && !sk.base) return sendMapped(res, 'skin:' + sk.file, 'html', 'public, max-age=120, stale-while-revalidate=600', () => mapHtml(html));
       res.setHeader('Cache-Control', 'public, max-age=120, stale-while-revalidate=600');
       return res.type('html').send(html);
     } catch (e) { return next(e); }
   }
-  const r = route(req.path);
-  if (r.redirect) {
-    const q = req.originalUrl.indexOf('?');
-    return res.redirect(301, r.redirect + (q === -1 ? '' : req.originalUrl.slice(q)));
+  const r = route(reqPath);
+  if (r.redirect) return go(r.redirect);
+  if (EN_ROOT && r.file && (TEXT_MAPS[r.file] || (r.file.endsWith('.html') && toPublic(reqPath) !== reqPath))) {
+    return sendMapped(res, 'root:' + r.file, path.extname(r.file), cacheControlFor(r.file, false),
+      () => (TEXT_MAPS[r.file] || mapHtml)(fs.readFileSync(path.join(ROOT, r.file), 'utf8')));
   }
   if (r.file) return sendPage(res, r.file, 200, next, Object.prototype.hasOwnProperty.call(req.query || {}, 'v'));
+  if (EN_ROOT && r.status === 404 && files.has('404.html')) {
+    const isRu = /^\/ru(\/|$)/.test(req.path);
+    return sendMapped(res.status(404), '404:' + isRu, 'html', 'no-store', () => mapNotFound(fs.readFileSync(path.join(ROOT, '404.html'), 'utf8'), isRu));
+  }
   if (r.status === 404 && files.has('404.html')) return sendPage(res, '404.html', 404, next);
   res.status(r.status || 404).type('text/plain').send(r.status === 400 ? 'Bad request' : 'Not found');
 });
@@ -374,7 +428,8 @@ async function pingIndexNow() {
     const keyFile = [...files].find((f) => /^[a-f0-9]{16,64}\.txt$/.test(f));
     if (!keyFile) return;
     const key = fs.readFileSync(path.join(ROOT, keyFile), 'utf8').trim();
-    const sm = fs.readFileSync(path.join(v2Files.has('sitemap.xml') ? V2_DIR : ROOT, 'sitemap.xml'), 'utf8');
+    const raw = fs.readFileSync(path.join(v2Files.has('sitemap.xml') ? V2_DIR : ROOT, 'sitemap.xml'), 'utf8');
+    const sm = EN_ROOT ? mapSitemap(raw) : raw;
     const urlList = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     if (!urlList.length) return;
     const stamp = crypto.createHash('sha1').update(sm).digest('hex').slice(0, 12);
