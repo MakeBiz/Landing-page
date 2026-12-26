@@ -1,0 +1,114 @@
+{
+ "slug": "ai-receptionist-missed-calls",
+ "date": "2026-12-26",
+ "rubric_ru": "ИИ-агенты",
+ "rubric_en": "AI agents",
+ "ru": {
+  "title": "ИИ-администратор для пропущенных звонков в ОАЭ | MakeBiz",
+  "desc": "ИИ-администратор для пропущенных звонков: перезвон по задаче, сообщение в WhatsApp по шаблону, заявка в CRM, условный расчёт потерь и цены в AED.",
+  "h1": "ИИ-администратор для пропущенных звонков: перезвон, WhatsApp и заявка в CRM",
+  "crumb": "ИИ-администратор для пропущенных звонков",
+  "lead": "Пропущенный звонок часто означает клиента, который через пять минут звонит конкуренту. Перезвонить вовремя мешает не лень, а нагрузка: менеджер на встрече, линия занята, звонок пришёл в пятницу вечером. ИИ-администратор берёт на себя то, что теряется в эти минуты: замечает пропуск, заводит заявку и следит, чтобы клиенту ответили.",
+  "answer": "ИИ-администратор для пропущенных звонков замечает пропуск в телефонии, находит или создаёт клиента в CRM, ставит менеджеру задачу перезвонить со сроком, а вне рабочего времени пишет в WhatsApp по одобренному шаблону тем, кто дал согласие. Внедрение одного агента от 5 000 AED разово.",
+  "body": "<h2>Что делает ИИ-администратор</h2>\n<table><thead><tr><th>Шаг</th><th>Что происходит</th><th>Кто делает</th></tr></thead><tbody>\n<tr><td><b>Звонок пропущен</b></td><td>Телефония передаёт событие в CRM, номер ищется среди контактов</td><td>Система</td></tr>\n<tr><td><b>Клиент известен или нет</b></td><td>Если контакт есть, подтягиваются его менеджер и открытая сделка. Если нет, создаётся лид</td><td>Агент</td></tr>\n<tr><td><b>Первое касание</b></td><td>В рабочее время задача перезвонить со сроком 15 минут. Вечером и в выходные сообщение в WhatsApp по одобренному шаблону, если есть согласие</td><td>Агент</td></tr>\n<tr><td><b>Разговор в чате</b></td><td>Клиент ответил: агент уточняет запрос, район, удобное время и отвечает на частые вопросы</td><td>Агент</td></tr>\n<tr><td><b>Передача человеку</b></td><td>Заявка с кратким итогом в карточке, задача менеджеру, клиенту назван срок ответа</td><td>Агент и менеджер</td></tr>\n<tr><td><b>Контроль</b></td><td>Отчёт: сколько звонков пропущено, сколько вернули в работу, сколько ждёт</td><td>Руководитель</td></tr>\n</tbody></table>\n<p>Агент не ведёт разговор о цене и условиях вместо менеджера. Его работа в другом: пропущенный звонок не должен исчезнуть. У каждого звонка появляются ответственный, срок и запись в CRM.</p>\n<h2>Почему сообщение после звонка идёт шаблоном</h2>\n<p>По правилам WhatsApp Business на декабрь 2026 свободное сообщение можно отправить только в 24-часовом окне обслуживания. Окно открывается и обновляется, когда клиент пишет вам. Обычный телефонный звонок такого окна не открывает, поэтому первое сообщение после пропущенного звонка уходит одобренным шаблоном. Писать можно только тем, кто дал номер и согласие на сообщения. Для новых номеров без согласия надёжнее перезвон человеком.</p>\n<p>Когда клиент ответил на шаблон, окно открыто, и агент ведёт обычный диалог. По тем же правилам у клиента должен быть быстрый и понятный путь к человеку: передача в чате, телефон, email или форма обращения.</p>\n<h2>Сценарии по времени звонка</h2>\n<ul>\n<li><b>Рабочее время, менеджер занят.</b> Задача перезвонить со сроком 15 минут. Не перезвонил вовремя: задача уходит руководителю.</li>\n<li><b>Вечер и выходные.</b> Шаблон в WhatsApp тем, у кого есть согласие. Агент собирает запрос, утром менеджер видит готовую заявку.</li>\n<li><b>Повторный звонок действующего клиента.</b> Новый лид не создаётся: задача уходит его менеджеру, рядом открытая сделка.</li>\n</ul>\n<!--cta-->\n<h2>Условный расчёт: сколько стоят пропущенные звонки</h2>\n<p>Условная компания в Дубае получает 600 входящих звонков в месяц и пропускает 15%, это 90 звонков. Допустим, треть из них, 30 звонков, от новых клиентов. Если в сделку превращается 20% новых обращений, под риском 6 сделок. При среднем чеке 8 000 AED это 48 000 AED выручки в месяц.</p>\n<table><thead><tr><th>Показатель</th><th>Значение</th></tr></thead><tbody>\n<tr><td><b>Входящие звонки в месяц</b></td><td>600</td></tr>\n<tr><td><b>Пропущено</b></td><td>90, это 15%</td></tr>\n<tr><td><b>От новых клиентов</b></td><td>30</td></tr>\n<tr><td><b>Конверсия в сделку</b></td><td>20%</td></tr>\n<tr><td><b>Сделок под риском</b></td><td>6</td></tr>\n<tr><td><b>Выручка под риском</b></td><td>48 000 AED</td></tr>\n<tr><td><b>Если вернуть в работу половину</b></td><td>3 сделки, 24 000 AED</td></tr>\n</tbody></table>\n<p>Внедрение одного ИИ-агента стоит от 5 000 AED разово, обслуживание 10% от стоимости внедрения в месяц, то есть от 500 AED. Подключение WhatsApp к CRM 500 AED, подписка провайдера отдельно. Все цены на странице <a href=\"/ceny\">цен</a>. Цифры примера условные: подставьте свои из отчёта телефонии.</p>\n<h2>Что подготовить до запуска</h2>\n<ol>\n<li>Телефония подключена к CRM, пропущенные звонки видны в карточках. Как выбрать схему, разобрано в гайде <a href=\"/journal/uae-business-telephony-crm\">о телефонии в ОАЭ для CRM</a>.</li>\n<li>Рабочие часы и ответственный за перезвон в каждый промежуток дня.</li>\n<li>Шаблоны WhatsApp на английском и, если нужно, на арабском или русском, отправленные на одобрение заранее.</li>\n<li>Правило, когда агент сразу зовёт человека: жалоба, срочный запрос, крупная сделка.</li>\n</ol>\n<p>Скорость первого ответа важна и в переписке, об этом гайд <a href=\"/journal/whatsapp-lead-response-time\">о скорости ответа в WhatsApp</a>. А чтобы разбирать разговоры после перезвона, пригодится <a href=\"/journal/call-recording-system-uae\">запись звонков</a>.</p>\n<p>Через месяц сравните с месяцем до запуска две цифры: долю пропущенных звонков, которые получили ответ, и число заявок из них.</p>\n<h2>Когда ИИ-администратор не нужен</h2>\n<p>Если пропущенных звонков мало, до десяти в неделю, хватит задачи перезвонить и простого отчёта. Если клиенты почти всегда пишут, а не звонят, начинать стоит с WhatsApp. И если менеджеры не перезванивают даже по задаче, сначала нужны правило и контроль: автоматизация только ускорит беспорядок.</p>",
+  "mid": [
+   "Вернём пропущенные звонки в работу",
+   "Посмотрим отчёт телефонии и покажем, сколько звонков теряется и как агент их подхватит",
+   "Заказать демонстрацию"
+  ],
+  "faq": [
+   [
+    "Что такое ИИ-администратор для пропущенных звонков?",
+    "Это агент, который замечает пропущенный звонок, создаёт заявку в CRM, ставит задачу перезвонить или пишет клиенту в WhatsApp и передаёт заявку менеджеру с кратким итогом."
+   ],
+   [
+    "Может ли агент сразу написать в WhatsApp тому, кто позвонил?",
+    "Только одобренным шаблоном и только если человек дал номер и согласие на сообщения. Свободный диалог возможен после ответа клиента, в 24-часовом окне обслуживания."
+   ],
+   [
+    "Агент сам перезванивает клиентам?",
+    "В этой схеме перезванивает менеджер. Агент ставит задачу со сроком, следит, чтобы она не зависла, и передаёт руководителю, если срок прошёл."
+   ],
+   [
+    "Сколько стоит ИИ-администратор?",
+    "Внедрение одного агента от 5 000 AED разово, обслуживание 10% от стоимости внедрения в месяц. Подключение WhatsApp 500 AED, подписка провайдера отдельно."
+   ],
+   [
+    "Что нужно, чтобы запустить?",
+    "Телефония, подключённая к CRM, рабочие часы и ответственные за перезвон, одобренные шаблоны WhatsApp и список частых вопросов клиентов."
+   ]
+  ],
+  "cta": [
+   "Ни одного звонка без ответа",
+   "Напишите, сколько звонков в день приходит и какая у вас телефония. Покажем сценарий агента на вашем процессе, демонстрация бесплатно"
+  ],
+  "related": [
+   [
+    "/journal/uae-business-telephony-crm",
+    "Бизнес-телефония в ОАЭ для CRM"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Скорость ответа на заявку в WhatsApp"
+   ],
+   [
+    "/journal/call-recording-system-uae",
+    "Запись звонков для бизнеса в ОАЭ"
+   ]
+  ]
+ },
+ "en": {
+  "title": "AI receptionist for missed calls in the UAE | MakeBiz",
+  "desc": "An AI receptionist for missed calls: call-back tasks, a WhatsApp template message, a lead in the CRM, illustrative maths on lost revenue and prices in AED.",
+  "h1": "AI receptionist for missed calls: call-backs, WhatsApp and a lead in the CRM",
+  "crumb": "AI receptionist for missed calls",
+  "lead": "A missed call often means a customer who rings a competitor five minutes later. The rep is in a meeting, the line is busy, the call came on Friday evening. An AI receptionist spots the missed call, creates a lead and makes sure the customer gets an answer.",
+  "answer": "An AI receptionist for missed calls detects the missed call in the phone system, finds or creates the customer in the CRM, gives a sales rep a call-back task with a deadline, and outside working hours sends a WhatsApp message from an approved template to those who have given consent. One agent costs from AED 5,000 one-off.",
+  "body": "<h2>What an AI receptionist does</h2>\n<table><thead><tr><th>Step</th><th>What happens</th><th>Who does it</th></tr></thead><tbody>\n<tr><td><b>Call missed</b></td><td>The event reaches the CRM, the number is matched to contacts</td><td>System</td></tr>\n<tr><td><b>Known caller or new</b></td><td>Existing contact: owner and open deal pulled in. New: a lead is created</td><td>Agent</td></tr>\n<tr><td><b>First touch</b></td><td>Working hours: call-back task within 15 minutes. Evenings and weekends: WhatsApp template, if there is consent</td><td>Agent</td></tr>\n<tr><td><b>Chat</b></td><td>The agent clarifies the request and a convenient time, answers common questions</td><td>Agent</td></tr>\n<tr><td><b>Handover</b></td><td>Summary in the record, task for the rep, response time stated to the customer</td><td>Agent and sales rep</td></tr>\n<tr><td><b>Control</b></td><td>Report: missed, recovered, waiting</td><td>Manager</td></tr>\n</tbody></table>\n<p>The agent does not negotiate price instead of the rep. Its job is to make sure no missed call disappears: each one gets an owner, a deadline and a CRM record.</p>\n<h2>Why the message after a call uses a template</h2>\n<p>Under the WhatsApp Business rules as of December 2026, a free-form message can only be sent within the 24-hour customer service window. The window opens and resets when the customer messages you. An ordinary phone call does not open it, so the first message after a missed call goes out as an approved template. You may only message people who have given you their number and consent to receive messages. For new numbers without consent, a call back from a person is the safer route.</p>\n<p>Once the customer replies, the window is open and the agent can chat normally. The same rules require a quick, clear path to a person: in-chat handover, phone, email or a support form.</p>\n<h2>Scenarios by time of call</h2>\n<ul>\n<li><b>Working hours, rep busy.</b> A call-back task with a 15-minute deadline. Missed the deadline: the task goes to the manager.</li>\n<li><b>Evenings and weekends.</b> A WhatsApp template to those who have given consent. The agent collects the request, and in the morning the rep sees a ready lead.</li>\n<li><b>Repeat call from an existing customer.</b> No new lead: the task goes to their account manager, next to the open deal.</li>\n</ul>\n<!--cta-->\n<h2>Illustrative maths: what missed calls cost</h2>\n<p>An illustrative company in Dubai receives 600 inbound calls a month and misses 15%, which is 90 calls. Suppose a third of them, 30 calls, come from new customers. If 20% of new enquiries turn into deals, 6 deals are at risk. At an average deal of AED 8,000 that is AED 48,000 of revenue a month.</p>\n<table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody>\n<tr><td><b>Inbound calls a month</b></td><td>600</td></tr>\n<tr><td><b>Missed</b></td><td>90, which is 15%</td></tr>\n<tr><td><b>From new customers</b></td><td>30</td></tr>\n<tr><td><b>Conversion to a deal</b></td><td>20%</td></tr>\n<tr><td><b>Deals at risk</b></td><td>6</td></tr>\n<tr><td><b>Revenue at risk</b></td><td>AED 48,000</td></tr>\n<tr><td><b>If half are recovered</b></td><td>3 deals, AED 24,000</td></tr>\n</tbody></table>\n<p>Implementing one AI agent costs from AED 5,000 one-off, with maintenance at 10% of the implementation cost a month, so from AED 500. Connecting WhatsApp to the CRM is AED 500, with the provider subscription paid separately. All prices are on the <a href=\"/ceny\">pricing</a> page. The figures in the example are illustrative: plug in your own from the phone system report.</p>\n<h2>What to prepare before launch</h2>\n<ol>\n<li>Telephony connected to the CRM, with missed calls visible in records. How to choose the setup is covered in the guide <a href=\"/journal/uae-business-telephony-crm\">on UAE business telephony for CRM</a>.</li>\n<li>Working hours and who owns call-backs in each part of the day.</li>\n<li>WhatsApp templates in English and, if needed, Arabic or Russian, submitted for approval in advance.</li>\n<li>A rule for when the agent calls a person straight away: a complaint, an urgent request, a large deal.</li>\n</ol>\n<p>Response speed matters in chat too, see the guide <a href=\"/journal/whatsapp-lead-response-time\">on lead response speed in WhatsApp</a>. To review the conversations after the call-back, <a href=\"/journal/call-recording-system-uae\">call recording</a> helps.</p>\n<p>After a month, compare two numbers with the month before launch: the share of missed calls that got an answer and the number of leads they produced.</p>\n<h2>When you do not need an AI receptionist</h2>\n<p>If you miss up to ten calls a week, a call-back task and a simple report are enough. If customers mostly write rather than call, start with WhatsApp. If reps ignore call-back tasks, fix the rule and follow-up first: automation only speeds up the mess.</p>",
+  "mid": [
+   "We will put missed calls back to work",
+   "We review your phone system report and show how many calls are lost and how the agent would pick them up",
+   "Book a demo"
+  ],
+  "faq": [
+   [
+    "What is an AI receptionist for missed calls?",
+    "An agent that spots a missed call, creates a lead in the CRM, sets a call-back task or messages the customer on WhatsApp, and hands the lead to a sales rep with a short summary."
+   ],
+   [
+    "Can the agent message the caller on WhatsApp straight away?",
+    "Only with an approved template and only if the person has given their number and consent to receive messages. A free-form conversation is possible once the customer replies, within the 24-hour customer service window."
+   ],
+   [
+    "Does the agent call customers back itself?",
+    "In this setup a sales rep calls back. The agent sets a task with a deadline, makes sure it does not stall and escalates to the manager if the deadline passes."
+   ],
+   [
+    "How much does an AI receptionist cost?",
+    "Implementing one agent costs from AED 5,000 one-off, with maintenance at 10% of the implementation cost a month. Connecting WhatsApp is AED 500, the provider subscription is separate."
+   ],
+   [
+    "What do we need to launch?",
+    "Telephony connected to the CRM, working hours and owners for call-backs, approved WhatsApp templates and a list of common customer questions."
+   ]
+  ],
+  "cta": [
+   "No call left unanswered",
+   "Tell us how many calls you get a day and which phone system you use. We will show the agent scenario on your process, the demo is free"
+  ],
+  "related": [
+   [
+    "/journal/uae-business-telephony-crm",
+    "UAE business telephony for CRM"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Lead response speed in WhatsApp"
+   ],
+   [
+    "/journal/call-recording-system-uae",
+    "Call recording for business in the UAE"
+   ]
+  ]
+ }
+}

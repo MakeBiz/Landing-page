@@ -1,0 +1,114 @@
+{
+ "slug": "sales-kpis-uae-team",
+ "date": "2026-12-26",
+ "rubric_ru": "Аналитика",
+ "rubric_en": "Analytics",
+ "ru": {
+  "title": "KPI отдела продаж в ОАЭ: 8 показателей и формулы | MakeBiz",
+  "desc": "KPI отдела продаж в ОАЭ: восемь показателей с формулами, где взять данные в CRM, как часто смотреть, особенности WhatsApp и AED и условный пример.",
+  "h1": "KPI отдела продаж в ОАЭ: восемь показателей, формулы и где их взять в CRM",
+  "crumb": "KPI отдела продаж в ОАЭ",
+  "lead": "Руководителю отдела продаж не нужны тридцать показателей. Нужны восемь, которые считаются из CRM без ручных таблиц и отвечают на два вопроса: выполним ли мы план и что мешает. Ниже формулы, источники данных и что учесть, если команда работает в ОАЭ.",
+  "answer": "Основные KPI отдела продаж: выполнение плана, конверсия лида в сделку, скорость первого ответа, средний чек, длина цикла, покрытие плана воронкой, доля сделок без следующего шага и доля повторных продаж. В ОАЭ важно считать их с учётом WhatsApp как канала и в одной валюте, AED.",
+  "body": "<h2>Восемь показателей и формулы</h2>\n<table><thead><tr><th>KPI</th><th>Формула</th><th>Откуда в CRM</th><th>Как часто</th></tr></thead><tbody>\n<tr><td><b>Выполнение плана</b></td><td>Факт выручки / план × 100%</td><td>Выигранные сделки в AED</td><td>Неделя</td></tr>\n<tr><td><b>Конверсия лида в сделку</b></td><td>Выигранные сделки / все лиды периода</td><td>Лиды по источникам</td><td>Месяц</td></tr>\n<tr><td><b>Скорость первого ответа</b></td><td>Время от заявки до первого звонка или сообщения</td><td>Дела и переписка WhatsApp в карточке</td><td>День</td></tr>\n<tr><td><b>Средний чек</b></td><td>Выручка / число выигранных сделок</td><td>Сделки</td><td>Месяц</td></tr>\n<tr><td><b>Длина цикла</b></td><td>Дни от создания сделки до выигрыша</td><td>Даты стадий</td><td>Месяц</td></tr>\n<tr><td><b>Покрытие плана воронкой</b></td><td>Сумма открытых сделок × вероятность / остаток плана</td><td>Воронка</td><td>Неделя</td></tr>\n<tr><td><b>Сделки без следующего шага</b></td><td>Открытые сделки без дела / все открытые</td><td>Дела</td><td>День</td></tr>\n<tr><td><b>Доля повторных продаж</b></td><td>Выручка от действующих клиентов / вся выручка</td><td>Компании и история сделок</td><td>Квартал</td></tr>\n</tbody></table>\n<p>Первые три показателя смотрят каждый день или неделю: по ним ещё можно что-то исправить в этом месяце. Остальные показывают, как устроен отдел, и меняются медленно.</p>\n<h2>Что важно именно в ОАЭ</h2>\n<ul>\n<li><b>WhatsApp как главный канал.</b> Если переписка идёт с личных телефонов, скорость ответа и конверсию по источнику не посчитать. Сначала подключите WhatsApp к CRM, потом считайте KPI.</li>\n<li><b>Многоязычная команда.</b> Показатели одни для всех, но разбор разговоров и скрипты нужны на языке клиента.</li>\n<li><b>Валюта.</b> Сделки бывают в AED и USD. В отчёте всё должно быть в AED по одному правилу пересчёта, иначе рейтинг менеджеров врёт.</li>\n<li><b>Сезонность.</b> Сравнивайте месяц с тем же месяцем прошлого года, особенно в Рамадан и летом, а не только с прошлым месяцем.</li>\n</ul>\n<!--cta-->\n<h2>Условный пример: середина месяца</h2>\n<p>Условная команда из четырёх менеджеров, план месяца 400 000 AED. К 20-му числу выиграно 24 сделки на 260 000 AED, это 65% плана. Остаток плана 140 000 AED. В воронке открытых сделок на 500 000 AED со средней вероятностью 30%, то есть 150 000 AED взвешенно. Покрытие 150 000 / 140 000, около 1,07.</p>\n<table><thead><tr><th>Показатель</th><th>Значение</th></tr></thead><tbody>\n<tr><td><b>План месяца</b></td><td>400 000 AED</td></tr>\n<tr><td><b>Факт к 20-му числу</b></td><td>260 000 AED, 65%</td></tr>\n<tr><td><b>Остаток плана</b></td><td>140 000 AED</td></tr>\n<tr><td><b>Воронка с учётом вероятности</b></td><td>150 000 AED</td></tr>\n<tr><td><b>Покрытие</b></td><td>около 1,07</td></tr>\n<tr><td><b>Лидов за месяц</b></td><td>200</td></tr>\n<tr><td><b>Конверсия</b></td><td>24 / 200 = 12%</td></tr>\n<tr><td><b>Средний чек</b></td><td>около 10 833 AED</td></tr>\n</tbody></table>\n<p>Покрытие чуть больше единицы значит, что план выполнится, только если закроется почти всё, что в работе. Руководителю стоит сейчас, а не 30-го числа, разобрать крупные сделки и добавить в воронку новые. Цифры условные.</p>\n<h2>Сколько KPI давать менеджеру</h2>\n<p>Три-четыре на человека: выполнение плана, скорость ответа, сделки без следующего шага и один показатель под задачу месяца. Больше менеджер не держит в голове, и KPI превращаются в отчёт для отчёта. Как разложить план по месяцам и людям, разобрано в гайде <a href=\"/journal/quarterly-sales-plan-crm\">о квартальном плане продаж</a>.</p>\n<h2>Частые ошибки</h2>\n<ul>\n<li>Считать KPI по таблице, которую менеджеры заполняют сами.</li>\n<li>Платить только за выручку и не видеть, что воронка пустеет.</li>\n<li>Смешивать в одном отчёте сделки в разных валютах.</li>\n<li>Менять набор показателей каждый месяц.</li>\n</ul>\n<p>Что смотреть собственнику раз в неделю, собрано в гайде <a href=\"/journal/owner-dashboard-weekly-metrics\">о дашборде собственника</a>, а как выбрать программу для отчётов, в гайде <a href=\"/journal/sales-analytics-software\">о программах аналитики продаж</a>.</p>\n<h2>Когда сложная система KPI не нужна</h2>\n<p>В команде из одного-двух продавцов хватит плана, выручки и списка сделок без следующего шага. Сложные показатели появляются, когда менеджеров больше трёх и руководитель не видит каждую сделку сам.</p>",
+  "mid": [
+   "Соберём KPI отдела из вашей CRM",
+   "Проверим, какие данные уже есть в портале, и покажем отчёт по восьми показателям",
+   "Заказать разбор"
+  ],
+  "faq": [
+   [
+    "Какие KPI нужны отделу продаж?",
+    "Выполнение плана, конверсия лида в сделку, скорость первого ответа, средний чек, длина цикла, покрытие плана воронкой, сделки без следующего шага и доля повторных продаж."
+   ],
+   [
+    "Как считать покрытие плана воронкой?",
+    "Сложите суммы открытых сделок, умноженные на вероятность, и разделите на остаток плана. Значение около единицы значит, что запаса почти нет."
+   ],
+   [
+    "Сколько KPI давать одному менеджеру?",
+    "Три-четыре: выполнение плана, скорость ответа, сделки без следующего шага и один показатель под задачу месяца."
+   ],
+   [
+    "Как учитывать сделки в долларах?",
+    "Переводить в AED по одному правилу для всего отчёта. Иначе выручка и рейтинг менеджеров будут несопоставимы."
+   ],
+   [
+    "Откуда брать данные для KPI?",
+    "Из CRM: сделки, лиды, дела и переписка в карточках. Если WhatsApp не подключён к CRM, скорость ответа посчитать нельзя."
+   ]
+  ],
+  "cta": [
+   "Покажем KPI отдела на одном экране",
+   "Напишите, сколько менеджеров в команде и в какой CRM вы работаете. Предложим набор показателей и отчёт в AED"
+  ],
+  "related": [
+   [
+    "/journal/owner-dashboard-weekly-metrics",
+    "Дашборд собственника: что смотреть каждую неделю"
+   ],
+   [
+    "/journal/quarterly-sales-plan-crm",
+    "План продаж на квартал в CRM"
+   ],
+   [
+    "/journal/sales-analytics-software",
+    "Программа для аналитики продаж"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Sales KPIs for a UAE sales team: 8 metrics | MakeBiz",
+  "desc": "Sales KPIs for a UAE sales team: eight metrics with formulas, where to find the data in the CRM, how often to check them, WhatsApp and AED points, an example.",
+  "h1": "Sales KPIs for a UAE team: eight metrics, formulas and where to find them in the CRM",
+  "crumb": "Sales KPIs for a UAE team",
+  "lead": "A sales manager does not need thirty metrics. They need eight that come from the CRM without manual spreadsheets and answer two questions: will we hit the target, and what is in the way. Below are the formulas, the data sources and what to consider if the team works in the UAE.",
+  "answer": "The core sales KPIs are target attainment, lead-to-deal conversion, first response time, average deal size, sales cycle length, pipeline coverage, the share of deals with no next step and the share of repeat business. In the UAE it matters to measure them with WhatsApp as a channel and in one currency, AED.",
+  "body": "<h2>Eight metrics and their formulas</h2>\n<table><thead><tr><th>KPI</th><th>Formula</th><th>Where in the CRM</th><th>How often</th></tr></thead><tbody>\n<tr><td><b>Target attainment</b></td><td>Actual revenue / target × 100%</td><td>Won deals in AED</td><td>Weekly</td></tr>\n<tr><td><b>Lead-to-deal conversion</b></td><td>Won deals / all leads in the period</td><td>Leads by source</td><td>Monthly</td></tr>\n<tr><td><b>First response time</b></td><td>Time from enquiry to first call or message</td><td>Activities and WhatsApp chat in the record</td><td>Daily</td></tr>\n<tr><td><b>Average deal size</b></td><td>Revenue / number of won deals</td><td>Deals</td><td>Monthly</td></tr>\n<tr><td><b>Sales cycle length</b></td><td>Days from deal creation to win</td><td>Stage dates</td><td>Monthly</td></tr>\n<tr><td><b>Pipeline coverage</b></td><td>Open deals × probability / remaining target</td><td>Pipeline</td><td>Weekly</td></tr>\n<tr><td><b>Deals with no next step</b></td><td>Open deals with no activity / all open deals</td><td>Activities</td><td>Daily</td></tr>\n<tr><td><b>Repeat business share</b></td><td>Revenue from existing customers / total revenue</td><td>Companies and deal history</td><td>Quarterly</td></tr>\n</tbody></table>\n<p>The first three are watched daily or weekly: they still allow you to fix something this month. The rest show how the team is built and change slowly.</p>\n<h2>What matters in the UAE specifically</h2>\n<ul>\n<li><b>WhatsApp as the main channel.</b> If chats run from personal phones, response time and conversion by source cannot be measured. Connect WhatsApp to the CRM first, then measure KPIs.</li>\n<li><b>A multilingual team.</b> The metrics are the same for everyone, but call reviews and scripts must be in the customer's language.</li>\n<li><b>Currency.</b> Deals come in AED and USD. Reports should show everything in AED under one conversion rule, otherwise the rep ranking is wrong.</li>\n<li><b>Seasonality.</b> Compare a month with the same month last year, especially during Ramadan and summer, not only with the previous month.</li>\n</ul>\n<!--cta-->\n<h2>Illustrative example: mid-month</h2>\n<p>An illustrative team of four reps has a monthly target of AED 400,000. By the 20th they have won 24 deals worth AED 260,000, 65% of target. The remaining target is AED 140,000. The pipeline holds AED 500,000 of open deals at an average probability of 30%, so AED 150,000 weighted. Coverage is 150,000 / 140,000, about 1.07.</p>\n<table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody>\n<tr><td><b>Monthly target</b></td><td>AED 400,000</td></tr>\n<tr><td><b>Actual by the 20th</b></td><td>AED 260,000, 65%</td></tr>\n<tr><td><b>Remaining target</b></td><td>AED 140,000</td></tr>\n<tr><td><b>Probability-weighted pipeline</b></td><td>AED 150,000</td></tr>\n<tr><td><b>Coverage</b></td><td>about 1.07</td></tr>\n<tr><td><b>Leads this month</b></td><td>200</td></tr>\n<tr><td><b>Conversion</b></td><td>24 / 200 = 12%</td></tr>\n<tr><td><b>Average deal size</b></td><td>about AED 10,833</td></tr>\n</tbody></table>\n<p>Coverage just above one means the target is met only if almost everything in progress closes. The manager should review the large deals and add new ones to the pipeline now, not on the 30th. The figures are illustrative.</p>\n<h2>How many KPIs per rep</h2>\n<p>Three or four per person: target attainment, response time, deals with no next step and one metric for the month's focus. A rep cannot keep more in mind, and KPIs turn into reporting for its own sake. How to split the target by month and person is covered in the guide <a href=\"/journal/quarterly-sales-plan-crm\">on the quarterly sales plan</a>.</p>\n<h2>Common mistakes</h2>\n<ul>\n<li>Calculating KPIs from a spreadsheet the reps fill in themselves.</li>\n<li>Paying only for revenue and missing that the pipeline is emptying.</li>\n<li>Mixing deals in different currencies in one report.</li>\n<li>Changing the set of metrics every month.</li>\n</ul>\n<p>What an owner should check weekly is in the guide <a href=\"/journal/owner-dashboard-weekly-metrics\">on the owner dashboard</a>, and how to choose reporting software is in the guide <a href=\"/journal/sales-analytics-software\">on sales analytics software</a>.</p>\n<h2>When you do not need a complex KPI system</h2>\n<p>With one or two salespeople, the target, revenue and a list of deals with no next step are enough. More complex metrics come in when there are more than three reps and the manager cannot see every deal personally.</p>",
+  "mid": [
+   "We will build your team KPIs from the CRM",
+   "We check what data your portal already holds and show a report on the eight metrics",
+   "Order a review"
+  ],
+  "faq": [
+   [
+    "Which KPIs does a sales team need?",
+    "Target attainment, lead-to-deal conversion, first response time, average deal size, cycle length, pipeline coverage, deals with no next step and repeat business share."
+   ],
+   [
+    "How do we calculate pipeline coverage?",
+    "Add up open deal values multiplied by probability and divide by the remaining target. A value around one means there is almost no buffer."
+   ],
+   [
+    "How many KPIs should one rep have?",
+    "Three or four: target attainment, response time, deals with no next step and one metric for the month's focus."
+   ],
+   [
+    "How do we handle deals in dollars?",
+    "Convert them to AED under one rule for the whole report. Otherwise revenue and the rep ranking are not comparable."
+   ],
+   [
+    "Where does KPI data come from?",
+    "From the CRM: deals, leads, activities and chats in the records. If WhatsApp is not connected to the CRM, response time cannot be measured."
+   ]
+  ],
+  "cta": [
+   "We will show your team KPIs on one screen",
+   "Tell us how many reps you have and which CRM you use. We will propose a set of metrics and a report in AED"
+  ],
+  "related": [
+   [
+    "/journal/owner-dashboard-weekly-metrics",
+    "Owner dashboard: what to check every week"
+   ],
+   [
+    "/journal/quarterly-sales-plan-crm",
+    "Quarterly sales plan in the CRM"
+   ],
+   [
+    "/journal/sales-analytics-software",
+    "Sales analytics software"
+   ]
+  ]
+ }
+}

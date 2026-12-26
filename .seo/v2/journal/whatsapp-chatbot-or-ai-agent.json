@@ -1,0 +1,114 @@
+{
+ "slug": "whatsapp-chatbot-or-ai-agent",
+ "date": "2026-12-26",
+ "rubric_ru": "Мессенджеры",
+ "rubric_en": "Messaging",
+ "ru": {
+  "title": "Чат-бот или ИИ-агент в WhatsApp: что выбрать | MakeBiz",
+  "desc": "Чат-бот на кнопках или ИИ-агент в WhatsApp: сравнение по задачам, цены в AED, условный расчёт окупаемости, когда хватит бота и как работает гибрид.",
+  "h1": "Чат-бот на кнопках или ИИ-агент в WhatsApp: как выбрать по задачам",
+  "crumb": "Чат-бот или ИИ-агент в WhatsApp",
+  "lead": "Когда компания решает автоматизировать WhatsApp, выбор обычно звучит как «бот или ИИ». На деле это вопрос о задачах: какие вопросы клиенты задают и сколько времени менеджеры тратят на ответы. Ниже сравнение по задачам, цены в AED и простой расчёт, который покажет, нужен ли агент.",
+  "answer": "Чат-бот на кнопках подходит, когда вопросы повторяются и укладываются в меню: часы, адрес, прайс, запись по слотам. ИИ-агент нужен, когда клиенты пишут своими словами и ждут ответа по продукту или статуса в CRM. Бот настраивается по 200 AED в час, агент от 5 000 AED разово, часто лучший вариант это гибрид.",
+  "body": "<h2>В чём разница</h2>\n<p>Чат-бот на кнопках идёт по сценарию: меню, варианты ответа, заранее написанные тексты. Он предсказуем и дёшев, но не понимает вопрос, которого нет в меню. ИИ-агент понимает свободный текст, отвечает по вашей базе знаний и может действовать: найти сделку, создать заявку, посмотреть статус в CRM. Он гибче, но его нужно проверять и ограничивать правилами.</p>\n<table><thead><tr><th>Задача</th><th>Чат-бот на кнопках</th><th>ИИ-агент</th></tr></thead><tbody>\n<tr><td><b>Часы работы, адрес, прайс</b></td><td>Справится, и дешевле</td><td>Избыточно</td></tr>\n<tr><td><b>Запись на услугу</b></td><td>Справится, если слотов немного</td><td>Удобнее, когда клиент пишет «в четверг после шести»</td></tr>\n<tr><td><b>Квалификация заявки</b></td><td>Анкета по шагам, часть людей бросает её</td><td>Вопросы по ходу разговора, ответы сразу в поля CRM</td></tr>\n<tr><td><b>Вопросы о продукте своими словами</b></td><td>Не поймёт и вернёт в меню</td><td>Ответит по базе знаний</td></tr>\n<tr><td><b>Статус заказа или оплаты</b></td><td>Нужна интеграция, ответ по шаблону</td><td>Нужна интеграция, ответ своими словами</td></tr>\n<tr><td><b>Жалоба</b></td><td>Передаёт человеку</td><td>Тоже передаёт человеку, но с кратким итогом</td></tr>\n</tbody></table>\n<p>Обоим нужен WhatsApp Business API: на WhatsApp Web ни бот, ни агент надёжно не работают. Разница разобрана в гайде <a href=\"/journal/whatsapp-business-api-vs-whatsapp-web\">про API и WhatsApp Web</a>.</p>\n<h2>Сколько стоит в AED</h2>\n<table><thead><tr><th>Вариант</th><th>Разово</th><th>Ежемесячно</th></tr></thead><tbody>\n<tr><td><b>Подключение WhatsApp к Битрикс24</b></td><td>500 AED</td><td>Подписка провайдера отдельно</td></tr>\n<tr><td><b>Чат-бот на кнопках</b></td><td>Настройка по часам, 200 AED в час</td><td>Правки по пакету поддержки, от 1 250 AED за 5 часов</td></tr>\n<tr><td><b>ИИ-агент, пакет Старт</b></td><td>5 000 AED</td><td>10% от стоимости внедрения, 500 AED</td></tr>\n<tr><td><b>Команда агентов, пакет Бизнес</b></td><td>10 000 AED</td><td>10%, 1 000 AED</td></tr>\n</tbody></table>\n<p>Цены MakeBiz Technologies со страницы <a href=\"/ceny\">цен</a>, без лицензий и VAT. Сообщения WhatsApp оплачиваются провайдеру по его тарифам. Подробнее о бюджете агента в гайде <a href=\"/journal/ai-agents-for-business-cost\">о стоимости ИИ-агентов</a>.</p>\n<!--cta-->\n<h2>Условный пример: где агент окупается</h2>\n<p>Условная компания получает 1 200 обращений в WhatsApp в месяц. 400 из них про часы, адрес и прайс: их закроет и бот на кнопках. Ещё 500 это вопросы своими словами, на каждый менеджер тратит в среднем 4 минуты, всего 2 000 минут, около 33 часов в месяц. Оставшиеся 300 обращений требуют человека в любом случае.</p>\n<p>Если агент закрывает половину вопросов своими словами, это 250 обращений и 1 000 минут, около 17 часов работы менеджера в месяц. Обслуживание агента 500 AED в месяц. Решение простое: если час менеджера с налогами и накладными стоит больше 30 AED, агент окупает обслуживание уже на этой задаче. Цифры условные, посчитайте свои по выгрузке переписки за месяц.</p>\n<h2>Когда хватит чат-бота</h2>\n<ul>\n<li>Девять из десяти вопросов повторяются слово в слово.</li>\n<li>Нужна запись по фиксированным слотам без исключений.</li>\n<li>Бюджета на проверку ответов агента пока нет.</li>\n<li>Обращений мало, и менеджер успевает отвечать в течение 15 минут.</li>\n</ul>\n<h2>Гибрид: меню плюс агент</h2>\n<p>Часто лучший вариант это сочетание. Первые шаги идут кнопками: язык, тема, филиал. Свободный вопрос уходит агенту, сложный случай человеку. Так клиент не застревает в меню, а агент отвечает только в своей области.</p>\n<h2>Как проверить агента до запуска</h2>\n<ol>\n<li>Соберите 50 реальных вопросов из переписки за прошлый месяц.</li>\n<li>Прогоните их через агента и отметьте ответы: верно, неполно, неверно.</li>\n<li>Неверные ответы разберите: чего не хватает в базе знаний.</li>\n<li>Запускайте, когда неверных ответов нет, а неполные агент передаёт человеку.</li>\n</ol>\n<p>Meta отдельно регулирует поставщиков ИИ общего назначения в WhatsApp Business. Агент, который поддерживает ваших клиентов по вашему продукту, это другой случай, но условия стоит проверить при запуске.</p>\n<h2>Когда ИИ-агент не нужен</h2>\n<p>Если обращений меньше сотни в месяц, вопросы однотипные, а ответить быстро успевает человек, агент не окупится. Начните с быстрых ответов и шаблонов в открытой линии, а к агенту вернитесь, когда поток вырастет.</p>",
+  "mid": [
+   "Подскажем, что нужно именно вам",
+   "Посмотрим переписку за месяц и покажем, какие вопросы закроет бот, а какие агент",
+   "Разобрать переписку"
+  ],
+  "faq": [
+   [
+    "Чем чат-бот отличается от ИИ-агента в WhatsApp?",
+    "Бот идёт по заранее написанному сценарию с кнопками. Агент понимает свободный текст, отвечает по базе знаний и может действовать в CRM: создать заявку или найти статус заказа."
+   ],
+   [
+    "Что дешевле?",
+    "Бот на кнопках настраивается по часам, по 200 AED в час. ИИ-агент от 5 000 AED разово плюс обслуживание 10% от стоимости внедрения в месяц."
+   ],
+   [
+    "Можно ли совместить бота и агента?",
+    "Да. Кнопки ведут первые шаги, свободные вопросы уходят агенту, сложные случаи человеку. Это частый и удобный вариант."
+   ],
+   [
+    "Нужен ли WhatsApp Business API?",
+    "Да, и для бота, и для агента. Подключение WhatsApp к Битрикс24 стоит 500 AED, подписка провайдера оплачивается отдельно."
+   ],
+   [
+    "Как понять, что агент отвечает правильно?",
+    "Прогоните через него 50 реальных вопросов из прошлой переписки и проверьте каждый ответ. Запускайте, когда неверных ответов нет."
+   ]
+  ],
+  "cta": [
+   "Выберем схему для вашего WhatsApp",
+   "Напишите, сколько обращений в месяц и о чём спрашивают клиенты. Предложим бот, агента или гибрид с ценой в AED"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-business-api-vs-whatsapp-web",
+    "WhatsApp Business API или WhatsApp Web в CRM"
+   ],
+   [
+    "/journal/ai-agents-for-business-cost",
+    "ИИ-агенты для бизнеса: что входит и сколько стоит"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Скорость ответа на заявку в WhatsApp"
+   ]
+  ]
+ },
+ "en": {
+  "title": "WhatsApp chatbot or AI agent: which to choose | MakeBiz",
+  "desc": "A button chatbot or an AI agent on WhatsApp: a task-by-task comparison, prices in AED, illustrative payback maths, when a bot is enough and how a hybrid works.",
+  "h1": "Button chatbot or AI agent on WhatsApp: how to choose by task",
+  "crumb": "WhatsApp chatbot or AI agent",
+  "lead": "When a company decides to automate WhatsApp, the choice usually sounds like \"bot or AI\". In practice it is about tasks: what customers ask and how much time reps spend answering. Below is a task-by-task comparison, prices in AED and a simple calculation that shows whether you need an agent.",
+  "answer": "A button chatbot fits when questions repeat and fit a menu: hours, address, prices, booking into slots. An AI agent is needed when customers write in their own words and expect product answers or a CRM status. A bot is set up at AED 200 an hour, an agent from AED 5,000 one-off, and a hybrid is often best.",
+  "body": "<h2>What the difference is</h2>\n<p>A button chatbot follows a script: a menu, answer options, prewritten texts. It is predictable and cheap, but it does not understand a question that is not on the menu. An AI agent understands free text, answers from your knowledge base and can act: find a deal, create a lead, check a status in the CRM. It is more flexible, but it needs testing and rules.</p>\n<table><thead><tr><th>Task</th><th>Button chatbot</th><th>AI agent</th></tr></thead><tbody>\n<tr><td><b>Opening hours, address, price list</b></td><td>Handles it, more cheaply</td><td>Overkill</td></tr>\n<tr><td><b>Booking a service</b></td><td>Handles it if there are few slots</td><td>Easier when the customer writes \"Thursday after six\"</td></tr>\n<tr><td><b>Lead qualification</b></td><td>A step-by-step form, some people drop off</td><td>Questions during the chat, answers go straight to CRM fields</td></tr>\n<tr><td><b>Product questions in own words</b></td><td>Will not understand and returns to the menu</td><td>Answers from the knowledge base</td></tr>\n<tr><td><b>Order or payment status</b></td><td>Needs an integration, template reply</td><td>Needs an integration, natural reply</td></tr>\n<tr><td><b>Complaint</b></td><td>Hands over to a person</td><td>Also hands over, with a short summary</td></tr>\n</tbody></table>\n<p>Both need the WhatsApp Business API: neither works reliably on WhatsApp Web. The difference is covered in the guide <a href=\"/journal/whatsapp-business-api-vs-whatsapp-web\">on the API and WhatsApp Web</a>.</p>\n<h2>What it costs in AED</h2>\n<table><thead><tr><th>Option</th><th>One-off</th><th>Monthly</th></tr></thead><tbody>\n<tr><td><b>Connecting WhatsApp to Bitrix24</b></td><td>AED 500</td><td>Provider subscription separate</td></tr>\n<tr><td><b>Button chatbot</b></td><td>Setup by the hour, AED 200 an hour</td><td>Changes under a support package, from AED 1,250 for 5 hours</td></tr>\n<tr><td><b>AI agent, Start package</b></td><td>AED 5,000</td><td>10% of implementation, AED 500</td></tr>\n<tr><td><b>Team of agents, Business package</b></td><td>AED 10,000</td><td>10%, AED 1,000</td></tr>\n</tbody></table>\n<p>MakeBiz Technologies prices from the <a href=\"/ceny\">pricing</a> page, excluding licences and VAT. WhatsApp messages are paid to the provider at its rates. More on the agent budget in the guide <a href=\"/journal/ai-agents-for-business-cost\">on AI agent costs</a>.</p>\n<!--cta-->\n<h2>Illustrative example: where an agent pays off</h2>\n<p>An illustrative company receives 1,200 WhatsApp enquiries a month. 400 are about hours, address and prices: a button bot handles those. Another 500 are questions in the customer's own words, each taking a rep 4 minutes on average, 2,000 minutes in total, about 33 hours a month. The remaining 300 need a person anyway.</p>\n<p>If the agent resolves half of the free-text questions, that is 250 enquiries and 1,000 minutes, about 17 hours of rep time a month. Agent maintenance is AED 500 a month. So if an hour of rep time with overheads costs more than AED 30, the agent covers its maintenance on this task alone. The figures are illustrative: run your own from a month of chat history.</p>\n<h2>When a chatbot is enough</h2>\n<ul>\n<li>Nine out of ten questions repeat word for word.</li>\n<li>You need booking into fixed slots with no exceptions.</li>\n<li>There is no budget yet to test the agent's answers.</li>\n<li>Volume is low and a rep can reply within 15 minutes.</li>\n</ul>\n<h2>Hybrid: menu plus agent</h2>\n<p>Often the best option is a mix. The first steps are buttons: language, topic, branch. A free-text question goes to the agent, a complex case to a person. The customer does not get stuck in a menu, and the agent only answers within its scope.</p>\n<h2>How to test the agent before launch</h2>\n<ol>\n<li>Collect 50 real questions from last month's chats.</li>\n<li>Run them through the agent and mark the answers: correct, incomplete, wrong.</li>\n<li>Review the wrong ones: what is missing from the knowledge base.</li>\n<li>Launch when there are no wrong answers and the agent hands incomplete ones to a person.</li>\n</ol>\n<p>Meta separately regulates general-purpose AI providers on WhatsApp Business. An agent that supports your customers on your product is a different case, but check the terms at launch.</p>\n<h2>When you do not need an AI agent</h2>\n<p>If you get fewer than a hundred enquiries a month, the questions are similar and a person can reply quickly, an agent will not pay off. Start with quick replies and templates in the open channel, and come back to an agent when volume grows.</p>",
+  "mid": [
+   "We will tell you what you actually need",
+   "We review a month of chats and show which questions a bot handles and which need an agent",
+   "Review our chats"
+  ],
+  "faq": [
+   [
+    "How is a chatbot different from an AI agent on WhatsApp?",
+    "A bot follows a prewritten script with buttons. An agent understands free text, answers from a knowledge base and can act in the CRM: create a lead or find an order status."
+   ],
+   [
+    "Which is cheaper?",
+    "A button bot is set up by the hour at AED 200 an hour. An AI agent costs from AED 5,000 one-off plus maintenance at 10% of the implementation cost a month."
+   ],
+   [
+    "Can a bot and an agent work together?",
+    "Yes. Buttons handle the first steps, free-text questions go to the agent and complex cases to a person. It is a common and practical setup."
+   ],
+   [
+    "Do we need the WhatsApp Business API?",
+    "Yes, for both. Connecting WhatsApp to Bitrix24 costs AED 500, the provider subscription is paid separately."
+   ],
+   [
+    "How do we know the agent answers correctly?",
+    "Run 50 real questions from past chats through it and check every answer. Launch when there are no wrong answers."
+   ]
+  ],
+  "cta": [
+   "We will choose the setup for your WhatsApp",
+   "Tell us how many enquiries you get a month and what customers ask. We will propose a bot, an agent or a hybrid priced in AED"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-business-api-vs-whatsapp-web",
+    "WhatsApp Business API or WhatsApp Web in the CRM"
+   ],
+   [
+    "/journal/ai-agents-for-business-cost",
+    "AI agents for business: what is included and what it costs"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Lead response speed in WhatsApp"
+   ]
+  ]
+ }
+}

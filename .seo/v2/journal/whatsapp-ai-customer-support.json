@@ -1,0 +1,114 @@
+{
+ "slug": "whatsapp-ai-customer-support",
+ "date": "2026-12-26",
+ "rubric_ru": "Мессенджеры",
+ "rubric_en": "Messaging",
+ "ru": {
+  "title": "ИИ-агент поддержки клиентов в WhatsApp: запуск | MakeBiz",
+  "desc": "ИИ-агент поддержки в WhatsApp: что отдать агенту, когда передавать человеку по правилам WhatsApp, 24-часовое окно, метрики и запуск за четыре недели.",
+  "h1": "ИИ-агент поддержки клиентов в WhatsApp: что отдать агенту и когда звать человека",
+  "crumb": "ИИ-агент поддержки в WhatsApp",
+  "lead": "Поддержка в WhatsApp быстро превращается в поток одинаковых вопросов: где заказ, когда доставка, где документ. ИИ-агент может отвечать на них сам, но только если заранее решено, что он делает, когда зовёт человека и как это проверить. Ниже разбор по шагам.",
+  "answer": "ИИ-агенту поддержки в WhatsApp отдают вопросы, ответ на которые есть в CRM или базе знаний: статусы, инструкции, условия. Деньги, жалобы и исключения остаются людям. По правилам WhatsApp у клиента должен быть быстрый путь к человеку, а ответ без шаблона возможен только в 24-часовом окне.",
+  "body": "<h2>Что отдать агенту, а что оставить людям</h2>\n<table><thead><tr><th>Тип обращения</th><th>Кто ведёт</th><th>Почему</th></tr></thead><tbody>\n<tr><td><b>Статус заказа, доставки, оплаты</b></td><td>Агент</td><td>Ответ есть в CRM, нужна только интеграция</td></tr>\n<tr><td><b>Как пользоваться, где документы</b></td><td>Агент</td><td>Ответ есть в базе знаний</td></tr>\n<tr><td><b>Перенос визита, изменение заказа</b></td><td>Агент собирает данные, подтверждает человек</td><td>Меняются обязательства компании</td></tr>\n<tr><td><b>Возврат денег, скидка, исключение</b></td><td>Человек</td><td>Решение про деньги</td></tr>\n<tr><td><b>Жалоба</b></td><td>Человек сразу</td><td>Клиенту важно, что его услышал человек</td></tr>\n</tbody></table>\n<p>Начинайте с двух-трёх типов обращений, где ответ точно есть в системе. Остальное агент передаёт людям, а список его задач расширяется по мере проверки.</p>\n<h2>Правила передачи человеку</h2>\n<p>По правилам WhatsApp Business на декабрь 2026 автоматизация в 24-часовом окне обслуживания разрешена, но у клиента должны быть быстрые, понятные и прямые пути к человеку. Правила называют такие пути: передача человеку в чате, телефон, email, поддержка на сайте, визит в офис или магазин, форма обращения.</p>\n<p>На практике агенту нужен список поводов для передачи:</p>\n<ol>\n<li>Клиент просит человека любыми словами.</li>\n<li>Агент дважды не нашёл ответа в базе знаний.</li>\n<li>В сообщении жалоба или раздражение.</li>\n<li>Вопрос касается денег: возврат, скидка, спор по счёту.</li>\n<li>Клиент из списка ключевых.</li>\n</ol>\n<p>В рабочее время передача идёт в чате, человек видит переписку и краткий итог. Вне рабочего времени агент честно говорит, когда ответит сотрудник, и даёт телефон или форму для срочных случаев.</p>\n<h2>24-часовое окно и ответ человека</h2>\n<p>Ответить без шаблона можно только в окне обслуживания, которое открывается и обновляется с каждым сообщением клиента. Если человек ответит через сутки после последнего сообщения клиента, понадобится одобренный шаблон. Поэтому норматив ответа сотрудника после передачи должен быть короче суток, а для вечерних передач нужен шаблон «мы вернулись к вашему вопросу».</p>\n<!--cta-->\n<h2>База ответов</h2>\n<ul>\n<li>Частые вопросы с проверенными ответами, по одному на страницу.</li>\n<li>Условия: доставка, гарантия, возврат, сроки, на английском и других языках ваших клиентов.</li>\n<li>Что агент не обещает никогда: скидки, сроки вне регламента, исключения.</li>\n<li>Доступ к статусам в CRM только на чтение.</li>\n</ul>\n<p>Как устроен сервис после продажи в CRM, разобрано в гайде <a href=\"/journal/bitrix24-after-sales-service\">о сервисе в Битрикс24</a>.</p>\n<h2>Метрики и условный пример</h2>\n<table><thead><tr><th>Метрика</th><th>Как считать</th><th>Зачем</th></tr></thead><tbody>\n<tr><td><b>Доля решённых без человека</b></td><td>Закрытые агентом / все обращения</td><td>Сколько работы агент снимает</td></tr>\n<tr><td><b>Время до человека</b></td><td>От запроса на передачу до первого ответа сотрудника</td><td>Не теряется ли клиент на передаче</td></tr>\n<tr><td><b>Повторные обращения</b></td><td>Клиент вернулся с тем же вопросом за 3 дня</td><td>Решает ли агент вопрос на деле</td></tr>\n<tr><td><b>Причины передачи</b></td><td>Топ поводов за неделю</td><td>Что добавить в базу знаний</td></tr>\n</tbody></table>\n<p>Условно: за месяц 2 000 обращений, агент закрыл без человека 900, это 45%. Цель 60%, то есть 1 200 обращений, на 300 больше. Если в топе причин передачи 200 вопросов о сроках доставки, ответ на них в базе знаний закроет две трети разрыва. Цифры условные.</p>\n<h2>Запуск за четыре недели</h2>\n<ol>\n<li>Неделя 1: выгрузка переписки, типы обращений, поводы передачи.</li>\n<li>Неделя 2: база ответов, доступ к CRM, проверка на 50 реальных вопросах.</li>\n<li>Неделя 3: запуск на части потока, например в рабочее время.</li>\n<li>Неделя 4: разбор причин передачи, расширение на весь поток.</li>\n</ol>\n<p>Meta отдельно регулирует поставщиков ИИ общего назначения в WhatsApp Business. Агент поддержки ваших клиентов это другой случай, но условия стоит проверить при запуске. Если вы ещё выбираете между ботом и агентом, начните с гайда <a href=\"/journal/whatsapp-chatbot-or-ai-agent\">про чат-бот или ИИ-агента</a>.</p>\n<h2>Когда агент поддержки не нужен</h2>\n<p>Если обращений немного и почти каждое требует решения человека, агент будет только передавать чаты. Сначала наведите порядок в открытой линии: очередь, норматив ответа, шаблоны. Агент имеет смысл, когда заметная часть вопросов повторяется.</p>",
+  "mid": [
+   "Запустим агента поддержки без риска",
+   "Разберём вашу переписку, выберем первые типы обращений и правила передачи человеку",
+   "Обсудить запуск"
+  ],
+  "faq": [
+   [
+    "Какие вопросы можно отдать ИИ-агенту поддержки?",
+    "Те, ответ на которые есть в системе: статус заказа и оплаты, инструкции, условия доставки и гарантии. Решения про деньги и жалобы остаются людям."
+   ],
+   [
+    "Обязательно ли давать клиенту связь с человеком?",
+    "Да. По правилам WhatsApp Business при автоматизации нужны быстрые и понятные пути к человеку: передача в чате, телефон, email, форма или визит."
+   ],
+   [
+    "Что такое 24-часовое окно?",
+    "Время, когда можно отвечать клиенту без шаблона. Оно открывается и обновляется с каждым его сообщением. После окна писать можно только одобренным шаблоном."
+   ],
+   [
+    "Как понять, что агент работает хорошо?",
+    "Смотрите долю обращений, решённых без человека, время до ответа сотрудника после передачи и повторные обращения с тем же вопросом."
+   ],
+   [
+    "Сколько стоит агент поддержки?",
+    "Внедрение одного агента от 5 000 AED разово, обслуживание 10% от стоимости внедрения в месяц. Подключение WhatsApp 500 AED, подписка провайдера отдельно."
+   ]
+  ],
+  "cta": [
+   "Снимем с поддержки повторяющиеся вопросы",
+   "Напишите, сколько обращений в WhatsApp в месяц и какие вопросы самые частые. Покажем, что агент закроет сам"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-chatbot-or-ai-agent",
+    "Чат-бот или ИИ-агент в WhatsApp"
+   ],
+   [
+    "/journal/bitrix24-after-sales-service",
+    "Сервис после продажи в Битрикс24"
+   ],
+   [
+    "/journal/whatsapp-business-api-vs-whatsapp-web",
+    "WhatsApp Business API или WhatsApp Web в CRM"
+   ]
+  ]
+ },
+ "en": {
+  "title": "AI customer support agent on WhatsApp: how to launch | MakeBiz",
+  "desc": "An AI support agent on WhatsApp: what to hand it, when to pass to a person under WhatsApp rules, the 24-hour window, metrics and a four-week launch plan.",
+  "h1": "AI customer support agent on WhatsApp: what to hand it and when to call a person",
+  "crumb": "AI support agent on WhatsApp",
+  "lead": "Support on WhatsApp quickly turns into a stream of the same questions: where is my order, when is delivery, where is the document. An AI agent can answer them itself, but only if you decide in advance what it does, when it calls a person and how you check it. Here is a step-by-step breakdown.",
+  "answer": "An AI support agent on WhatsApp takes questions whose answers are in the CRM or the knowledge base: statuses, instructions, terms. Money, complaints and exceptions stay with people. Under WhatsApp rules the customer must have a quick path to a person, and a reply without a template is only possible within the 24-hour window.",
+  "body": "<h2>What to give the agent and what to keep for people</h2>\n<table><thead><tr><th>Enquiry type</th><th>Who handles it</th><th>Why</th></tr></thead><tbody>\n<tr><td><b>Order, delivery or payment status</b></td><td>Agent</td><td>The answer is in the CRM, it only needs an integration</td></tr>\n<tr><td><b>How to use it, where the documents are</b></td><td>Agent</td><td>The answer is in the knowledge base</td></tr>\n<tr><td><b>Rescheduling, changing an order</b></td><td>Agent collects details, a person confirms</td><td>The company's commitments change</td></tr>\n<tr><td><b>Refund, discount, exception</b></td><td>Person</td><td>A decision about money</td></tr>\n<tr><td><b>Complaint</b></td><td>Person, straight away</td><td>The customer needs to be heard by a person</td></tr>\n</tbody></table>\n<p>Start with two or three enquiry types where the answer is definitely in the system. The agent hands the rest to people, and its scope grows as it is tested.</p>\n<h2>Handover rules</h2>\n<p>Under the WhatsApp Business rules as of December 2026, automation is allowed within the 24-hour customer service window, but the customer must have prompt, clear and direct paths to a person. The rules list them: in-chat human handover, phone, email, web support, a visit to an office or store, and a support form.</p>\n<p>In practice the agent needs a list of handover triggers:</p>\n<ol>\n<li>The customer asks for a person in any words.</li>\n<li>The agent has twice failed to find an answer in the knowledge base.</li>\n<li>The message contains a complaint or frustration.</li>\n<li>The question is about money: a refund, a discount, an invoice dispute.</li>\n<li>The customer is on the key accounts list.</li>\n</ol>\n<p>During working hours the handover happens in chat, and the person sees the conversation and a short summary. Outside hours the agent says honestly when a member of staff will reply and gives a phone number or form for urgent cases.</p>\n<h2>The 24-hour window and the human reply</h2>\n<p>You can reply without a template only within the customer service window, which opens and resets with each customer message. If a person replies more than a day after the customer's last message, an approved template is needed. So the staff response target after handover should be under a day, and evening handovers need a \"we are back on your question\" template.</p>\n<!--cta-->\n<h2>Knowledge base</h2>\n<ul>\n<li>Common questions with checked answers, one per page.</li>\n<li>Terms: delivery, warranty, returns, timelines, in English and your customers' other languages.</li>\n<li>What the agent never promises: discounts, timelines outside policy, exceptions.</li>\n<li>Read-only access to statuses in the CRM.</li>\n</ul>\n<p>How after-sales service works in the CRM is covered in the guide <a href=\"/journal/bitrix24-after-sales-service\">on service in Bitrix24</a>.</p>\n<h2>Metrics and an illustrative example</h2>\n<table><thead><tr><th>Metric</th><th>How to calculate</th><th>Why</th></tr></thead><tbody>\n<tr><td><b>Share resolved without a person</b></td><td>Closed by the agent / all enquiries</td><td>How much work the agent takes off</td></tr>\n<tr><td><b>Time to a person</b></td><td>From the handover request to the first staff reply</td><td>Whether customers get lost at handover</td></tr>\n<tr><td><b>Repeat enquiries</b></td><td>The customer came back with the same question within 3 days</td><td>Whether the agent actually solves the issue</td></tr>\n<tr><td><b>Handover reasons</b></td><td>Top triggers for the week</td><td>What to add to the knowledge base</td></tr>\n</tbody></table>\n<p>Illustratively: 2,000 enquiries a month, of which the agent closed 900 without a person, 45%. The target is 60%, or 1,200 enquiries, 300 more. If 200 questions about delivery times top the handover reasons, adding that answer to the knowledge base closes two thirds of the gap. The figures are illustrative.</p>\n<h2>Launch in four weeks</h2>\n<ol>\n<li>Week 1: chat export, enquiry types, handover triggers.</li>\n<li>Week 2: knowledge base, CRM access, a test on 50 real questions.</li>\n<li>Week 3: launch on part of the flow, for example during working hours.</li>\n<li>Week 4: review handover reasons, extend to the whole flow.</li>\n</ol>\n<p>Meta separately regulates general-purpose AI providers on WhatsApp Business. An agent that supports your own customers is a different case, but check the terms at launch. If you are still choosing between a bot and an agent, start with the guide <a href=\"/journal/whatsapp-chatbot-or-ai-agent\">on a chatbot or an AI agent</a>.</p>\n<h2>When you do not need a support agent</h2>\n<p>If enquiries are few and almost every one needs a human decision, the agent will only pass chats along. First put the open channel in order: queue, response target, templates. An agent makes sense when a noticeable share of questions repeats.</p>",
+  "mid": [
+   "We will launch a support agent without risk",
+   "We review your chats, choose the first enquiry types and the handover rules",
+   "Discuss the launch"
+  ],
+  "faq": [
+   [
+    "Which questions can an AI support agent handle?",
+    "Those whose answers are in the system: order and payment status, instructions, delivery and warranty terms. Decisions about money and complaints stay with people."
+   ],
+   [
+    "Must customers be able to reach a person?",
+    "Yes. Under the WhatsApp Business rules, automation requires prompt and clear paths to a person: in-chat handover, phone, email, a form or a visit."
+   ],
+   [
+    "What is the 24-hour window?",
+    "The time when you can reply to a customer without a template. It opens and resets with each of their messages. After it, only an approved template can be sent."
+   ],
+   [
+    "How do we know the agent is doing well?",
+    "Track the share of enquiries resolved without a person, the time to a staff reply after handover and repeat enquiries with the same question."
+   ],
+   [
+    "How much does a support agent cost?",
+    "Implementing one agent costs from AED 5,000 one-off, with maintenance at 10% of the implementation cost a month. Connecting WhatsApp is AED 500, the provider subscription is separate."
+   ]
+  ],
+  "cta": [
+   "We will take repeat questions off your support team",
+   "Tell us how many WhatsApp enquiries you get a month and which questions are most common. We will show what the agent can close on its own"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-chatbot-or-ai-agent",
+    "WhatsApp chatbot or AI agent"
+   ],
+   [
+    "/journal/bitrix24-after-sales-service",
+    "After-sales service in Bitrix24"
+   ],
+   [
+    "/journal/whatsapp-business-api-vs-whatsapp-web",
+    "WhatsApp Business API or WhatsApp Web in the CRM"
+   ]
+  ]
+ }
+}

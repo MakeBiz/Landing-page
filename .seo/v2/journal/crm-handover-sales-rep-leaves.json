@@ -1,0 +1,114 @@
+{
+ "slug": "crm-handover-sales-rep-leaves",
+ "date": "2026-12-26",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Менеджер уходит: как передать клиентов в CRM | MakeBiz",
+  "desc": "Как передать клиентов, когда менеджер уходит: план на две недели, записка по сделке, что сделать в Битрикс24, номер WhatsApp компании и условный пример.",
+  "h1": "Передача клиентов в CRM, когда менеджер уходит: план на две недели и шаги в Битрикс24",
+  "crumb": "Передача клиентов при уходе менеджера",
+  "lead": "Когда менеджер уходит, компания теряет не человека, а то, что знал только он: договорённости, переписку, следующие шаги. Две недели отработки хватает, чтобы сохранить почти всё, если начать в первый день, а не в последний. Ниже план по дням и шаги в Битрикс24.",
+  "answer": "Когда менеджер уходит, в первый день составьте список его сделок и преемников, за неделю соберите записки по крупным сделкам и перенесите переписку в CRM, затем познакомьте клиентов с новым менеджером. В Битрикс24 ответственного меняют в списке записей до увольнения пользователя, дела и задачи отдельно.",
+  "body": "<h2>Что теряется, когда менеджер уходит</h2>\n<table><thead><tr><th>Что</th><th>Где обычно лежит</th><th>Как сохранить</th></tr></thead><tbody>\n<tr><td><b>Договорённости с клиентом</b></td><td>В голове и в личной переписке</td><td>Записка по каждой крупной сделке</td></tr>\n<tr><td><b>Переписка в WhatsApp</b></td><td>На личном телефоне менеджера</td><td>Корпоративный номер, подключённый к CRM</td></tr>\n<tr><td><b>Следующие шаги</b></td><td>В блокноте или календаре</td><td>Дела в карточке сделки со сроком</td></tr>\n<tr><td><b>Контакты у клиента</b></td><td>В записной книжке телефона</td><td>Контакты и роли в карточке компании</td></tr>\n<tr><td><b>Обещания по цене</b></td><td>В устном разговоре</td><td>Поле или комментарий в сделке</td></tr>\n</tbody></table>\n<p>Почти всё из этого списка можно спасти за две недели отработки. Если ждать последнего дня, спасётся только то, что уже было в CRM.</p>\n<h2>План передачи по дням</h2>\n<table><thead><tr><th>Когда</th><th>Что сделать</th></tr></thead><tbody>\n<tr><td><b>День 1</b></td><td>Список открытых сделок, дел и задач менеджера, выбор преемника для каждой группы клиентов</td></tr>\n<tr><td><b>Дни 2-5</b></td><td>Записки по крупным сделкам, перенос переписки и контактов в карточки</td></tr>\n<tr><td><b>Дни 5-10</b></td><td>Знакомство клиентов с новым менеджером: письмо или сообщение, совместный звонок по ключевым</td></tr>\n<tr><td><b>Последний день</b></td><td>Смена ответственного в CRM, закрытие доступов, увольнение пользователя в портале</td></tr>\n<tr><td><b>Через две недели</b></td><td>Проверка: нет ли сделок без дела и клиентов без ответа</td></tr>\n</tbody></table>\n<h2>Записка по сделке</h2>\n<ul>\n<li>Стадия и следующий шаг с датой.</li>\n<li>Кто принимает решение у клиента и кто влияет.</li>\n<li>Что обещано: цена, скидка, сроки, условия оплаты.</li>\n<li>Риски: конкурент, затянутое согласование, недовольство.</li>\n<li>Каналы: кому писать в WhatsApp, кому звонить.</li>\n</ul>\n<!--cta-->\n<h2>Что сделать в Битрикс24</h2>\n<p>По справке Битрикс24 на декабрь 2026:</p>\n<ol>\n<li>Сделки, лиды, контакты и компании переназначаются в списке: фильтр по полю «Ответственный», выбор записей, действие «Сменить ответственного». Галочка «Для всех» захватит записи на других страницах.</li>\n<li>Если сотрудник уже уволен, в фильтре есть вкладка «Уволенные» с теми, за кем ещё остались записи CRM.</li>\n<li>Переназначать стоит и закрытые сделки: если клиент вернётся, звонки и уведомления придут новому менеджеру.</li>\n<li>Дела переназначаются отдельно, в разделе «Мои дела». Для дел и счетов уже уволенного сотрудника его нужно временно вернуть, сменить ответственного и снова уволить.</li>\n<li>Задачи уволенного сотрудника переназначает администратор портала.</li>\n<li>После увольнения сотрудник теряет доступ, а его задачи, переписка и файлы остаются в портале.</li>\n</ol>\n<p>Поэтому проще всё переназначить до увольнения пользователя. На будущее смену ответственного можно поручить роботу, например при переходе сделки на стадию. С чего начать с роботами, разобрано в гайде <a href=\"/journal/bitrix24-first-automation-rules\">о первых роботах Битрикс24</a>.</p>\n<h2>Номер WhatsApp должен принадлежать компании</h2>\n<p>Если менеджер переписывается с клиентами с личного номера, клиенты уходят вместе с его телефоном. Корпоративный номер, подключённый к CRM, держит переписку в карточке, и новый менеджер видит всю историю. Подключение WhatsApp к Битрикс24 стоит 500 AED, подписка провайдера отдельно, подробнее на странице <a href=\"/bitrix-messengers\">о мессенджерах</a>.</p>\n<h2>Условный пример: сколько времени займут записки</h2>\n<p>Условный менеджер ведёт 120 открытых сделок на 900 000 AED. Из них 25 крупных на 700 000 AED, это около 78% суммы. По крупным пишем подробную записку, по 15 минут: 375 минут. По остальным 95 хватит строки в комментарии, по 2 минуты: 190 минут. Всего 565 минут, около 9,4 часа, то есть примерно два рабочих дня из двух недель отработки. Цифры условные.</p>\n<h2>Частые ошибки</h2>\n<ul>\n<li>Ждать последнего дня и переназначать всё одной кнопкой без записок.</li>\n<li>Делить клиентов поровну, а не по опыту и нагрузке преемников.</li>\n<li>Не говорить клиенту о смене менеджера, пока он не напишет сам.</li>\n<li>Оставить дубли контактов, из-за которых часть клиентов остаётся за старым менеджером. Как их найти, в гайде <a href=\"/journal/crm-duplicate-contacts-merge\">о дублях в CRM</a>.</li>\n</ul>\n<h2>Когда сложная передача не нужна</h2>\n<p>Если менеджер работал меньше месяца или все его сделки и переписка и так в CRM, хватит смены ответственного и короткого разговора с преемником. Если в CRM почти ничего нет, это повод разобраться, почему, с этого начинается гайд <a href=\"/journal/why-sales-team-not-using-crm\">о том, почему менеджеры не работают в CRM</a>.</p>",
+  "mid": [
+   "Поможем передать клиентов без потерь",
+   "Проверим портал: что за уходящим менеджером, где нет дел и чья переписка вне CRM",
+   "Заказать проверку"
+  ],
+  "faq": [
+   [
+    "С чего начать, когда менеджер уходит?",
+    "В первый день составьте список его открытых сделок, дел и задач и выберите преемника для каждой группы клиентов. Записки и знакомство с клиентами идут следом."
+   ],
+   [
+    "Как в Битрикс24 передать сделки другому менеджеру?",
+    "В списке сделок отфильтруйте по ответственному, выберите записи и действие «Сменить ответственного». Галочка «Для всех» захватит все страницы."
+   ],
+   [
+    "Что делать, если сотрудника уже уволили в портале?",
+    "Сделки и контакты можно переназначить через вкладку «Уволенные» в фильтре. Для его дел и счетов сотрудника нужно временно вернуть, сменить ответственного и снова уволить."
+   ],
+   [
+    "Нужно ли переназначать закрытые сделки?",
+    "Да. Если клиент вернётся, звонки и уведомления придут новому менеджеру, а не уволенному сотруднику."
+   ],
+   [
+    "Как не потерять переписку в WhatsApp?",
+    "Работать с корпоративного номера, подключённого к CRM. Тогда переписка остаётся в карточке. Подключение WhatsApp к Битрикс24 стоит 500 AED."
+   ]
+  ],
+  "cta": [
+   "Передадим клиентов и настроим порядок",
+   "Напишите, сколько сделок у уходящего менеджера и когда его последний день. Поможем с переназначением и правилами на будущее"
+  ],
+  "related": [
+   [
+    "/journal/why-sales-team-not-using-crm",
+    "Почему менеджеры не работают в CRM"
+   ],
+   [
+    "/journal/crm-duplicate-contacts-merge",
+    "Дубли контактов в CRM: как найти и объединить"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "Первые 5 роботов Битрикс24 для отдела продаж"
+   ]
+  ]
+ },
+ "en": {
+  "title": "CRM handover when a sales rep leaves | MakeBiz",
+  "desc": "How to hand over customers when a sales rep leaves: a two-week plan, the deal note, what to do in Bitrix24, a company WhatsApp number and an example.",
+  "h1": "CRM handover when a sales rep leaves: a two-week plan and the steps in Bitrix24",
+  "crumb": "CRM handover when a rep leaves",
+  "lead": "When a sales rep leaves, the company does not just lose a person, it loses what only they knew: agreements, chats, next steps. A two-week notice period is enough to keep almost all of it, if you start on the first day rather than the last. Below is a day-by-day plan and the steps in Bitrix24.",
+  "answer": "When a rep leaves, on day one list their deals and successors, within a week collect notes on large deals and move chats into the CRM, then introduce customers to the new rep. In Bitrix24 the responsible person is changed from the record list before the user is dismissed, with activities and tasks handled separately.",
+  "body": "<h2>What is lost when a rep leaves</h2>\n<table><thead><tr><th>What</th><th>Where it usually lives</th><th>How to keep it</th></tr></thead><tbody>\n<tr><td><b>Agreements with the customer</b></td><td>In the rep's head and personal chats</td><td>A note on every large deal</td></tr>\n<tr><td><b>WhatsApp chats</b></td><td>On the rep's personal phone</td><td>A company number connected to the CRM</td></tr>\n<tr><td><b>Next steps</b></td><td>In a notebook or calendar</td><td>Activities in the deal with a due date</td></tr>\n<tr><td><b>Customer contacts</b></td><td>In the phone's address book</td><td>Contacts and roles in the company record</td></tr>\n<tr><td><b>Price promises</b></td><td>In a verbal conversation</td><td>A field or comment in the deal</td></tr>\n</tbody></table>\n<p>Almost everything on this list can be saved during a two-week notice period. If you wait until the last day, only what was already in the CRM survives.</p>\n<h2>Handover plan by day</h2>\n<table><thead><tr><th>When</th><th>What to do</th></tr></thead><tbody>\n<tr><td><b>Day 1</b></td><td>List the rep's open deals, activities and tasks, pick a successor for each customer group</td></tr>\n<tr><td><b>Days 2-5</b></td><td>Notes on large deals, chats and contacts moved into records</td></tr>\n<tr><td><b>Days 5-10</b></td><td>Introduce customers to the new rep: an email or message, a joint call for key accounts</td></tr>\n<tr><td><b>Last day</b></td><td>Change the responsible person in the CRM, close access, dismiss the user in the portal</td></tr>\n<tr><td><b>Two weeks later</b></td><td>Check: no deals without an activity, no customers without a reply</td></tr>\n</tbody></table>\n<h2>The deal note</h2>\n<ul>\n<li>Stage and next step with a date.</li>\n<li>Who decides on the customer side and who influences.</li>\n<li>What was promised: price, discount, timelines, payment terms.</li>\n<li>Risks: a competitor, slow approval, dissatisfaction.</li>\n<li>Channels: whom to message on WhatsApp, whom to call.</li>\n</ul>\n<!--cta-->\n<h2>What to do in Bitrix24</h2>\n<p>According to the Bitrix24 Helpdesk as of December 2026:</p>\n<ol>\n<li>Deals, leads, contacts and companies are reassigned from the list view: filter by Responsible person, select the records, choose Change responsible person. The For All option includes records on other pages.</li>\n<li>If the employee is already dismissed, the filter has a Dismissed persons tab showing those who still have CRM items.</li>\n<li>Reassign closed deals too: if the customer returns, calls and notifications go to the new rep.</li>\n<li>Activities are reassigned separately, under My activities. For activities and invoices of an already dismissed employee, you need to rehire them temporarily, change the responsible person and dismiss them again.</li>\n<li>Tasks of a dismissed employee are reassigned by a portal administrator.</li>\n<li>Once dismissed, the employee loses access, while their tasks, conversations and files stay in the portal.</li>\n</ol>\n<p>So it is simpler to reassign everything before dismissing the user. Going forward, an automation rule can change the responsible person, for example when a deal moves to a stage. Where to start with automation is covered in the guide <a href=\"/journal/bitrix24-first-automation-rules\">on the first Bitrix24 automation rules</a>.</p>\n<h2>The WhatsApp number must belong to the company</h2>\n<p>If a rep chats with customers from a personal number, the customers leave with the phone. A company number connected to the CRM keeps chats in the record, and the new rep sees the full history. Connecting WhatsApp to Bitrix24 costs AED 500, with the provider subscription separate, more on the <a href=\"/bitrix-messengers\">messengers</a> page.</p>\n<h2>Illustrative example: how long the notes take</h2>\n<p>An illustrative rep handles 120 open deals worth AED 900,000. Of these, 25 large deals are worth AED 700,000, about 78% of the total. Large deals get a detailed note at 15 minutes each: 375 minutes. For the other 95 a one-line comment is enough at 2 minutes each: 190 minutes. In total 565 minutes, about 9.4 hours, roughly two working days out of a two-week notice period. The figures are illustrative.</p>\n<h2>Common mistakes</h2>\n<ul>\n<li>Waiting for the last day and reassigning everything with one click, without notes.</li>\n<li>Splitting customers equally rather than by the successors' experience and workload.</li>\n<li>Not telling the customer about the change until they write in.</li>\n<li>Leaving duplicate contacts, so some customers stay with the old rep. How to find them is in the guide <a href=\"/journal/crm-duplicate-contacts-merge\">on CRM duplicates</a>.</li>\n</ul>\n<h2>When you do not need a complex handover</h2>\n<p>If the rep worked for less than a month, or all their deals and chats are already in the CRM, a change of responsible person and a short talk with the successor are enough. If there is almost nothing in the CRM, find out why first, starting with the guide <a href=\"/journal/why-sales-team-not-using-crm\">on why sales teams do not use the CRM</a>.</p>",
+  "mid": [
+   "We will help hand over customers without losses",
+   "We check the portal: what the leaving rep owns, where activities are missing and whose chats sit outside the CRM",
+   "Order a check"
+  ],
+  "faq": [
+   [
+    "Where do we start when a rep leaves?",
+    "On day one list their open deals, activities and tasks and pick a successor for each customer group. Notes and customer introductions follow."
+   ],
+   [
+    "How do we move deals to another rep in Bitrix24?",
+    "In the deal list, filter by Responsible person, select the records and choose Change responsible person. The For All option covers every page."
+   ],
+   [
+    "What if the employee is already dismissed in the portal?",
+    "Deals and contacts can be reassigned via the Dismissed persons tab in the filter. For their activities and invoices, rehire the employee temporarily, change the responsible person and dismiss them again."
+   ],
+   [
+    "Should closed deals be reassigned?",
+    "Yes. If the customer returns, calls and notifications go to the new rep rather than to the former employee."
+   ],
+   [
+    "How do we keep WhatsApp chats?",
+    "Work from a company number connected to the CRM, so chats stay in the record. Connecting WhatsApp to Bitrix24 costs AED 500."
+   ]
+  ],
+  "cta": [
+   "We will hand over customers and set up the rules",
+   "Tell us how many deals the leaving rep owns and when their last day is. We will help with reassignment and rules for the future"
+  ],
+  "related": [
+   [
+    "/journal/why-sales-team-not-using-crm",
+    "Why sales teams do not use the CRM"
+   ],
+   [
+    "/journal/crm-duplicate-contacts-merge",
+    "Duplicate contacts in CRM: how to find and merge"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "First 5 Bitrix24 automation rules for sales"
+   ]
+  ]
+ }
+}

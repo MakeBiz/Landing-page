@@ -4695,9 +4695,53 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 49 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
-Bitrix24 Calls AI agents Analytics Documents Messaging Automation Training Real estate Licences
+The MakeBiz Technologies journal has 54 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+Messaging Analytics Bitrix24 AI agents Calls Documents Automation Training Real estate Licences
+## Messaging
+### Button chatbot or AI agent on WhatsApp: how to choose by task
+A button chatbot or an AI agent on WhatsApp: a task-by-task comparison, prices in AED, illustrative payback maths, when a bot is enough and how a hybrid works.
+26 December 2026 · 5 min
+### AI customer support agent on WhatsApp: what to hand it and when to call a person
+An AI support agent on WhatsApp: what to hand it, when to pass to a person under WhatsApp rules, the 24-hour window, metrics and a four-week launch plan.
+26 December 2026 · 5 min
+### Lead response speed: how to answer first in WhatsApp
+How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
+1 December 2026 · 7 min
+### WhatsApp Business API or WhatsApp Web in your CRM
+WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
+10 November 2026 · 7 min
+## Analytics
+### Sales KPIs for a UAE team: eight metrics, formulas and where to find them in the CRM
+Sales KPIs for a UAE sales team: eight metrics with formulas, where to find the data in the CRM, how often to check them, WhatsApp and AED points, an example.
+26 December 2026 · 5 min
+### Quarterly sales plan in CRM: how to split it by month and by rep
+How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
+22 December 2026 · 9 min
+### Sales analytics software: how to choose one for your team
+Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
+21 December 2026 · 5 min
+### Deal loss reasons in CRM: how to set them up and use them
+Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
+15 December 2026 · 8 min
+### Owner dashboard: what to track every week
+An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
+8 December 2026 · 8 min
+### Sales forecasting from CRM data
+Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
+11 November 2026 · 7 min
+### End-to-end marketing analytics: from ad click to payment
+End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
+11 November 2026 · 7 min
+### Why CRM reports lie and how to fix them
+Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
+11 November 2026 · 7 min
+### BI implementation: stages, timeline and roles
+BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
+11 November 2026 · 7 min
 ## Bitrix24
+### CRM handover when a sales rep leaves: a two-week plan and the steps in Bitrix24
+How to hand over customers when a sales rep leaves: a two-week plan, the deal note, what to do in Bitrix24, a company WhatsApp number and an example.
+26 December 2026 · 5 min
 ### Why your sales team does not use the CRM: six causes and how to check each in a day
 Why sales teams do not use the CRM: six common causes, how to check each one from portal data, an example of deals with no next step and what to fix first.
 23 December 2026 · 5 min
@@ -4746,17 +4790,10 @@ CRM for a UAE car service centre: bay bookings, vehicle history, WhatsApp servic
 ### How to choose a Bitrix24 partner in the UAE
 Choosing a Bitrix24 partner in the UAE: vendor directory listing, contract and AED invoices, a fixed estimate, access ownership, support. 8 checks and a table.
 10 November 2026 · 7 min
-## Calls
-### UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24
-UAE business telephony for CRM: SIP trunk or cloud PBX from du and e&, which suits a sales team, du prices as of 23 December 2026 and the Bitrix24 connection.
-23 December 2026 · 5 min
-### Call recording for business in the UAE: setup and cost
-What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
-21 December 2026 · 5 min
-### Call recording in UAE sales teams: consent and rules
-Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
-17 November 2026 · 7 min
 ## AI agents
+### AI receptionist for missed calls: call-backs, WhatsApp and a lead in the CRM
+An AI receptionist for missed calls: call-back tasks, a WhatsApp template message, a lead in the CRM, illustrative maths on lost revenue and prices in AED.
+26 December 2026 · 6 min
 ### How to implement generative AI in business processes: five task types and a 50-example test
 How to implement generative AI in business processes: five task types where it helps, a test on 50 real examples, a time saving and a budget in AED.
 23 December 2026 · 5 min
@@ -4787,31 +4824,16 @@ Where a business process needs an AI agent, where CRM automation will do and whe
 ### AI adoption plan for a company: the first 90 days
 A 90-day AI adoption plan for a UAE company: process, owner, data, access and a pilot. One-agent pilot AED 5,000 plus AED 500 a month for support.
 11 November 2026 · 7 min
-## Analytics
-### Quarterly sales plan in CRM: how to split it by month and by rep
-How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
-22 December 2026 · 9 min
-### Sales analytics software: how to choose one for your team
-Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
+## Calls
+### UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24
+UAE business telephony for CRM: SIP trunk or cloud PBX from du and e&, which suits a sales team, du prices as of 23 December 2026 and the Bitrix24 connection.
+23 December 2026 · 5 min
+### Call recording for business in the UAE: setup and cost
+What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
 21 December 2026 · 5 min
-### Deal loss reasons in CRM: how to set them up and use them
-Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
-15 December 2026 · 8 min
-### Owner dashboard: what to track every week
-An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
-8 December 2026 · 8 min
-### Sales forecasting from CRM data
-Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
-11 November 2026 · 7 min
-### End-to-end marketing analytics: from ad click to payment
-End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
-11 November 2026 · 7 min
-### Why CRM reports lie and how to fix them
-Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
-11 November 2026 · 7 min
-### BI implementation: stages, timeline and roles
-BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
-11 November 2026 · 7 min
+### Call recording in UAE sales teams: consent and rules
+Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
+17 November 2026 · 7 min
 ## Documents
 ### AI document processing for procurement: from request to payment
 AI document processing for procurement: six documents in one purchase, matching order, delivery note and invoice, what people check and the cost in AED.
@@ -4822,13 +4844,6 @@ How to compare supplier quotes in the UAE: a 9-column template, criteria weights
 ### AI invoice and document recognition: what it does and where it stops
 AI recognition for invoices, quotes and price lists: OCR versus Document AI, PDFs and scans, where a person stays in the loop. One agent AED 5,000, free demo.
 11 November 2026 · 7 min
-## Messaging
-### Lead response speed: how to answer first in WhatsApp
-How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
-1 December 2026 · 7 min
-### WhatsApp Business API or WhatsApp Web in your CRM
-WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
-10 November 2026 · 7 min
 ## Automation
 ### First 5 automation rules for a UAE sales team in Bitrix24
 Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.
@@ -4854,6 +4869,321 @@ Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documen
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/whatsapp-chatbot-or-ai-agent
+Title: WhatsApp chatbot or AI agent: which to choose | MakeBiz
+
+Journal · Messaging
+# Button chatbot or AI agent on WhatsApp: how to choose by task
+When a company decides to automate WhatsApp, the choice usually sounds like "bot or AI". In practice it is about tasks: what customers ask and how much time reps spend answering. Below is a task-by-task comparison, prices in AED and a simple calculation that shows whether you need an agent.
+A button chatbot fits when questions repeat and fit a menu: hours, address, prices, booking into slots. An AI agent is needed when customers write in their own words and expect product answers or a CRM status. A bot is set up at AED 200 an hour, an agent from AED 5,000 one-off, and a hybrid is often best.
+MakeBiz Technologies · 26 December 2026 · 5 min read
+## What the difference is
+A button chatbot follows a script: a menu, answer options, prewritten texts. It is predictable and cheap, but it does not understand a question that is not on the menu. An AI agent understands free text, answers from your knowledge base and can act: find a deal, create a lead, check a status in the CRM. It is more flexible, but it needs testing and rules.
+| Task | Button chatbot | AI agent
+| Opening hours, address, price list | Handles it, more cheaply | Overkill
+| Booking a service | Handles it if there are few slots | Easier when the customer writes "Thursday after six"
+| Lead qualification | A step-by-step form, some people drop off | Questions during the chat, answers go straight to CRM fields
+| Product questions in own words | Will not understand and returns to the menu | Answers from the knowledge base
+| Order or payment status | Needs an integration, template reply | Needs an integration, natural reply
+| Complaint | Hands over to a person | Also hands over, with a short summary
+Both need the WhatsApp Business API: neither works reliably on WhatsApp Web. The difference is covered in the guide on the API and WhatsApp Web .
+## What it costs in AED
+| Option | One-off | Monthly
+| Connecting WhatsApp to Bitrix24 | AED 500 | Provider subscription separate
+| Button chatbot | Setup by the hour, AED 200 an hour | Changes under a support package, from AED 1,250 for 5 hours
+| AI agent, Start package | AED 5,000 | 10% of implementation, AED 500
+| Team of agents, Business package | AED 10,000 | 10%, AED 1,000
+MakeBiz Technologies prices from the pricing page, excluding licences and VAT. WhatsApp messages are paid to the provider at its rates. More on the agent budget in the guide on AI agent costs .
+### We will tell you what you actually need
+We review a month of chats and show which questions a bot handles and which need an agent
+Review our chats
+## Illustrative example: where an agent pays off
+An illustrative company receives 1,200 WhatsApp enquiries a month. 400 are about hours, address and prices: a button bot handles those. Another 500 are questions in the customer's own words, each taking a rep 4 minutes on average, 2,000 minutes in total, about 33 hours a month. The remaining 300 need a person anyway.
+If the agent resolves half of the free-text questions, that is 250 enquiries and 1,000 minutes, about 17 hours of rep time a month. Agent maintenance is AED 500 a month. So if an hour of rep time with overheads costs more than AED 30, the agent covers its maintenance on this task alone. The figures are illustrative: run your own from a month of chat history.
+## When a chatbot is enough
+- Nine out of ten questions repeat word for word.
+- You need booking into fixed slots with no exceptions.
+- There is no budget yet to test the agent's answers.
+- Volume is low and a rep can reply within 15 minutes.
+## Hybrid: menu plus agent
+Often the best option is a mix. The first steps are buttons: language, topic, branch. A free-text question goes to the agent, a complex case to a person. The customer does not get stuck in a menu, and the agent only answers within its scope.
+## How to test the agent before launch
+- Collect 50 real questions from last month's chats.
+- Run them through the agent and mark the answers: correct, incomplete, wrong.
+- Review the wrong ones: what is missing from the knowledge base.
+- Launch when there are no wrong answers and the agent hands incomplete ones to a person.
+Meta separately regulates general-purpose AI providers on WhatsApp Business. An agent that supports your customers on your product is a different case, but check the terms at launch.
+## When you do not need an AI agent
+If you get fewer than a hundred enquiries a month, the questions are similar and a person can reply quickly, an agent will not pay off. Start with quick replies and templates in the open channel, and come back to an agent when volume grows.
+## Questions and answers
+**How is a chatbot different from an AI agent on WhatsApp?**
+A bot follows a prewritten script with buttons. An agent understands free text, answers from a knowledge base and can act in the CRM: create a lead or find an order status.
+**Which is cheaper?**
+A button bot is set up by the hour at AED 200 an hour. An AI agent costs from AED 5,000 one-off plus maintenance at 10% of the implementation cost a month.
+**Can a bot and an agent work together?**
+Yes. Buttons handle the first steps, free-text questions go to the agent and complex cases to a person. It is a common and practical setup.
+**Do we need the WhatsApp Business API?**
+Yes, for both. Connecting WhatsApp to Bitrix24 costs AED 500, the provider subscription is paid separately.
+**How do we know the agent answers correctly?**
+Run 50 real questions from past chats through it and check every answer. Launch when there are no wrong answers.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/whatsapp-ai-customer-support
+Title: AI customer support agent on WhatsApp: how to launch | MakeBiz
+
+Journal · Messaging
+# AI customer support agent on WhatsApp: what to hand it and when to call a person
+Support on WhatsApp quickly turns into a stream of the same questions: where is my order, when is delivery, where is the document. An AI agent can answer them itself, but only if you decide in advance what it does, when it calls a person and how you check it. Here is a step-by-step breakdown.
+An AI support agent on WhatsApp takes questions whose answers are in the CRM or the knowledge base: statuses, instructions, terms. Money, complaints and exceptions stay with people. Under WhatsApp rules the customer must have a quick path to a person, and a reply without a template is only possible within the 24-hour window.
+MakeBiz Technologies · 26 December 2026 · 5 min read
+## What to give the agent and what to keep for people
+| Enquiry type | Who handles it | Why
+| Order, delivery or payment status | Agent | The answer is in the CRM, it only needs an integration
+| How to use it, where the documents are | Agent | The answer is in the knowledge base
+| Rescheduling, changing an order | Agent collects details, a person confirms | The company's commitments change
+| Refund, discount, exception | Person | A decision about money
+| Complaint | Person, straight away | The customer needs to be heard by a person
+Start with two or three enquiry types where the answer is definitely in the system. The agent hands the rest to people, and its scope grows as it is tested.
+## Handover rules
+Under the WhatsApp Business rules as of December 2026, automation is allowed within the 24-hour customer service window, but the customer must have prompt, clear and direct paths to a person. The rules list them: in-chat human handover, phone, email, web support, a visit to an office or store, and a support form.
+In practice the agent needs a list of handover triggers:
+- The customer asks for a person in any words.
+- The agent has twice failed to find an answer in the knowledge base.
+- The message contains a complaint or frustration.
+- The question is about money: a refund, a discount, an invoice dispute.
+- The customer is on the key accounts list.
+During working hours the handover happens in chat, and the person sees the conversation and a short summary. Outside hours the agent says honestly when a member of staff will reply and gives a phone number or form for urgent cases.
+## The 24-hour window and the human reply
+You can reply without a template only within the customer service window, which opens and resets with each customer message. If a person replies more than a day after the customer's last message, an approved template is needed. So the staff response target after handover should be under a day, and evening handovers need a "we are back on your question" template.
+### We will launch a support agent without risk
+We review your chats, choose the first enquiry types and the handover rules
+Discuss the launch
+## Knowledge base
+- Common questions with checked answers, one per page.
+- Terms: delivery, warranty, returns, timelines, in English and your customers' other languages.
+- What the agent never promises: discounts, timelines outside policy, exceptions.
+- Read-only access to statuses in the CRM.
+How after-sales service works in the CRM is covered in the guide on service in Bitrix24 .
+## Metrics and an illustrative example
+| Metric | How to calculate | Why
+| Share resolved without a person | Closed by the agent / all enquiries | How much work the agent takes off
+| Time to a person | From the handover request to the first staff reply | Whether customers get lost at handover
+| Repeat enquiries | The customer came back with the same question within 3 days | Whether the agent actually solves the issue
+| Handover reasons | Top triggers for the week | What to add to the knowledge base
+Illustratively: 2,000 enquiries a month, of which the agent closed 900 without a person, 45%. The target is 60%, or 1,200 enquiries, 300 more. If 200 questions about delivery times top the handover reasons, adding that answer to the knowledge base closes two thirds of the gap. The figures are illustrative.
+## Launch in four weeks
+- Week 1: chat export, enquiry types, handover triggers.
+- Week 2: knowledge base, CRM access, a test on 50 real questions.
+- Week 3: launch on part of the flow, for example during working hours.
+- Week 4: review handover reasons, extend to the whole flow.
+Meta separately regulates general-purpose AI providers on WhatsApp Business. An agent that supports your own customers is a different case, but check the terms at launch. If you are still choosing between a bot and an agent, start with the guide on a chatbot or an AI agent .
+## When you do not need a support agent
+If enquiries are few and almost every one needs a human decision, the agent will only pass chats along. First put the open channel in order: queue, response target, templates. An agent makes sense when a noticeable share of questions repeats.
+## Questions and answers
+**Which questions can an AI support agent handle?**
+Those whose answers are in the system: order and payment status, instructions, delivery and warranty terms. Decisions about money and complaints stay with people.
+**Must customers be able to reach a person?**
+Yes. Under the WhatsApp Business rules, automation requires prompt and clear paths to a person: in-chat handover, phone, email, a form or a visit.
+**What is the 24-hour window?**
+The time when you can reply to a customer without a template. It opens and resets with each of their messages. After it, only an approved template can be sent.
+**How do we know the agent is doing well?**
+Track the share of enquiries resolved without a person, the time to a staff reply after handover and repeat enquiries with the same question.
+**How much does a support agent cost?**
+Implementing one agent costs from AED 5,000 one-off, with maintenance at 10% of the implementation cost a month. Connecting WhatsApp is AED 500, the provider subscription is separate.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/sales-kpis-uae-team
+Title: Sales KPIs for a UAE sales team: 8 metrics | MakeBiz
+
+Journal · Analytics
+# Sales KPIs for a UAE team: eight metrics, formulas and where to find them in the CRM
+A sales manager does not need thirty metrics. They need eight that come from the CRM without manual spreadsheets and answer two questions: will we hit the target, and what is in the way. Below are the formulas, the data sources and what to consider if the team works in the UAE.
+The core sales KPIs are target attainment, lead-to-deal conversion, first response time, average deal size, sales cycle length, pipeline coverage, the share of deals with no next step and the share of repeat business. In the UAE it matters to measure them with WhatsApp as a channel and in one currency, AED.
+MakeBiz Technologies · 26 December 2026 · 5 min read
+## Eight metrics and their formulas
+| KPI | Formula | Where in the CRM | How often
+| Target attainment | Actual revenue / target × 100% | Won deals in AED | Weekly
+| Lead-to-deal conversion | Won deals / all leads in the period | Leads by source | Monthly
+| First response time | Time from enquiry to first call or message | Activities and WhatsApp chat in the record | Daily
+| Average deal size | Revenue / number of won deals | Deals | Monthly
+| Sales cycle length | Days from deal creation to win | Stage dates | Monthly
+| Pipeline coverage | Open deals × probability / remaining target | Pipeline | Weekly
+| Deals with no next step | Open deals with no activity / all open deals | Activities | Daily
+| Repeat business share | Revenue from existing customers / total revenue | Companies and deal history | Quarterly
+The first three are watched daily or weekly: they still allow you to fix something this month. The rest show how the team is built and change slowly.
+## What matters in the UAE specifically
+- WhatsApp as the main channel. If chats run from personal phones, response time and conversion by source cannot be measured. Connect WhatsApp to the CRM first, then measure KPIs.
+- A multilingual team. The metrics are the same for everyone, but call reviews and scripts must be in the customer's language.
+- Currency. Deals come in AED and USD. Reports should show everything in AED under one conversion rule, otherwise the rep ranking is wrong.
+- Seasonality. Compare a month with the same month last year, especially during Ramadan and summer, not only with the previous month.
+### We will build your team KPIs from the CRM
+We check what data your portal already holds and show a report on the eight metrics
+Order a review
+## Illustrative example: mid-month
+An illustrative team of four reps has a monthly target of AED 400,000. By the 20th they have won 24 deals worth AED 260,000, 65% of target. The remaining target is AED 140,000. The pipeline holds AED 500,000 of open deals at an average probability of 30%, so AED 150,000 weighted. Coverage is 150,000 / 140,000, about 1.07.
+| Metric | Value
+| Monthly target | AED 400,000
+| Actual by the 20th | AED 260,000, 65%
+| Remaining target | AED 140,000
+| Probability-weighted pipeline | AED 150,000
+| Coverage | about 1.07
+| Leads this month | 200
+| Conversion | 24 / 200 = 12%
+| Average deal size | about AED 10,833
+Coverage just above one means the target is met only if almost everything in progress closes. The manager should review the large deals and add new ones to the pipeline now, not on the 30th. The figures are illustrative.
+## How many KPIs per rep
+Three or four per person: target attainment, response time, deals with no next step and one metric for the month's focus. A rep cannot keep more in mind, and KPIs turn into reporting for its own sake. How to split the target by month and person is covered in the guide on the quarterly sales plan .
+## Common mistakes
+- Calculating KPIs from a spreadsheet the reps fill in themselves.
+- Paying only for revenue and missing that the pipeline is emptying.
+- Mixing deals in different currencies in one report.
+- Changing the set of metrics every month.
+What an owner should check weekly is in the guide on the owner dashboard , and how to choose reporting software is in the guide on sales analytics software .
+## When you do not need a complex KPI system
+With one or two salespeople, the target, revenue and a list of deals with no next step are enough. More complex metrics come in when there are more than three reps and the manager cannot see every deal personally.
+## Questions and answers
+**Which KPIs does a sales team need?**
+Target attainment, lead-to-deal conversion, first response time, average deal size, cycle length, pipeline coverage, deals with no next step and repeat business share.
+**How do we calculate pipeline coverage?**
+Add up open deal values multiplied by probability and divide by the remaining target. A value around one means there is almost no buffer.
+**How many KPIs should one rep have?**
+Three or four: target attainment, response time, deals with no next step and one metric for the month's focus.
+**How do we handle deals in dollars?**
+Convert them to AED under one rule for the whole report. Otherwise revenue and the rep ranking are not comparable.
+**Where does KPI data come from?**
+From the CRM: deals, leads, activities and chats in the records. If WhatsApp is not connected to the CRM, response time cannot be measured.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/crm-handover-sales-rep-leaves
+Title: CRM handover when a sales rep leaves | MakeBiz
+
+Journal · Bitrix24
+# CRM handover when a sales rep leaves: a two-week plan and the steps in Bitrix24
+When a sales rep leaves, the company does not just lose a person, it loses what only they knew: agreements, chats, next steps. A two-week notice period is enough to keep almost all of it, if you start on the first day rather than the last. Below is a day-by-day plan and the steps in Bitrix24.
+When a rep leaves, on day one list their deals and successors, within a week collect notes on large deals and move chats into the CRM, then introduce customers to the new rep. In Bitrix24 the responsible person is changed from the record list before the user is dismissed, with activities and tasks handled separately.
+MakeBiz Technologies · 26 December 2026 · 5 min read
+## What is lost when a rep leaves
+| What | Where it usually lives | How to keep it
+| Agreements with the customer | In the rep's head and personal chats | A note on every large deal
+| WhatsApp chats | On the rep's personal phone | A company number connected to the CRM
+| Next steps | In a notebook or calendar | Activities in the deal with a due date
+| Customer contacts | In the phone's address book | Contacts and roles in the company record
+| Price promises | In a verbal conversation | A field or comment in the deal
+Almost everything on this list can be saved during a two-week notice period. If you wait until the last day, only what was already in the CRM survives.
+## Handover plan by day
+| When | What to do
+| Day 1 | List the rep's open deals, activities and tasks, pick a successor for each customer group
+| Days 2-5 | Notes on large deals, chats and contacts moved into records
+| Days 5-10 | Introduce customers to the new rep: an email or message, a joint call for key accounts
+| Last day | Change the responsible person in the CRM, close access, dismiss the user in the portal
+| Two weeks later | Check: no deals without an activity, no customers without a reply
+## The deal note
+- Stage and next step with a date.
+- Who decides on the customer side and who influences.
+- What was promised: price, discount, timelines, payment terms.
+- Risks: a competitor, slow approval, dissatisfaction.
+- Channels: whom to message on WhatsApp, whom to call.
+### We will help hand over customers without losses
+We check the portal: what the leaving rep owns, where activities are missing and whose chats sit outside the CRM
+Order a check
+## What to do in Bitrix24
+According to the Bitrix24 Helpdesk as of December 2026:
+- Deals, leads, contacts and companies are reassigned from the list view: filter by Responsible person, select the records, choose Change responsible person. The For All option includes records on other pages.
+- If the employee is already dismissed, the filter has a Dismissed persons tab showing those who still have CRM items.
+- Reassign closed deals too: if the customer returns, calls and notifications go to the new rep.
+- Activities are reassigned separately, under My activities. For activities and invoices of an already dismissed employee, you need to rehire them temporarily, change the responsible person and dismiss them again.
+- Tasks of a dismissed employee are reassigned by a portal administrator.
+- Once dismissed, the employee loses access, while their tasks, conversations and files stay in the portal.
+So it is simpler to reassign everything before dismissing the user. Going forward, an automation rule can change the responsible person, for example when a deal moves to a stage. Where to start with automation is covered in the guide on the first Bitrix24 automation rules .
+## The WhatsApp number must belong to the company
+If a rep chats with customers from a personal number, the customers leave with the phone. A company number connected to the CRM keeps chats in the record, and the new rep sees the full history. Connecting WhatsApp to Bitrix24 costs AED 500, with the provider subscription separate, more on the messengers page.
+## Illustrative example: how long the notes take
+An illustrative rep handles 120 open deals worth AED 900,000. Of these, 25 large deals are worth AED 700,000, about 78% of the total. Large deals get a detailed note at 15 minutes each: 375 minutes. For the other 95 a one-line comment is enough at 2 minutes each: 190 minutes. In total 565 minutes, about 9.4 hours, roughly two working days out of a two-week notice period. The figures are illustrative.
+## Common mistakes
+- Waiting for the last day and reassigning everything with one click, without notes.
+- Splitting customers equally rather than by the successors' experience and workload.
+- Not telling the customer about the change until they write in.
+- Leaving duplicate contacts, so some customers stay with the old rep. How to find them is in the guide on CRM duplicates .
+## When you do not need a complex handover
+If the rep worked for less than a month, or all their deals and chats are already in the CRM, a change of responsible person and a short talk with the successor are enough. If there is almost nothing in the CRM, find out why first, starting with the guide on why sales teams do not use the CRM .
+## Questions and answers
+**Where do we start when a rep leaves?**
+On day one list their open deals, activities and tasks and pick a successor for each customer group. Notes and customer introductions follow.
+**How do we move deals to another rep in Bitrix24?**
+In the deal list, filter by Responsible person, select the records and choose Change responsible person. The For All option covers every page.
+**What if the employee is already dismissed in the portal?**
+Deals and contacts can be reassigned via the Dismissed persons tab in the filter. For their activities and invoices, rehire the employee temporarily, change the responsible person and dismiss them again.
+**Should closed deals be reassigned?**
+Yes. If the customer returns, calls and notifications go to the new rep rather than to the former employee.
+**How do we keep WhatsApp chats?**
+Work from a company number connected to the CRM, so chats stay in the record. Connecting WhatsApp to Bitrix24 costs AED 500.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/ai-receptionist-missed-calls
+Title: AI receptionist for missed calls in the UAE | MakeBiz
+
+Journal · AI agents
+# AI receptionist for missed calls: call-backs, WhatsApp and a lead in the CRM
+A missed call often means a customer who rings a competitor five minutes later. The rep is in a meeting, the line is busy, the call came on Friday evening. An AI receptionist spots the missed call, creates a lead and makes sure the customer gets an answer.
+An AI receptionist for missed calls detects the missed call in the phone system, finds or creates the customer in the CRM, gives a sales rep a call-back task with a deadline, and outside working hours sends a WhatsApp message from an approved template to those who have given consent. One agent costs from AED 5,000 one-off.
+MakeBiz Technologies · 26 December 2026 · 6 min read
+## What an AI receptionist does
+| Step | What happens | Who does it
+| Call missed | The event reaches the CRM, the number is matched to contacts | System
+| Known caller or new | Existing contact: owner and open deal pulled in. New: a lead is created | Agent
+| First touch | Working hours: call-back task within 15 minutes. Evenings and weekends: WhatsApp template, if there is consent | Agent
+| Chat | The agent clarifies the request and a convenient time, answers common questions | Agent
+| Handover | Summary in the record, task for the rep, response time stated to the customer | Agent and sales rep
+| Control | Report: missed, recovered, waiting | Manager
+The agent does not negotiate price instead of the rep. Its job is to make sure no missed call disappears: each one gets an owner, a deadline and a CRM record.
+## Why the message after a call uses a template
+Under the WhatsApp Business rules as of December 2026, a free-form message can only be sent within the 24-hour customer service window. The window opens and resets when the customer messages you. An ordinary phone call does not open it, so the first message after a missed call goes out as an approved template. You may only message people who have given you their number and consent to receive messages. For new numbers without consent, a call back from a person is the safer route.
+Once the customer replies, the window is open and the agent can chat normally. The same rules require a quick, clear path to a person: in-chat handover, phone, email or a support form.
+## Scenarios by time of call
+- Working hours, rep busy. A call-back task with a 15-minute deadline. Missed the deadline: the task goes to the manager.
+- Evenings and weekends. A WhatsApp template to those who have given consent. The agent collects the request, and in the morning the rep sees a ready lead.
+- Repeat call from an existing customer. No new lead: the task goes to their account manager, next to the open deal.
+### We will put missed calls back to work
+We review your phone system report and show how many calls are lost and how the agent would pick them up
+Book a demo
+## Illustrative maths: what missed calls cost
+An illustrative company in Dubai receives 600 inbound calls a month and misses 15%, which is 90 calls. Suppose a third of them, 30 calls, come from new customers. If 20% of new enquiries turn into deals, 6 deals are at risk. At an average deal of AED 8,000 that is AED 48,000 of revenue a month.
+| Metric | Value
+| Inbound calls a month | 600
+| Missed | 90, which is 15%
+| From new customers | 30
+| Conversion to a deal | 20%
+| Deals at risk | 6
+| Revenue at risk | AED 48,000
+| If half are recovered | 3 deals, AED 24,000
+Implementing one AI agent costs from AED 5,000 one-off, with maintenance at 10% of the implementation cost a month, so from AED 500. Connecting WhatsApp to the CRM is AED 500, with the provider subscription paid separately. All prices are on the pricing page. The figures in the example are illustrative: plug in your own from the phone system report.
+## What to prepare before launch
+- Telephony connected to the CRM, with missed calls visible in records. How to choose the setup is covered in the guide on UAE business telephony for CRM .
+- Working hours and who owns call-backs in each part of the day.
+- WhatsApp templates in English and, if needed, Arabic or Russian, submitted for approval in advance.
+- A rule for when the agent calls a person straight away: a complaint, an urgent request, a large deal.
+Response speed matters in chat too, see the guide on lead response speed in WhatsApp . To review the conversations after the call-back, call recording helps.
+After a month, compare two numbers with the month before launch: the share of missed calls that got an answer and the number of leads they produced.
+## When you do not need an AI receptionist
+If you miss up to ten calls a week, a call-back task and a simple report are enough. If customers mostly write rather than call, start with WhatsApp. If reps ignore call-back tasks, fix the rule and follow-up first: automation only speeds up the mess.
+## Questions and answers
+**What is an AI receptionist for missed calls?**
+An agent that spots a missed call, creates a lead in the CRM, sets a call-back task or messages the customer on WhatsApp, and hands the lead to a sales rep with a short summary.
+**Can the agent message the caller on WhatsApp straight away?**
+Only with an approved template and only if the person has given their number and consent to receive messages. A free-form conversation is possible once the customer replies, within the 24-hour customer service window.
+**Does the agent call customers back itself?**
+In this setup a sales rep calls back. The agent sets a task with a deadline, makes sure it does not stall and escalates to the manager if the deadline passes.
+**How much does an AI receptionist cost?**
+Implementing one agent costs from AED 5,000 one-off, with maintenance at 10% of the implementation cost a month. Connecting WhatsApp is AED 500, the provider subscription is separate.
+**What do we need to launch?**
+Telephony connected to the CRM, working hours and owners for call-backs, approved WhatsApp templates and a list of common customer questions.
 
 ---
 
