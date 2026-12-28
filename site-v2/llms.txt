@@ -146,6 +146,7 @@ Key facts:
 
 ## Latest news
 
+- [UAE 0% VAT on medical products: the new criteria · MakeBiz](https://makebiztechnologies.com/en/news/vat-0-medicinskie-tovary-oae)
 - [UAE e-invoicing: what the MoF excluded on 21 December · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-isklyucheniya-reshenie-269)
 - [Bitrix24 Unity: what the Cowork agent costs in AED · MakeBiz](https://makebiztechnologies.com/en/news/bitrix24-unity-agent-cowork-cena)
 - [Bitrix24 Vibe+ after the offer: new AED prices · MakeBiz](https://makebiztechnologies.com/en/news/bitrix24-vibe-plus-ceny-posle-akcii)
@@ -165,4 +166,3 @@ Key facts:
 - [Hiring an AI vendor in the UAE? Ask these 7 first · MakeBiz](https://makebiztechnologies.com/en/news/voprosy-podryadchiku-po-ii-do-dogovora)
 - [UAE business telephony for your CRM: check this first · MakeBiz](https://makebiztechnologies.com/en/news/telefoniya-v-oae-dlya-crm)
 - [UAE e-invoicing: appoint your provider by 30 October · MakeBiz](https://makebiztechnologies.com/en/news/e-invoicing-oae-srok-30-oktyabrya)
-- [Cloud or on-premise CRM in the UAE: how to choose · MakeBiz](https://makebiztechnologies.com/en/news/oblako-ili-svoy-server-dlya-crm-v-oae)

@@ -78,6 +78,7 @@ Key facts:
 - [UAE business telephony for your CRM: check this first](https://makebiztechnologies.com/en/news/telefoniya-v-oae-dlya-crm): Only du and e& may provide VoIP in the UAE under TDRA rules. Five things to settle before you connect a sales line to Bitrix24, and the costs.
 - [98% accuracy, and the invoices are still wrong](https://makebiztechnologies.com/en/news/tochnost-98-a-scheta-vsyo-ravno-s-oshibkami): Vendors show 97-99% accuracy on document parsing, yet the books fill up with duplicates and the wrong VAT.
 - [Three dashboards a head of sales actually opens](https://makebiztechnologies.com/en/news/tri-dashborda-rukovoditelya-prodazh): Month pace, inbound leads and stalled deals. The MakeBiz BI cabinet in the UAE starts at AED 300 a month, 14 days free on full Pro.
+- [UAE 0% VAT on medical products: the new criteria](https://makebiztechnologies.com/en/news/vat-0-medicinskie-tovary-oae): MoF, 25 December: 0% only with an EDE approval or import permit, supplements and cosmetics at 5%. What to check in your CRM catalogue
 - [Bitrix24 in the UAE: how the project differs from a Russian one](https://makebiztechnologies.com/en/news/vnedrenie-bitrix24-v-oae-otlichiya): Same product, different project. The working week, WhatsApp instead of calls, dirhams and VAT, UAE data protection rules and two languages in one client record.
 - [Hiring an AI vendor in the UAE? Ask these 7 first](https://makebiztechnologies.com/en/news/voprosy-podryadchiku-po-ii-do-dogovora): Seven questions to put to an AI vendor in the UAE before you sign: PDPL and data location, the model, ownership, CRM fit and running costs in AED.
 - [UAE VAT and cash: AED 100,000 limit from 2027](https://makebiztechnologies.com/en/news/vozvrat-vat-pri-oplate-nalichnymi-oae): From 1 January 2027, input VAT on cash payments above AED 100,000 per supply or AED 1m in 12 months is not recoverable. What to set up in your CRM.
@@ -149,6 +150,7 @@ Key facts:
 - [Телефония в ОАЭ для CRM: что проверить до подключения](https://makebiztechnologies.com/news/telefoniya-v-oae-dlya-crm)
 - [Точность 98%, а счета все равно с ошибками](https://makebiztechnologies.com/news/tochnost-98-a-scheta-vsyo-ravno-s-oshibkami)
 - [Три дашборда, которые смотрит руководитель продаж](https://makebiztechnologies.com/news/tri-dashborda-rukovoditelya-prodazh)
+- [VAT 0% на медтовары в ОАЭ: новые критерии с 1 октября](https://makebiztechnologies.com/news/vat-0-medicinskie-tovary-oae)
 - [Внедрение Битрикс24 в ОАЭ: чем проект отличается от российского](https://makebiztechnologies.com/news/vnedrenie-bitrix24-v-oae-otlichiya)
 - [Подрядчик по ИИ в ОАЭ: 7 вопросов до договора](https://makebiztechnologies.com/news/voprosy-podryadchiku-po-ii-do-dogovora)
 - [Наличные и VAT в ОАЭ: порог 100 000 AED с 2027 года](https://makebiztechnologies.com/news/vozvrat-vat-pri-oplate-nalichnymi-oae)
