@@ -1,0 +1,114 @@
+{
+ "slug": "crm-next-step-activities-bitrix24",
+ "date": "2026-12-29",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Следующий шаг по сделке: дела в Битрикс24 | MakeBiz",
+  "desc": "Как сделать, чтобы у каждой сделки был следующий шаг: дела со сроком, вид «Дела», счётчики и фильтр «Без дел» в Битрикс24, проверка за 10 минут в день.",
+  "h1": "Следующий шаг по каждой сделке: как вести дела в Битрикс24, чтобы не терять клиентов",
+  "crumb": "Следующий шаг по сделке",
+  "lead": "Клиента редко теряют на переговорах. Чаще его теряют в паузе: КП отправлено, менеджер ждёт ответа, а через три недели сделка тихо остывает. Правило «у каждой открытой сделки есть дело со сроком» закрывает эту паузу, а Битрикс24 помогает держать его без ручного контроля.",
+  "answer": "Чтобы не терять клиентов между касаниями, у каждой открытой сделки в Битрикс24 должно быть запланированное дело: конкретное действие, срок и ответственный. Менеджер начинает день с вида «Дела» и колонки «Сегодня», руководитель раз в неделю смотрит сделки без дел. Если закрыть карточку без планов, Битрикс24 сам предложит дело со сроком через 3 рабочих дня.",
+  "body": "<h2>Сделка без следующего шага остывает</h2>\n<p>Следующий шаг это не «подумать» и не «ждём ответа». Это действие, у которого есть дата и исполнитель: позвонить по КП в четверг в 11:00, отправить договор юристу клиента до пятницы, встретиться на объекте 14-го. Пока у сделки есть такое дело, о ней напомнит CRM. Когда дела нет, сделка держится только на памяти менеджера, а память проигрывает пятидесяти открытым клиентам.</p>\n<p>Отсюда простое правило для отдела продаж: открытая сделка без запланированного дела считается ошибкой, которую исправляют в тот же день. Закрыл одно дело, сразу поставь следующее. Исключение только одно: сделка закрыта, выигрышем или проигрышем.</p>\n<h2>Какой шаг ставить на каждой стадии</h2>\n<table><thead><tr><th>Стадия</th><th>Следующий шаг</th><th>Срок</th></tr></thead><tbody>\n<tr><td><b>Новая заявка</b></td><td>Первый звонок или сообщение в WhatsApp</td><td>В тот же рабочий час</td></tr>\n<tr><td><b>Квалификация</b></td><td>Звонок или встреча, чтобы уточнить задачу и бюджет</td><td>1-2 рабочих дня</td></tr>\n<tr><td><b>КП отправлено</b></td><td>Звонок по КП: что понятно, что смущает</td><td>2 рабочих дня после отправки</td></tr>\n<tr><td><b>Согласование</b></td><td>Контакт с тем, кто принимает решение</td><td>Дата, которую назвал клиент</td></tr>\n<tr><td><b>Ждём оплату</b></td><td>Проверить оплату и напомнить про счёт</td><td>День срока оплаты по счёту</td></tr>\n<tr><td><b>Клиент отложил</b></td><td>Вернуться к разговору</td><td>Дата, которую назвал клиент, а не «через месяц»</td></tr>\n</tbody></table>\n<p class=\"note\">Стадии и сроки это схема MakeBiz для B2B-продаж, подберите их под свой цикл сделки. Сроки в рабочих днях вашей компании.</p>\n<p>Про первую строку есть отдельный разбор: как отвечать на заявку из WhatsApp раньше конкурентов, в гайде <a href=\"/journal/whatsapp-lead-response-time\">о скорости ответа на заявку</a>.</p>\n<h2>Что для этого есть в Битрикс24</h2>\n<table><thead><tr><th>Инструмент</th><th>Что делает</th><th>Где найти</th></tr></thead><tbody>\n<tr><td><b>Вид «Дела» (Activities)</b></td><td>Раскладывает сделки по колонкам Overdue, Today, This week, Next week, Without activities, Over two weeks по сроку ближайшего дела</td><td>CRM, Сделки, переключатель вида</td></tr>\n<tr><td><b>Счётчики</b></td><td>Красный загорается за 15 минут до срока дела, зелёный показывает необработанные входящие: звонок, письмо, сообщение</td><td>Карточки в канбане и списке</td></tr>\n<tr><td><b>Фильтр по делам</b></td><td>Варианты Inbound, For today, Overdue (просрочено больше суток), No activities, Pressing</td><td>Строка поиска, поле Activities</td></tr>\n<tr><td><b>Умные дела</b></td><td>При закрытии карточки без планов предлагают дело «Связаться с клиентом» со сроком через 3 рабочих дня</td><td>Включены по умолчанию, настройки раздела «Сделки»</td></tr>\n<tr><td><b>Роботы</b></td><td>Ставят дело сами при переходе на стадию</td><td>CRM, Сделки, роботы</td></tr>\n</tbody></table>\n<p class=\"note\">По справке Битрикс24 «Control deals in work» (обновлена 21.12.2026), «Activities view», «How counters work in CRM» и «Smart activities in CRM» (обновлены 05.10-15.11.2026), сверено 29 декабря 2026 года. Названия даны по английскому интерфейсу. Доступность инструментов зависит от тарифа.</p>\n<!--cta-->\n<h2>Утро менеджера начинается с вида «Дела»</h2>\n<ol>\n<li>Откройте CRM, Сделки и переключитесь на вид «Дела». Сначала колонка Overdue: просроченное либо делаем сегодня, либо честно переносим с новым сроком.</li>\n<li>Затем зелёные счётчики. Входящие дела без срока: пропущенный звонок, новое письмо, сообщение клиента. Счётчик горит, пока дело не завершено.</li>\n<li>Потом колонка Today по времени: звонки, встречи, отправка документов.</li>\n<li>Если на сегодня пусто, откройте канбан и пройдите рабочие стадии сверху вниз. Карточку без дела не закрывайте, пока не поставили следующий шаг.</li>\n</ol>\n<p>Сделка с наступившим сроком дела поднимается наверх своей колонки в канбане, а менеджер получает уведомление. Перетаскивание карточки в виде «Дела» тоже работает: сделка без плана получает новое дело на дату колонки, а у сделки с планом сдвигается срок ближайшего дела. В колонки Overdue и Without activities перетащить нельзя.</p>\n<h2>Руководитель проверяет пустые сделки, а не звонки</h2>\n<p>Раз в неделю руководитель открывает список сделок с фильтром No activities и Overdue и смотрит его по ответственным. Это две цифры, которые честнее любого отчёта о звонках: сколько клиентов сейчас ни у кого не в работе и сколько обещаний уже нарушено. Разбор идёт на планёрке по каждой сделке, а не в общем виде.</p>\n<p>В настройках CRM есть режим счётчиков: по ответственному за сделку или по ответственному за дело. Первый показывает менеджеру все дела по его клиентам, включая дела коллег, второй только его собственные. Руководителю и менеджерам с общими клиентами удобнее первый.</p>\n<p>Две частые ошибки. Первая: дело «Связаться» без смысла на каждой сделке, чтобы не горел счётчик. Вторая: срок через месяц на горячей сделке. Обе видно по разговору: менеджер не может сказать, что именно он сделает. Если менеджеры не ведут дела вообще, причина обычно глубже, их разбирает гайд <a href=\"/journal/why-sales-team-not-using-crm\">о том, почему отдел продаж не работает в CRM</a>.</p>\n<h2>Рабочая неделя и праздники должны быть вашими</h2>\n<p>Срок «через 3 рабочих дня» полезен, только если портал знает ваши рабочие дни. Рабочее время, выходные и праздники компании задаются в общих настройках календаря Битрикс24. Если у вас неделя с понедельника по пятницу или рабочая суббота, а в портале другое, дела будут ложиться на выходные. Проверьте на тестовой сделке, куда встанет срок, поставленный в четверг, и внесите праздники Ид заранее.</p>\n<p>Второе ограничение техническое: портал держит до 50 000 дел одновременно, на Enterprise до 100 000. Сверх лимита счётчики перестают работать, пока старые дела не завершат или не удалят. Поэтому дела закрывают, а не копят. Кстати, ответ на письмо клиента дело не закрывает, его завершают вручную.</p>\n<p>Когда правило прижилось, часть дел можно отдать роботам: дело менеджеру при поступлении заявки и дело руководителю, если сделка застряла на стадии. Как это настроить, в гайде <a href=\"/journal/bitrix24-first-automation-rules\">о первых роботах Битрикс24</a>. А что из разговора должно попасть в карточку, чтобы следующий шаг был осмысленным, разобрано в новости <a href=\"/news/chto-teryaetsya-mezhdu-zvonkom-i-kartochkoy-sdelki\">о том, что теряется между звонком и карточкой сделки</a>.</p>\n<h2>Условный пример: сколько времени это занимает</h2>\n<p>Условный отдел из 5 менеджеров ведёт 300 открытых сделок, цифры вымышлены для расчёта. Фильтр No activities показывает 60 сделок, это 20%. Чтобы поставить по ним следующий шаг, нужно примерно по 2 минуты на сделку: 120 минут, то есть 2 часа один раз на весь отдел. Дальше ежедневная проверка по 10 минут на менеджера: 50 минут в день на отдел.</p>\n<p>Если настройка вида, счётчиков, рабочего календаря и одного робота плюс короткое обучение займут, например, 3 часа, по ставке 200 AED в час это 600 AED. Цены на работы на странице <a href=\"/ceny\">цен в AED</a>, обучение по ролям описано на странице <a href=\"/bitrix-training\">обучения Битрикс24</a>, а если непонятно, с чего начать, подойдёт <a href=\"/bitrix-audit\">аудит портала</a>. Когда менеджер уходит, сделки с делами передаются в разы проще, это видно по гайду <a href=\"/journal/crm-handover-sales-rep-leaves\">о передаче клиентов</a>.</p>",
+  "mid": [
+   "Наведём порядок в делах вашего портала",
+   "Найдём сделки без следующего шага, настроим вид «Дела», счётчики и рабочий календарь, научим менеджеров утренней проверке. 200 AED в час, объём назовём до старта",
+   "Разобрать портал"
+  ],
+  "faq": [
+   [
+    "Что считать следующим шагом по сделке?",
+    "Конкретное действие с датой и исполнителем: звонок по КП в четверг, отправка договора до пятницы. Формулировки «подумать» и «ждём ответа» шагом не считаются, потому что по ним нечего проверить."
+   ],
+   [
+    "Как найти сделки без дел в Битрикс24?",
+    "В списке или канбане сделок откройте фильтр и в поле Activities выберите No activities. В виде «Дела» такие сделки собраны в колонке Without activities."
+   ],
+   [
+    "Почему Битрикс24 предлагает дело, когда я закрываю карточку?",
+    "Это умные дела: если у сделки нет запланированных и входящих дел, CRM предлагает дело «Связаться с клиентом» со сроком через 3 рабочих дня. Функция включена по умолчанию и отключается в настройках раздела."
+   ],
+   [
+    "Почему счётчик загорается только за 15 минут до срока?",
+    "Это настройка по умолчанию. Время напоминания меняется в настройках CRM, а для конкретного дела можно выбрать своё, например за час до звонка."
+   ],
+   [
+    "Чем дело отличается от задачи в CRM?",
+    "Дело это действие менеджера с клиентом: звонок, встреча, письмо. Задача это поручение с исполнителем и статусом, например подготовить договор. Задачи из закрытых сделок не попадают в счётчики CRM."
+   ]
+  ],
+  "cta": [
+   "Ни одной сделки без следующего шага",
+   "Напишите, сколько у вас менеджеров и открытых сделок. Покажем, как найти сделки без дела и закрыть этот разрыв за неделю"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "Первые 5 роботов Битрикс24 для отдела продаж в ОАЭ"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Скорость ответа на заявку в WhatsApp: как отвечать первым"
+   ],
+   [
+    "/journal/crm-handover-sales-rep-leaves",
+    "Передача клиентов в CRM, когда менеджер уходит: план на две недели и шаги в Битрикс24"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Next step on every deal: activities in Bitrix24 | MakeBiz",
+  "desc": "How to give every open deal a next step: activities with due dates, the Activities view, counters and the No activities filter in Bitrix24, 10 minutes a day.",
+  "h1": "A next step on every deal: how to run activities in Bitrix24 so clients do not slip away",
+  "crumb": "Next step on every deal",
+  "lead": "Deals are rarely lost in the negotiation itself. They are lost in the silence afterwards: the quote goes out, the rep waits to hear back, and three weeks later the deal has quietly gone cold. A simple rule, every open deal has an activity with a due date, closes that gap, and Bitrix24 can hold the line for you.",
+  "answer": "To stop losing clients between touches, every open deal in Bitrix24 needs a planned activity: a specific action, a due date and an owner. Reps start the day in the Activities view on the Today column, and the manager reviews deals with no activities once a week. If a rep closes a deal form with nothing planned, Bitrix24 suggests an activity due in 3 business days.",
+  "body": "<h2>A deal with no next step goes cold</h2>\n<p>A next step is not to think it over or to wait for a reply. It is an action with a date and a person attached: call about the quote on Thursday at 11:00, send the contract to the client legal team by Friday, meet on site on the 14th. As long as a deal has an activity like that, the CRM will bring it back. Without one, the deal lives only in the rep memory, and memory loses to fifty open clients every time.</p>\n<p>So the rule for the sales team is simple: an open deal without a planned activity is a mistake to be fixed the same day. Finish one activity, schedule the next. The only exception is a closed deal, won or lost.</p>\n<h2>What the next step looks like at each stage</h2>\n<table><thead><tr><th>Stage</th><th>Next step</th><th>Due</th></tr></thead><tbody>\n<tr><td><b>New enquiry</b></td><td>First call or WhatsApp message</td><td>Within the same working hour</td></tr>\n<tr><td><b>Qualification</b></td><td>Call or meeting to pin down the need and budget</td><td>1-2 business days</td></tr>\n<tr><td><b>Quote sent</b></td><td>Call about the quote: what is clear, what is holding them back</td><td>2 business days after sending</td></tr>\n<tr><td><b>Approval</b></td><td>Contact with the decision maker</td><td>The date the client gave you</td></tr>\n<tr><td><b>Awaiting payment</b></td><td>Check payment and chase the invoice</td><td>The invoice due date</td></tr>\n<tr><td><b>Client postponed</b></td><td>Pick the conversation back up</td><td>The date the client named, not in a month or so</td></tr>\n</tbody></table>\n<p class=\"note\">The stages and timings are a MakeBiz template for B2B sales; adjust them to your own sales cycle. Timings are in your company business days.</p>\n<p>The first row has a guide of its own: how to answer WhatsApp enquiries before your competitors do, in our piece <a href=\"/journal/whatsapp-lead-response-time\">on lead response time</a>.</p>\n<h2>What Bitrix24 gives you for this</h2>\n<table><thead><tr><th>Tool</th><th>What it does</th><th>Where to find it</th></tr></thead><tbody>\n<tr><td><b>Activities view</b></td><td>Sorts deals into Overdue, Today, This week, Next week, Without activities and Over two weeks by the nearest activity due date</td><td>CRM, Deals, view switcher</td></tr>\n<tr><td><b>Counters</b></td><td>Red lights up 15 minutes before an activity is due; green flags unhandled inbound items such as a call, an email or a message</td><td>Cards in Kanban and list view</td></tr>\n<tr><td><b>Activity filter</b></td><td>Inbound, For today, Overdue (more than 24 hours late), No activities, Pressing</td><td>Search bar, Activities field</td></tr>\n<tr><td><b>Smart activities</b></td><td>When a form is closed with nothing planned, they suggest a Contact client activity due in 3 business days</td><td>On by default, Deals settings</td></tr>\n<tr><td><b>Automation rules</b></td><td>Create an activity automatically when a deal reaches a stage</td><td>CRM, Deals, Automation rules</td></tr>\n</tbody></table>\n<p class=\"note\">Based on the Bitrix24 Helpdesk articles Control deals in work (updated 21.12.2026), Activities view, How counters work in CRM and Smart activities in CRM (updated between 05.10 and 15.11.2026), checked on 29 December 2026. Availability depends on your Bitrix24 plan.</p>\n<!--cta-->\n<h2>A rep starts the day in the Activities view</h2>\n<ol>\n<li>Open CRM, Deals and switch to the Activities view. Start with Overdue: either do it today or reschedule it honestly with a new date.</li>\n<li>Then the green counters. These are inbound items with no due date: a missed call, a new email, a client message. The counter stays on until the activity is completed.</li>\n<li>Next, work through the Today column in time order: calls, meetings, documents to send.</li>\n<li>If today is empty, open the Kanban and go through the working stages from the top. Do not close a card until it has a next step.</li>\n</ol>\n<p>When an activity falls due, the deal jumps to the top of its Kanban column and the rep gets a notification. Dragging works in the Activities view too: a deal with nothing planned gets a new activity dated to the target column, and a deal with a plan has its nearest due date moved. You cannot drag cards into Overdue or Without activities.</p>\n<h2>The manager reviews empty deals, not call counts</h2>\n<p>Once a week the manager opens the deal list filtered by No activities and Overdue and looks at it rep by rep. Those two numbers say more than any call report: how many clients nobody is working on right now, and how many promises have already been broken. Go through them deal by deal in the team meeting rather than in general terms.</p>\n<p>CRM settings also offer a counter mode: by the person responsible for the deal or by the person responsible for the activity. The first shows a rep every activity on their clients, including colleagues, while the second shows only their own. The first works better for managers and for teams that share clients.</p>\n<p>Two mistakes come up again and again. One is a meaningless Contact activity on every deal just to keep the counter quiet. The other is a due date a month out on a hot deal. Both show up in conversation, when the rep cannot say what they will actually do. If reps do not log activities at all, the cause usually runs deeper, and our guide <a href=\"/journal/why-sales-team-not-using-crm\">on why sales teams do not use the CRM</a> walks through it.</p>\n<h2>Your working week and holidays need to be in the portal</h2>\n<p>A due date of 3 business days only helps if the portal knows your business days. Working hours, weekends and company holidays are set in the general Bitrix24 calendar settings. If you work Monday to Friday, or have a working Saturday, and the portal says otherwise, activities will land on days off. Test it on a dummy deal: see where a due date set on a Thursday ends up, and add the Eid holidays in advance.</p>\n<p>There is also a technical ceiling: a portal holds up to 50,000 activities at a time, or 100,000 on Enterprise. Past the limit the counters stop working until old activities are completed or deleted. So close activities rather than letting them pile up. Note that replying to a client email does not complete the activity; that still has to be done by hand.</p>\n<p>Once the habit has stuck, some of this can go to automation: an activity for the rep when an enquiry arrives, and one for the manager when a deal stalls at a stage. Our guide <a href=\"/journal/bitrix24-first-automation-rules\">to the first Bitrix24 automation rules</a> covers the setup. What from a call should reach the deal card, so the next step actually makes sense, is covered in our news piece <a href=\"/news/chto-teryaetsya-mezhdu-zvonkom-i-kartochkoy-sdelki\">on what gets lost between the call and the deal card</a>.</p>\n<h2>An illustrative example: how long it takes</h2>\n<p>A fictional team of 5 reps has 300 open deals; the numbers are made up for the calculation. The No activities filter shows 60 deals, or 20%. Setting a next step on each takes about 2 minutes, so 120 minutes, a one-off 2 hours for the whole team. After that, a daily check of 10 minutes per rep comes to 50 minutes a day for the team.</p>\n<p>If configuring the view, the counters, the working calendar and one automation rule, plus a short training session, takes, say, 3 hours, at AED 200 an hour that is AED 600. Our rates are on the <a href=\"/ceny\">pricing in AED</a> page, role-based training is described on our <a href=\"/bitrix-training\">Bitrix24 training</a> page, and if you are not sure where to start, a <a href=\"/bitrix-audit\">portal audit</a> is the place. When a rep leaves, deals with activities are far easier to hand over, as our guide <a href=\"/journal/crm-handover-sales-rep-leaves\">on client handover</a> shows.</p>",
+  "mid": [
+   "We will put your activities in order",
+   "We will find deals with no next step, set up the Activities view, counters and working calendar, and train reps on the morning check. AED 200 an hour, with the scope agreed before we start",
+   "Review my portal"
+  ],
+  "faq": [
+   [
+    "What counts as a next step on a deal?",
+    "A specific action with a date and an owner: a call about the quote on Thursday, the contract sent by Friday. Thinking it over or waiting for a reply does not count, because there is nothing to check."
+   ],
+   [
+    "How do I find deals with no activities in Bitrix24?",
+    "In the deal list or Kanban open the filter and choose No activities in the Activities field. In the Activities view the same deals sit in the Without activities column."
+   ],
+   [
+    "Why does Bitrix24 suggest an activity when I close a deal form?",
+    "These are smart activities: if a deal has no planned or inbound activities, the CRM suggests a Contact client activity due in 3 business days. They are on by default and can be switched off in the section settings."
+   ],
+   [
+    "Why does the counter only light up 15 minutes before the due time?",
+    "That is the default. The reminder time can be changed in CRM settings, and you can pick your own for a single activity, for example one hour before a call."
+   ],
+   [
+    "What is the difference between an activity and a task in the CRM?",
+    "An activity is something the rep does with the client: a call, a meeting, an email. A task is an assignment with an owner and a status, such as preparing a contract. Tasks from closed deals do not show up in CRM counters."
+   ]
+  ],
+  "cta": [
+   "No deal without a next step",
+   "Tell us how many reps and open deals you have. We will show you how to find the deals with no activity and close that gap within a week"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "First 5 automation rules for a UAE sales team in Bitrix24"
+   ],
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Lead response speed: how to answer first in WhatsApp"
+   ],
+   [
+    "/journal/crm-handover-sales-rep-leaves",
+    "CRM handover when a sales rep leaves: a two-week plan and the steps in Bitrix24"
+   ]
+  ]
+ }
+}

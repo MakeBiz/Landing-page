@@ -74,6 +74,8 @@ Key facts:
 ## Journal: guides for UAE companies
 
 - [MakeBiz Journal](https://makebiztechnologies.com/en/journal): guides on Bitrix24 and CRM in the UAE, each with a short answer, a table and AED prices (Russian version: https://makebiztechnologies.com/journal)
+- [Next step on every deal: activities in Bitrix24](https://makebiztechnologies.com/en/journal/crm-next-step-activities-bitrix24): How to give every open deal a next step: activities with due dates, the Activities view, counters and the No activities filter in Bitrix24, 10 minutes a day.
+- [Email in Bitrix24: Gmail and Outlook in your deals](https://makebiztechnologies.com/en/journal/bitrix24-email-crm-gmail-outlook): How to connect Gmail, Outlook or your own domain email to Bitrix24 so client emails land in deals: 7 mailbox settings and what will not sync.
 - [WhatsApp chatbot or AI agent: which to choose](https://makebiztechnologies.com/en/journal/whatsapp-chatbot-or-ai-agent): A button chatbot or an AI agent on WhatsApp: a task-by-task comparison, prices in AED, illustrative payback maths, when a bot is enough and how a hybrid works.
 - [AI customer support agent on WhatsApp: how to launch](https://makebiztechnologies.com/en/journal/whatsapp-ai-customer-support): An AI support agent on WhatsApp: what to hand it, when to pass to a person under WhatsApp rules, the 24-hour window, metrics and a four-week launch plan.
 - [Sales KPIs for a UAE sales team: 8 metrics](https://makebiztechnologies.com/en/journal/sales-kpis-uae-team): Sales KPIs for a UAE sales team: eight metrics with formulas, where to find the data in the CRM, how often to check them, WhatsApp and AED points, an example.

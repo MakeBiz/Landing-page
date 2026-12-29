@@ -1,0 +1,114 @@
+{
+ "slug": "bitrix24-email-crm-gmail-outlook",
+ "date": "2026-12-29",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Почта в Битрикс24: Gmail и Outlook в сделках | MakeBiz",
+  "desc": "Как подключить Gmail, Outlook или почту на своём домене к Битрикс24, чтобы письма клиентов попадали в сделки: 7 настроек ящика и что не синхронизируется.",
+  "h1": "Почта в CRM Битрикс24: как подключить Gmail или Outlook, чтобы письма клиентов попадали в сделки",
+  "crumb": "Почта в CRM Битрикс24",
+  "lead": "В ОАЭ клиент охотно пишет в WhatsApp, но КП, счета, договоры и согласования всё равно идут по почте. Если почта живёт только в ящике менеджера, в сделке видна половина истории. Разбираем, как подключить ящики к Битрикс24, какие настройки решают, что попадёт в CRM, и почему часть писем туда не доезжает.",
+  "answer": "Почту подключают к Битрикс24 в разделе «Почта»: Gmail, Outlook и Office 365 через вход в аккаунт, почту на своём домене у хостинга через IMAP и SMTP. При подключении задают 7 настроек ящика, и главная из них интеграция с CRM: письма клиентов попадают в карточки, а для нового адреса создаётся лид или контакт. Почта работает только на платных тарифах Битрикс24.",
+  "body": "<h2>Почта в CRM нужна даже там, где все пишут в WhatsApp</h2>\n<p>Переписка в мессенджере быстрая, но документы в B2B ходят письмами: запрос цены, КП, счёт, правки к договору, подтверждение заказа от отдела закупок клиента. Когда ящик подключён к CRM, входящее письмо клиента попадает в таймлайн сделки и создаёт дело, подсвеченное жёлтым, поэтому его не пропустят. Ответ из карточки сохраняется там же.</p>\n<p>Есть и вторая причина. В разделе «Почта» письма хранятся ограниченный срок, он зависит от тарифа. А письмо, сохранённое в CRM, остаётся в деле сделки копией с текстом и вложениями и после этого срока. Если менеджер уйдёт, вся переписка с клиентом останется в карточке, а не в его ящике.</p>\n<h2>Как подключить ящик: три способа</h2>\n<table><thead><tr><th>Способ</th><th>Когда подходит</th><th>Что нужно</th></tr></thead><tbody>\n<tr><td><b>Вход в аккаунт (OAuth)</b></td><td>Gmail и Google Workspace, Outlook, Office 365</td><td>Войти в аккаунт и разрешить доступ приложению Bitrix24 Connector, пароль в Битрикс24 не передаётся</td></tr>\n<tr><td><b>Пароль приложения</b></td><td>Почтовые сервисы, где включена двухэтапная защита: Yahoo, Aol и другие</td><td>Создать пароль приложения в настройках почтового сервиса</td></tr>\n<tr><td><b>IMAP и SMTP</b></td><td>Почта на домене компании у хостинга или на своём сервере</td><td>Адреса серверов IMAP и SMTP, порты, адрес ящика и пароль</td></tr>\n</tbody></table>\n<p class=\"note\">По справке Битрикс24 «Connect mailboxes to Bitrix24», «Connect Gmail mailbox to Bitrix24», «Bitrix24 Mail» и «FAQ: Mail in CRM» (обновлены 05-06.10.2026), сверено 29 декабря 2026 года. Названия настроек даны по английскому интерфейсу.</p>\n<p>Сам домен к Битрикс24 напрямую не подключается: домен сначала подключают к почтовому сервису, а уже ящик к порталу. Ящик можно подключить и из мобильного приложения, в том числе прямо из карточки CRM при отправке письма.</p>\n<h2>Семь настроек ящика, которые решают, что попадёт в CRM</h2>\n<ol>\n<li><b>Период загрузки.</b> За какой срок подтянуть старые письма, например за последние 7 дней. Для нового портала обычно хватает месяца-двух переписки по открытым сделкам.</li>\n<li><b>Дневной лимит отправки.</b> Защищает от превышения лимитов почтового сервиса и тарифа и от попадания в спам.</li>\n<li><b>Интеграция с CRM.</b> Что создавать из письма с нового адреса: лид или контакт, и кто из сотрудников их получает.</li>\n<li><b>Интеграция с календарём.</b> Приглашения на встречи из писем появляются в календаре Битрикс24.</li>\n<li><b>Пользователи ящика.</b> Кто из сотрудников читает и отправляет письма с этого адреса.</li>\n<li><b>Папки синхронизации.</b> Какие папки загружать, например только «Входящие».</li>\n<li><b>Служебные папки.</b> Куда класть отправленные, удалённые и спам. Если папкой для спама указаны «Входящие», входящие письма не будут сохраняться в CRM автоматически.</li>\n</ol>\n<!--cta-->\n<h2>Личный ящик или общий sales@</h2>\n<p>Обычно подключают оба: личные ящики менеджеров и общий ящик заявок, к которому дают доступ нескольким сотрудникам. Общий ящик создаёт лиды или контакты по новым адресам, личный ведёт переписку по сделкам менеджера.</p>\n<p>Для общего ящика важна опция Route emails from existing clients to assigned CRM managers. Если в очереди распределения у клиента есть ответственный, новое письмо прикрепится к существующей карточке. Если нет, каждое письмо создаст новый лид, и у одного клиента появится несколько записей. Как потом искать и объединять такие записи, в гайде <a href=\"/journal/crm-duplicate-contacts-merge\">о дублях контактов</a>.</p>\n<p>Второй источник дублей это отправка писем на адреса не из CRM. Если менеджер пишет на адрес из общего списка почтовых контактов, а не контакту в карточке, Битрикс24 создаст новый контакт. Чтобы этого не было, в прочих настройках CRM выключают опцию Allow sending emails to any addresses.</p>\n<h2>Что не попадёт в CRM, даже если всё подключено</h2>\n<table><thead><tr><th>Что происходит</th><th>Почему</th><th>Что сделать</th></tr></thead><tbody>\n<tr><td><b>Письма из подпапок не видны</b></td><td>Подпапки Gmail и Outlook не синхронизируются</td><td>Держать клиентскую почту в основных папках</td></tr>\n<tr><td><b>Письмо коллеге не сохранилось</b></td><td>В CRM сохраняются только письма клиентов, переписка пользователей портала нет</td><td>Внутреннее обсуждение вести в чате или задаче</td></tr>\n<tr><td><b>Входящие не доходят до сделки</b></td><td>Папка спама указана как «Входящие»</td><td>Выбрать для спама отдельную папку</td></tr>\n<tr><td><b>Почта перестала обновляться</b></td><td>В портал никто не заходит, или закончился пробный период</td><td>Проверить тариф, синхронизация идёт, пока портал в работе</td></tr>\n<tr><td><b>Нельзя отправить письмо из сделки</b></td><td>К сделке не привязан контакт или компания с email</td><td>Добавить контакт клиента в карточку</td></tr>\n</tbody></table>\n<h2>Письма из сделки: КП, счёт и следующий шаг</h2>\n<p>Из карточки сделки письмо отправляют кнопкой в таймлайне, частые ответы удобно держать шаблонами. Важное письмо, например принятое КП, можно закрепить вверху таймлайна. После отправки КП сразу ставят дело на звонок по нему. Как собрать и отправить КП прямо из сделки, в гайде <a href=\"/journal/bitrix24-quote-from-deal\">о коммерческом предложении из сделки</a>, а почему у каждой сделки должен быть следующий шаг, в гайде <a href=\"/journal/crm-next-step-activities-bitrix24\">о делах в Битрикс24</a>.</p>\n<p>Две оговорки. Gmail ограничивает число отправок, поэтому для рассылок ящик менеджера не используют. Доставка через почтовые очереди может занять до часа и не гарантирована, срочное лучше продублировать звонком или в WhatsApp.</p>\n<h2>Условный пример: отдел из 4 менеджеров</h2>\n<p>Условная компания в Дубае, цифры вымышлены для расчёта: 4 личных ящика менеджеров в Google Workspace и общий sales@, всего 5 ящиков. Подключение, интеграция с CRM и папки, например, по 30 минут на ящик: 2,5 часа. Ещё час на правила распределения, опцию для существующих клиентов и проверку на тестовых письмах. Всего 3,5 часа, по ставке 200 AED в час это 700 AED. Такие работы входят и в пакет поддержки: 5 часов в месяц за 1 250 AED, подробнее на странице <a href=\"/bitrix-support\">поддержки Битрикс24</a>, все цены на странице <a href=\"/ceny\">цен в AED</a>.</p>\n<p>Лицензия оплачивается отдельно. Почта есть только на платных тарифах, число ящиков на сотрудника зависит от тарифа, а на странице цен bitrix24.ae пункт Email integration указан с тарифа Standard. Какой тариф нужен под ваш отдел, разобрано на странице <a href=\"/bitrix-licenses\">лицензий Битрикс24</a>.</p>",
+  "mid": [
+   "Подключим почту отдела к CRM",
+   "Личные ящики и общий sales@, интеграция с CRM, распределение писем и защита от дублей, проверка на тестовых письмах. 200 AED в час или в пакете поддержки от 1 250 AED",
+   "Подключить почту"
+  ],
+  "faq": [
+   [
+    "Можно ли подключить корпоративную почту на своём домене?",
+    "Да. Если почта домена работает в Google Workspace или Microsoft 365, ящик подключают через вход в аккаунт. Если у хостинга или на своём сервере, через IMAP и SMTP: нужны адреса серверов, порты и пароль ящика."
+   ],
+   [
+    "Почему письма клиента не появляются в сделке?",
+    "Чаще всего папкой для спама выбраны «Входящие», письмо лежит в подпапке или в ящике выключена интеграция с CRM. Ещё одна причина: письмо пришло от сотрудника портала, такие письма в CRM не сохраняются."
+   ],
+   [
+    "Что будет с письмами, если менеджер уволится?",
+    "Письма, сохранённые в CRM, остаются в таймлайне сделок копиями с вложениями, даже когда срок хранения в разделе «Почта» истёк. Поэтому интеграцию с CRM включают с первого дня работы ящика."
+   ],
+   [
+    "Можно ли делать рассылки через Gmail в Битрикс24?",
+    "Не стоит: у Gmail есть лимиты отправки, а в настройках ящика задают дневной лимит, чтобы не попасть в спам. Для рассылок используют отдельные инструменты."
+   ],
+   [
+    "Сколько стоит подключить почту к Битрикс24?",
+    "Работа идёт по ставке 200 AED в час или в пакете поддержки от 1 250 AED в месяц. Лицензия Битрикс24 оплачивается отдельно, почта работает только на платных тарифах."
+   ]
+  ],
+  "cta": [
+   "Вся переписка с клиентом в одной карточке",
+   "Напишите, какой почтой вы пользуетесь и сколько ящиков у отдела продаж. Скажем, как подключить их к Битрикс24 без дублей и потерянных писем"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-quote-from-deal",
+    "Как отправить коммерческое предложение из сделки в Битрикс24"
+   ],
+   [
+    "/journal/crm-duplicate-contacts-merge",
+    "Дубли контактов в CRM: как найти и объединить в Битрикс24"
+   ],
+   [
+    "/journal/crm-next-step-activities-bitrix24",
+    "Следующий шаг по каждой сделке: как вести дела в Битрикс24, чтобы не терять клиентов"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Email in Bitrix24: Gmail and Outlook in your deals | MakeBiz",
+  "desc": "How to connect Gmail, Outlook or your own domain email to Bitrix24 so client emails land in deals: 7 mailbox settings and what will not sync.",
+  "h1": "Email in Bitrix24 CRM: how to connect Gmail or Outlook so client emails land in your deals",
+  "crumb": "Email in Bitrix24 CRM",
+  "lead": "Clients in the UAE are happy to message on WhatsApp, yet quotes, invoices, contracts and approvals still travel by email. If email lives only in the rep inbox, the deal shows half the story. Here is how to connect mailboxes to Bitrix24, which settings decide what reaches the CRM, and why some emails never make it there.",
+  "answer": "Mailboxes are connected in the Bitrix24 Webmail section: Gmail, Outlook and Office 365 by signing in to the account, and domain email hosted elsewhere over IMAP and SMTP. Each mailbox has 7 settings, and the one that matters most is CRM integration: client emails land in the right records, and a new address creates a lead or a contact. Email is only available on paid Bitrix24 plans.",
+  "body": "<h2>You need email in the CRM even when everyone is on WhatsApp</h2>\n<p>Messaging is quick, but B2B documents still move by email: a price request, a quote, an invoice, contract edits, an order confirmation from the client procurement team. Once a mailbox is connected to the CRM, an incoming client email appears in the deal timeline and creates an activity highlighted in yellow, so nobody misses it. Replies sent from the record are saved there too.</p>\n<p>There is a second reason. Emails in the Webmail section are kept for a limited time that depends on your plan. An email saved to the CRM, however, stays in the deal activity as a copy with its text and attachments after that period ends. If a rep leaves, the whole conversation with the client stays in the record rather than in their inbox.</p>\n<h2>Three ways to connect a mailbox</h2>\n<table><thead><tr><th>Method</th><th>When it fits</th><th>What you need</th></tr></thead><tbody>\n<tr><td><b>Account sign-in (OAuth)</b></td><td>Gmail and Google Workspace, Outlook, Office 365</td><td>Sign in and grant access to the Bitrix24 Connector app; your password is never passed to Bitrix24</td></tr>\n<tr><td><b>App password</b></td><td>Services with two-step verification such as Yahoo, Aol and others</td><td>Create an app password in the email service settings</td></tr>\n<tr><td><b>IMAP and SMTP</b></td><td>Company domain email with a hosting provider or on your own server</td><td>IMAP and SMTP server addresses, ports, the mailbox address and password</td></tr>\n</tbody></table>\n<p class=\"note\">Based on the Bitrix24 Helpdesk articles Connect mailboxes to Bitrix24, Connect Gmail mailbox to Bitrix24, Bitrix24 Mail and FAQ: Mail in CRM (updated 05-06.10.2026), checked on 29 December 2026.</p>\n<p>A domain cannot be connected to Bitrix24 directly: you connect the domain to an email service first, then the mailbox to the portal. Mailboxes can also be connected from the mobile app, including straight from a CRM record when sending an email.</p>\n<h2>Seven mailbox settings that decide what reaches the CRM</h2>\n<ol>\n<li><b>Import period.</b> How far back to pull existing email, for example the last 7 days. For a new portal a month or two of correspondence on open deals is usually enough.</li>\n<li><b>Daily sending limit.</b> Keeps you within the email service and plan limits and out of spam folders.</li>\n<li><b>CRM integration.</b> What to create from an email sent from a new address, a lead or a contact, and which employees receive them.</li>\n<li><b>Calendar integration.</b> Meeting invitations from emails appear in the Bitrix24 calendar.</li>\n<li><b>Mailbox users.</b> Which employees read and send email from this address.</li>\n<li><b>Folders to sync.</b> Which folders to load, for example the Inbox only.</li>\n<li><b>Special folders.</b> Where sent, deleted and spam emails go. If the Inbox is set as the spam folder, incoming emails will not be saved to the CRM automatically.</li>\n</ol>\n<!--cta-->\n<h2>Personal mailboxes or a shared sales@</h2>\n<p>Most teams connect both: personal mailboxes for each rep and a shared enquiries mailbox that several people can access. The shared one creates leads or contacts from new addresses, while personal ones carry the correspondence on each rep deals.</p>\n<p>For a shared mailbox, one option matters: Route emails from existing clients to assigned CRM managers. If the distribution queue has a responsible person for that client, a new email attaches to the existing record. If not, every email creates a new lead and one client ends up with several records. How to find and merge those afterwards is covered in our guide <a href=\"/journal/crm-duplicate-contacts-merge\">on duplicate contacts</a>.</p>\n<p>The other source of duplicates is sending to addresses outside the CRM. If a rep emails an address from the general list of email contacts rather than the contact on the record, Bitrix24 creates a new contact. To prevent that, switch off Allow sending emails to any addresses in the other CRM settings.</p>\n<h2>What will not reach the CRM even when everything is connected</h2>\n<table><thead><tr><th>What happens</th><th>Why</th><th>What to do</th></tr></thead><tbody>\n<tr><td><b>Emails in subfolders are missing</b></td><td>Gmail and Outlook subfolders do not sync</td><td>Keep client email in the main folders</td></tr>\n<tr><td><b>An email to a colleague was not saved</b></td><td>Only client emails are saved to the CRM, not mail between portal users</td><td>Discuss internally in a chat or task</td></tr>\n<tr><td><b>Incoming email never reaches the deal</b></td><td>The Inbox is set as the spam folder</td><td>Choose a separate spam folder</td></tr>\n<tr><td><b>Email stopped updating</b></td><td>Nobody has logged in to the portal, or the trial has ended</td><td>Check the plan; sync runs while the portal is in use</td></tr>\n<tr><td><b>Cannot send email from a deal</b></td><td>No contact or company with an email address is linked to the deal</td><td>Add the client contact to the record</td></tr>\n</tbody></table>\n<h2>Email from the deal: quote, invoice and the next step</h2>\n<p>Emails go out from the deal timeline, and frequent replies are easiest to keep as templates. An important email, such as an accepted quote, can be pinned to the top of the timeline. As soon as the quote is sent, schedule an activity to call about it. Building and sending a quote from the deal is covered in our guide <a href=\"/journal/bitrix24-quote-from-deal\">on quotes from a deal</a>, and why every deal needs a next step in our guide <a href=\"/journal/crm-next-step-activities-bitrix24\">on activities in Bitrix24</a>.</p>\n<p>Two caveats. Gmail caps how much you can send, so a rep mailbox is not the tool for campaigns. Delivery through mail server queues can take up to an hour and is not guaranteed, so anything urgent is worth a call or a WhatsApp message as well.</p>\n<h2>An illustrative example: a team of 4 reps</h2>\n<p>A fictional company in Dubai, with numbers made up for the calculation: 4 personal mailboxes on Google Workspace plus a shared sales@, 5 mailboxes in all. Connection, CRM integration and folders take, say, 30 minutes per mailbox: 2.5 hours. Another hour goes on distribution rules, the existing clients option and testing with sample emails. That is 3.5 hours, or AED 700 at AED 200 an hour. Work like this also fits into a support package of 5 hours a month for AED 1,250, described on our <a href=\"/bitrix-support\">Bitrix24 support</a> page, with all rates on the <a href=\"/ceny\">pricing in AED</a> page.</p>\n<p>The licence is paid separately. Email is only on paid plans, the number of mailboxes per employee depends on the plan, and the bitrix24.ae pricing page lists Email integration from the Standard plan. Which plan suits your team is covered on our <a href=\"/bitrix-licenses\">Bitrix24 licences</a> page.</p>",
+  "mid": [
+   "We will connect your team email to the CRM",
+   "Personal mailboxes and a shared sales@, CRM integration, email routing and duplicate protection, tested with sample emails. AED 200 an hour or within a support package from AED 1,250",
+   "Connect my email"
+  ],
+  "faq": [
+   [
+    "Can I connect company email on our own domain?",
+    "Yes. If your domain email runs on Google Workspace or Microsoft 365, connect the mailbox by signing in. If it sits with a hosting provider or on your own server, use IMAP and SMTP with the server addresses, ports and mailbox password."
+   ],
+   [
+    "Why are client emails not showing up in the deal?",
+    "Most often the Inbox is set as the spam folder, the email sits in a subfolder, or CRM integration is switched off for the mailbox. Another reason: the email came from a portal user, and those are not saved to the CRM."
+   ],
+   [
+    "What happens to the emails when a rep leaves?",
+    "Emails saved to the CRM stay in the deal timelines as copies with attachments, even after the Webmail retention period ends. That is why CRM integration should be on from the first day a mailbox is used."
+   ],
+   [
+    "Can I send email campaigns through Gmail in Bitrix24?",
+    "Better not: Gmail has sending limits, and the mailbox settings include a daily limit to keep you out of spam folders. Use dedicated tools for campaigns."
+   ],
+   [
+    "How much does it cost to connect email to Bitrix24?",
+    "The work is billed at AED 200 an hour or covered by a support package from AED 1,250 a month. The Bitrix24 licence is paid separately, and email only works on paid plans."
+   ]
+  ],
+  "cta": [
+   "Every client email in one record",
+   "Tell us which email service you use and how many mailboxes your sales team has. We will tell you how to connect them to Bitrix24 without duplicates or lost emails"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-quote-from-deal",
+    "How to send a quote from a deal in Bitrix24"
+   ],
+   [
+    "/journal/crm-duplicate-contacts-merge",
+    "Duplicate contacts in CRM: how to find and merge them in Bitrix24"
+   ],
+   [
+    "/journal/crm-next-step-activities-bitrix24",
+    "A next step on every deal: how to run activities in Bitrix24 so clients do not slip away"
+   ]
+  ]
+ }
+}

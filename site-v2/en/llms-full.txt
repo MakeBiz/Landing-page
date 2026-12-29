@@ -4695,50 +4695,15 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 54 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
-Messaging Analytics Bitrix24 AI agents Calls Documents Automation Training Real estate Licences
-## Messaging
-### Button chatbot or AI agent on WhatsApp: how to choose by task
-A button chatbot or an AI agent on WhatsApp: a task-by-task comparison, prices in AED, illustrative payback maths, when a bot is enough and how a hybrid works.
-26 December 2026 · 5 min
-### AI customer support agent on WhatsApp: what to hand it and when to call a person
-An AI support agent on WhatsApp: what to hand it, when to pass to a person under WhatsApp rules, the 24-hour window, metrics and a four-week launch plan.
-26 December 2026 · 5 min
-### Lead response speed: how to answer first in WhatsApp
-How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
-1 December 2026 · 7 min
-### WhatsApp Business API or WhatsApp Web in your CRM
-WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
-10 November 2026 · 7 min
-## Analytics
-### Sales KPIs for a UAE team: eight metrics, formulas and where to find them in the CRM
-Sales KPIs for a UAE sales team: eight metrics with formulas, where to find the data in the CRM, how often to check them, WhatsApp and AED points, an example.
-26 December 2026 · 5 min
-### Quarterly sales plan in CRM: how to split it by month and by rep
-How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
-22 December 2026 · 9 min
-### Sales analytics software: how to choose one for your team
-Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
-21 December 2026 · 5 min
-### Deal loss reasons in CRM: how to set them up and use them
-Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
-15 December 2026 · 8 min
-### Owner dashboard: what to track every week
-An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
-8 December 2026 · 8 min
-### Sales forecasting from CRM data
-Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
-11 November 2026 · 7 min
-### End-to-end marketing analytics: from ad click to payment
-End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
-11 November 2026 · 7 min
-### Why CRM reports lie and how to fix them
-Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
-11 November 2026 · 7 min
-### BI implementation: stages, timeline and roles
-BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
-11 November 2026 · 7 min
+The MakeBiz Technologies journal has 56 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+Bitrix24 Messaging Analytics AI agents Calls Documents Automation Training Real estate Licences
 ## Bitrix24
+### A next step on every deal: how to run activities in Bitrix24 so clients do not slip away
+How to give every open deal a next step: activities with due dates, the Activities view, counters and the No activities filter in Bitrix24, 10 minutes a day.
+29 December 2026 · 9 min
+### Email in Bitrix24 CRM: how to connect Gmail or Outlook so client emails land in your deals
+How to connect Gmail, Outlook or your own domain email to Bitrix24 so client emails land in deals: 7 mailbox settings and what will not sync.
+29 December 2026 · 8 min
 ### CRM handover when a sales rep leaves: a two-week plan and the steps in Bitrix24
 How to hand over customers when a sales rep leaves: a two-week plan, the deal note, what to do in Bitrix24, a company WhatsApp number and an example.
 26 December 2026 · 5 min
@@ -4790,6 +4755,47 @@ CRM for a UAE car service centre: bay bookings, vehicle history, WhatsApp servic
 ### How to choose a Bitrix24 partner in the UAE
 Choosing a Bitrix24 partner in the UAE: vendor directory listing, contract and AED invoices, a fixed estimate, access ownership, support. 8 checks and a table.
 10 November 2026 · 7 min
+## Messaging
+### Button chatbot or AI agent on WhatsApp: how to choose by task
+A button chatbot or an AI agent on WhatsApp: a task-by-task comparison, prices in AED, illustrative payback maths, when a bot is enough and how a hybrid works.
+26 December 2026 · 5 min
+### AI customer support agent on WhatsApp: what to hand it and when to call a person
+An AI support agent on WhatsApp: what to hand it, when to pass to a person under WhatsApp rules, the 24-hour window, metrics and a four-week launch plan.
+26 December 2026 · 5 min
+### Lead response speed: how to answer first in WhatsApp
+How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
+1 December 2026 · 7 min
+### WhatsApp Business API or WhatsApp Web in your CRM
+WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
+10 November 2026 · 7 min
+## Analytics
+### Sales KPIs for a UAE team: eight metrics, formulas and where to find them in the CRM
+Sales KPIs for a UAE sales team: eight metrics with formulas, where to find the data in the CRM, how often to check them, WhatsApp and AED points, an example.
+26 December 2026 · 5 min
+### Quarterly sales plan in CRM: how to split it by month and by rep
+How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
+22 December 2026 · 9 min
+### Sales analytics software: how to choose one for your team
+Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
+21 December 2026 · 5 min
+### Deal loss reasons in CRM: how to set them up and use them
+Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
+15 December 2026 · 8 min
+### Owner dashboard: what to track every week
+An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
+8 December 2026 · 8 min
+### Sales forecasting from CRM data
+Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
+11 November 2026 · 7 min
+### End-to-end marketing analytics: from ad click to payment
+End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
+11 November 2026 · 7 min
+### Why CRM reports lie and how to fix them
+Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
+11 November 2026 · 7 min
+### BI implementation: stages, timeline and roles
+BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
+11 November 2026 · 7 min
 ## AI agents
 ### AI receptionist for missed calls: call-backs, WhatsApp and a lead in the CRM
 An AI receptionist for missed calls: call-back tasks, a WhatsApp template message, a lead in the CRM, illustrative maths on lost revenue and prices in AED.
@@ -4869,6 +4875,129 @@ Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documen
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/crm-next-step-activities-bitrix24
+Title: Next step on every deal: activities in Bitrix24 | MakeBiz
+
+Journal · Bitrix24
+# A next step on every deal: how to run activities in Bitrix24 so clients do not slip away
+Deals are rarely lost in the negotiation itself. They are lost in the silence afterwards: the quote goes out, the rep waits to hear back, and three weeks later the deal has quietly gone cold. A simple rule, every open deal has an activity with a due date, closes that gap, and Bitrix24 can hold the line for you.
+To stop losing clients between touches, every open deal in Bitrix24 needs a planned activity: a specific action, a due date and an owner. Reps start the day in the Activities view on the Today column, and the manager reviews deals with no activities once a week. If a rep closes a deal form with nothing planned, Bitrix24 suggests an activity due in 3 business days.
+MakeBiz Technologies · 29 December 2026 · 9 min read
+## A deal with no next step goes cold
+A next step is not to think it over or to wait for a reply. It is an action with a date and a person attached: call about the quote on Thursday at 11:00, send the contract to the client legal team by Friday, meet on site on the 14th. As long as a deal has an activity like that, the CRM will bring it back. Without one, the deal lives only in the rep memory, and memory loses to fifty open clients every time.
+So the rule for the sales team is simple: an open deal without a planned activity is a mistake to be fixed the same day. Finish one activity, schedule the next. The only exception is a closed deal, won or lost.
+## What the next step looks like at each stage
+| Stage | Next step | Due
+| New enquiry | First call or WhatsApp message | Within the same working hour
+| Qualification | Call or meeting to pin down the need and budget | 1-2 business days
+| Quote sent | Call about the quote: what is clear, what is holding them back | 2 business days after sending
+| Approval | Contact with the decision maker | The date the client gave you
+| Awaiting payment | Check payment and chase the invoice | The invoice due date
+| Client postponed | Pick the conversation back up | The date the client named, not in a month or so
+The stages and timings are a MakeBiz template for B2B sales; adjust them to your own sales cycle. Timings are in your company business days.
+The first row has a guide of its own: how to answer WhatsApp enquiries before your competitors do, in our piece on lead response time .
+## What Bitrix24 gives you for this
+| Tool | What it does | Where to find it
+| Activities view | Sorts deals into Overdue, Today, This week, Next week, Without activities and Over two weeks by the nearest activity due date | CRM, Deals, view switcher
+| Counters | Red lights up 15 minutes before an activity is due; green flags unhandled inbound items such as a call, an email or a message | Cards in Kanban and list view
+| Activity filter | Inbound, For today, Overdue (more than 24 hours late), No activities, Pressing | Search bar, Activities field
+| Smart activities | When a form is closed with nothing planned, they suggest a Contact client activity due in 3 business days | On by default, Deals settings
+| Automation rules | Create an activity automatically when a deal reaches a stage | CRM, Deals, Automation rules
+Based on the Bitrix24 Helpdesk articles Control deals in work (updated 21.12.2026), Activities view, How counters work in CRM and Smart activities in CRM (updated between 05.10 and 15.11.2026), checked on 29 December 2026. Availability depends on your Bitrix24 plan.
+### We will put your activities in order
+We will find deals with no next step, set up the Activities view, counters and working calendar, and train reps on the morning check. AED 200 an hour, with the scope agreed before we start
+Review my portal
+## A rep starts the day in the Activities view
+- Open CRM, Deals and switch to the Activities view. Start with Overdue: either do it today or reschedule it honestly with a new date.
+- Then the green counters. These are inbound items with no due date: a missed call, a new email, a client message. The counter stays on until the activity is completed.
+- Next, work through the Today column in time order: calls, meetings, documents to send.
+- If today is empty, open the Kanban and go through the working stages from the top. Do not close a card until it has a next step.
+When an activity falls due, the deal jumps to the top of its Kanban column and the rep gets a notification. Dragging works in the Activities view too: a deal with nothing planned gets a new activity dated to the target column, and a deal with a plan has its nearest due date moved. You cannot drag cards into Overdue or Without activities.
+## The manager reviews empty deals, not call counts
+Once a week the manager opens the deal list filtered by No activities and Overdue and looks at it rep by rep. Those two numbers say more than any call report: how many clients nobody is working on right now, and how many promises have already been broken. Go through them deal by deal in the team meeting rather than in general terms.
+CRM settings also offer a counter mode: by the person responsible for the deal or by the person responsible for the activity. The first shows a rep every activity on their clients, including colleagues, while the second shows only their own. The first works better for managers and for teams that share clients.
+Two mistakes come up again and again. One is a meaningless Contact activity on every deal just to keep the counter quiet. The other is a due date a month out on a hot deal. Both show up in conversation, when the rep cannot say what they will actually do. If reps do not log activities at all, the cause usually runs deeper, and our guide on why sales teams do not use the CRM walks through it.
+## Your working week and holidays need to be in the portal
+A due date of 3 business days only helps if the portal knows your business days. Working hours, weekends and company holidays are set in the general Bitrix24 calendar settings. If you work Monday to Friday, or have a working Saturday, and the portal says otherwise, activities will land on days off. Test it on a dummy deal: see where a due date set on a Thursday ends up, and add the Eid holidays in advance.
+There is also a technical ceiling: a portal holds up to 50,000 activities at a time, or 100,000 on Enterprise. Past the limit the counters stop working until old activities are completed or deleted. So close activities rather than letting them pile up. Note that replying to a client email does not complete the activity; that still has to be done by hand.
+Once the habit has stuck, some of this can go to automation: an activity for the rep when an enquiry arrives, and one for the manager when a deal stalls at a stage. Our guide to the first Bitrix24 automation rules covers the setup. What from a call should reach the deal card, so the next step actually makes sense, is covered in our news piece on what gets lost between the call and the deal card .
+## An illustrative example: how long it takes
+A fictional team of 5 reps has 300 open deals; the numbers are made up for the calculation. The No activities filter shows 60 deals, or 20%. Setting a next step on each takes about 2 minutes, so 120 minutes, a one-off 2 hours for the whole team. After that, a daily check of 10 minutes per rep comes to 50 minutes a day for the team.
+If configuring the view, the counters, the working calendar and one automation rule, plus a short training session, takes, say, 3 hours, at AED 200 an hour that is AED 600. Our rates are on the pricing in AED page, role-based training is described on our Bitrix24 training page, and if you are not sure where to start, a portal audit is the place. When a rep leaves, deals with activities are far easier to hand over, as our guide on client handover shows.
+## Questions and answers
+**What counts as a next step on a deal?**
+A specific action with a date and an owner: a call about the quote on Thursday, the contract sent by Friday. Thinking it over or waiting for a reply does not count, because there is nothing to check.
+**How do I find deals with no activities in Bitrix24?**
+In the deal list or Kanban open the filter and choose No activities in the Activities field. In the Activities view the same deals sit in the Without activities column.
+**Why does Bitrix24 suggest an activity when I close a deal form?**
+These are smart activities: if a deal has no planned or inbound activities, the CRM suggests a Contact client activity due in 3 business days. They are on by default and can be switched off in the section settings.
+**Why does the counter only light up 15 minutes before the due time?**
+That is the default. The reminder time can be changed in CRM settings, and you can pick your own for a single activity, for example one hour before a call.
+**What is the difference between an activity and a task in the CRM?**
+An activity is something the rep does with the client: a call, a meeting, an email. A task is an assignment with an owner and a status, such as preparing a contract. Tasks from closed deals do not show up in CRM counters.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/bitrix24-email-crm-gmail-outlook
+Title: Email in Bitrix24: Gmail and Outlook in your deals | MakeBiz
+
+Journal · Bitrix24
+# Email in Bitrix24 CRM: how to connect Gmail or Outlook so client emails land in your deals
+Clients in the UAE are happy to message on WhatsApp, yet quotes, invoices, contracts and approvals still travel by email. If email lives only in the rep inbox, the deal shows half the story. Here is how to connect mailboxes to Bitrix24, which settings decide what reaches the CRM, and why some emails never make it there.
+Mailboxes are connected in the Bitrix24 Webmail section: Gmail, Outlook and Office 365 by signing in to the account, and domain email hosted elsewhere over IMAP and SMTP. Each mailbox has 7 settings, and the one that matters most is CRM integration: client emails land in the right records, and a new address creates a lead or a contact. Email is only available on paid Bitrix24 plans.
+MakeBiz Technologies · 29 December 2026 · 8 min read
+## You need email in the CRM even when everyone is on WhatsApp
+Messaging is quick, but B2B documents still move by email: a price request, a quote, an invoice, contract edits, an order confirmation from the client procurement team. Once a mailbox is connected to the CRM, an incoming client email appears in the deal timeline and creates an activity highlighted in yellow, so nobody misses it. Replies sent from the record are saved there too.
+There is a second reason. Emails in the Webmail section are kept for a limited time that depends on your plan. An email saved to the CRM, however, stays in the deal activity as a copy with its text and attachments after that period ends. If a rep leaves, the whole conversation with the client stays in the record rather than in their inbox.
+## Three ways to connect a mailbox
+| Method | When it fits | What you need
+| Account sign-in (OAuth) | Gmail and Google Workspace, Outlook, Office 365 | Sign in and grant access to the Bitrix24 Connector app; your password is never passed to Bitrix24
+| App password | Services with two-step verification such as Yahoo, Aol and others | Create an app password in the email service settings
+| IMAP and SMTP | Company domain email with a hosting provider or on your own server | IMAP and SMTP server addresses, ports, the mailbox address and password
+Based on the Bitrix24 Helpdesk articles Connect mailboxes to Bitrix24, Connect Gmail mailbox to Bitrix24, Bitrix24 Mail and FAQ: Mail in CRM (updated 05-06.10.2026), checked on 29 December 2026.
+A domain cannot be connected to Bitrix24 directly: you connect the domain to an email service first, then the mailbox to the portal. Mailboxes can also be connected from the mobile app, including straight from a CRM record when sending an email.
+## Seven mailbox settings that decide what reaches the CRM
+- Import period. How far back to pull existing email, for example the last 7 days. For a new portal a month or two of correspondence on open deals is usually enough.
+- Daily sending limit. Keeps you within the email service and plan limits and out of spam folders.
+- CRM integration. What to create from an email sent from a new address, a lead or a contact, and which employees receive them.
+- Calendar integration. Meeting invitations from emails appear in the Bitrix24 calendar.
+- Mailbox users. Which employees read and send email from this address.
+- Folders to sync. Which folders to load, for example the Inbox only.
+- Special folders. Where sent, deleted and spam emails go. If the Inbox is set as the spam folder, incoming emails will not be saved to the CRM automatically.
+### We will connect your team email to the CRM
+Personal mailboxes and a shared sales@, CRM integration, email routing and duplicate protection, tested with sample emails. AED 200 an hour or within a support package from AED 1,250
+Connect my email
+## Personal mailboxes or a shared sales@
+Most teams connect both: personal mailboxes for each rep and a shared enquiries mailbox that several people can access. The shared one creates leads or contacts from new addresses, while personal ones carry the correspondence on each rep deals.
+For a shared mailbox, one option matters: Route emails from existing clients to assigned CRM managers. If the distribution queue has a responsible person for that client, a new email attaches to the existing record. If not, every email creates a new lead and one client ends up with several records. How to find and merge those afterwards is covered in our guide on duplicate contacts .
+The other source of duplicates is sending to addresses outside the CRM. If a rep emails an address from the general list of email contacts rather than the contact on the record, Bitrix24 creates a new contact. To prevent that, switch off Allow sending emails to any addresses in the other CRM settings.
+## What will not reach the CRM even when everything is connected
+| What happens | Why | What to do
+| Emails in subfolders are missing | Gmail and Outlook subfolders do not sync | Keep client email in the main folders
+| An email to a colleague was not saved | Only client emails are saved to the CRM, not mail between portal users | Discuss internally in a chat or task
+| Incoming email never reaches the deal | The Inbox is set as the spam folder | Choose a separate spam folder
+| Email stopped updating | Nobody has logged in to the portal, or the trial has ended | Check the plan; sync runs while the portal is in use
+| Cannot send email from a deal | No contact or company with an email address is linked to the deal | Add the client contact to the record
+## Email from the deal: quote, invoice and the next step
+Emails go out from the deal timeline, and frequent replies are easiest to keep as templates. An important email, such as an accepted quote, can be pinned to the top of the timeline. As soon as the quote is sent, schedule an activity to call about it. Building and sending a quote from the deal is covered in our guide on quotes from a deal , and why every deal needs a next step in our guide on activities in Bitrix24 .
+Two caveats. Gmail caps how much you can send, so a rep mailbox is not the tool for campaigns. Delivery through mail server queues can take up to an hour and is not guaranteed, so anything urgent is worth a call or a WhatsApp message as well.
+## An illustrative example: a team of 4 reps
+A fictional company in Dubai, with numbers made up for the calculation: 4 personal mailboxes on Google Workspace plus a shared sales@, 5 mailboxes in all. Connection, CRM integration and folders take, say, 30 minutes per mailbox: 2.5 hours. Another hour goes on distribution rules, the existing clients option and testing with sample emails. That is 3.5 hours, or AED 700 at AED 200 an hour. Work like this also fits into a support package of 5 hours a month for AED 1,250, described on our Bitrix24 support page, with all rates on the pricing in AED page.
+The licence is paid separately. Email is only on paid plans, the number of mailboxes per employee depends on the plan, and the bitrix24.ae pricing page lists Email integration from the Standard plan. Which plan suits your team is covered on our Bitrix24 licences page.
+## Questions and answers
+**Can I connect company email on our own domain?**
+Yes. If your domain email runs on Google Workspace or Microsoft 365, connect the mailbox by signing in. If it sits with a hosting provider or on your own server, use IMAP and SMTP with the server addresses, ports and mailbox password.
+**Why are client emails not showing up in the deal?**
+Most often the Inbox is set as the spam folder, the email sits in a subfolder, or CRM integration is switched off for the mailbox. Another reason: the email came from a portal user, and those are not saved to the CRM.
+**What happens to the emails when a rep leaves?**
+Emails saved to the CRM stay in the deal timelines as copies with attachments, even after the Webmail retention period ends. That is why CRM integration should be on from the first day a mailbox is used.
+**Can I send email campaigns through Gmail in Bitrix24?**
+Better not: Gmail has sending limits, and the mailbox settings include a daily limit to keep you out of spam folders. Use dedicated tools for campaigns.
+**How much does it cost to connect email to Bitrix24?**
+The work is billed at AED 200 an hour or covered by a support package from AED 1,250 a month. The Bitrix24 licence is paid separately, and email only works on paid plans.
 
 ---
 
