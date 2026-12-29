@@ -4695,12 +4695,34 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 56 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
-Bitrix24 Messaging Analytics AI agents Calls Documents Automation Training Real estate Licences
+The MakeBiz Technologies journal has 61 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+Calls Bitrix24 AI agents Messaging Analytics Documents Automation Training Real estate Licences
+## Calls
+### Sales call scorecard: a 100-point template, weights and a worked example
+Sales call scorecard: six weighted criteria totalling 100 points, a 0-1-2 scale, a worked example, how many calls to review by hand and what matters in the UAE.
+29 December 2026 · 5 min
+### UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24
+UAE business telephony for CRM: SIP trunk or cloud PBX from du and e&, which suits a sales team, du prices as of 23 December 2026 and the Bitrix24 connection.
+23 December 2026 · 5 min
+### Call recording for business in the UAE: setup and cost
+What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
+21 December 2026 · 5 min
+### Call recording in UAE sales teams: consent and rules
+Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
+17 November 2026 · 7 min
 ## Bitrix24
+### Lead distribution rules: methods, weights and setup in Bitrix24
+Lead distribution rules for a sales team: five methods, a weighted example with 120 leads, how to set up Bitrix24 queues and rules that stop leads getting lost.
+29 December 2026 · 5 min
 ### A next step on every deal: how to run activities in Bitrix24 so clients do not slip away
 How to give every open deal a next step: activities with due dates, the Activities view, counters and the No activities filter in Bitrix24, 10 minutes a day.
 29 December 2026 · 9 min
+### Bitrix24 vs Salesforce for a mid-size company: prices, yearly cost and how to choose
+Bitrix24 vs Salesforce for a 30 to 60 person company in the UAE: licence prices as of December 2026, an illustrative yearly cost in AED and how to choose.
+29 December 2026 · 5 min
+### Bitrix24 support: how many hours a month you need and which package costs less
+Bitrix24 support in the UAE: 5, 10 and 20 hour packages in AED, how to estimate your need from a request log, which package costs less and what to ask.
+29 December 2026 · 5 min
 ### Email in Bitrix24 CRM: how to connect Gmail or Outlook so client emails land in your deals
 How to connect Gmail, Outlook or your own domain email to Bitrix24 so client emails land in deals: 7 mailbox settings and what will not sync.
 29 December 2026 · 8 min
@@ -4755,6 +4777,43 @@ CRM for a UAE car service centre: bay bookings, vehicle history, WhatsApp servic
 ### How to choose a Bitrix24 partner in the UAE
 Choosing a Bitrix24 partner in the UAE: vendor directory listing, contract and AED invoices, a fixed estimate, access ownership, support. 8 checks and a table.
 10 November 2026 · 7 min
+## AI agents
+### AI for recruitment screening: which stages to automate, time saved and the risks
+AI for recruitment screening in the UAE: which hiring stages to give to AI, an example with 300 applications, a four-step launch, risks and agent cost in AED.
+29 December 2026 · 5 min
+### AI receptionist for missed calls: call-backs, WhatsApp and a lead in the CRM
+An AI receptionist for missed calls: call-back tasks, a WhatsApp template message, a lead in the CRM, illustrative maths on lost revenue and prices in AED.
+26 December 2026 · 6 min
+### How to implement generative AI in business processes: five task types and a 50-example test
+How to implement generative AI in business processes: five task types where it helps, a test on 50 real examples, a time saving and a budget in AED.
+23 December 2026 · 5 min
+### How to choose an AI agent development company in the UAE
+How to choose an AI agent development company in the UAE: 7 weighted criteria, one demo task for every vendor, pilot terms and signs you should walk away.
+21 December 2026 · 6 min
+### Sales call analysis: what to check and how to coach
+Sales call analysis: which criteria to score, how to review a call with a rep and coach from it. Call speech analytics from AED 1,000 a month for 5,000 minutes.
+11 November 2026 · 7 min
+### Call quality control: QA team, software or both
+Call quality control: a QA specialist sampling calls or software scoring 100% of them. Do the maths in minutes. Call speech analytics from AED 1,000 a month.
+11 November 2026 · 7 min
+### How to train your team to work with AI agents
+How to train a team to work with AI agents: roles, ground rules, quality control and a plan for the first 2 weeks. Bitrix24 training at AED 200 an hour.
+11 November 2026 · 7 min
+### AI sales assistant: what it does and what it costs
+An AI sales assistant for a UAE sales team: WhatsApp replies, deal follow-up, tasks and daily chat reviews. AED 5,000 to implement, AED 500 a month support.
+11 November 2026 · 7 min
+### AI automation beyond sales: finance, procurement and hiring
+AI automation beyond sales: which finance, procurement and hiring tasks to hand to agents. One agent from AED 5,000, a team of agents AED 10,000.
+11 November 2026 · 7 min
+### AI agents for business: what is included and what it costs
+Turnkey AI agents for UAE companies: Start AED 5,000, Business AED 10,000, support at 10% a month. What each package covers and what you pay separately.
+11 November 2026 · 7 min
+### Where an AI agent fits into a business process
+Where a business process needs an AI agent, where CRM automation will do and where a person decides. One agent from AED 5,000, setup at AED 200 an hour.
+11 November 2026 · 7 min
+### AI adoption plan for a company: the first 90 days
+A 90-day AI adoption plan for a UAE company: process, owner, data, access and a pilot. One-agent pilot AED 5,000 plus AED 500 a month for support.
+11 November 2026 · 7 min
 ## Messaging
 ### Button chatbot or AI agent on WhatsApp: how to choose by task
 A button chatbot or an AI agent on WhatsApp: a task-by-task comparison, prices in AED, illustrative payback maths, when a bot is enough and how a hybrid works.
@@ -4796,50 +4855,6 @@ Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. 
 ### BI implementation: stages, timeline and roles
 BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
 11 November 2026 · 7 min
-## AI agents
-### AI receptionist for missed calls: call-backs, WhatsApp and a lead in the CRM
-An AI receptionist for missed calls: call-back tasks, a WhatsApp template message, a lead in the CRM, illustrative maths on lost revenue and prices in AED.
-26 December 2026 · 6 min
-### How to implement generative AI in business processes: five task types and a 50-example test
-How to implement generative AI in business processes: five task types where it helps, a test on 50 real examples, a time saving and a budget in AED.
-23 December 2026 · 5 min
-### How to choose an AI agent development company in the UAE
-How to choose an AI agent development company in the UAE: 7 weighted criteria, one demo task for every vendor, pilot terms and signs you should walk away.
-21 December 2026 · 6 min
-### Sales call analysis: what to check and how to coach
-Sales call analysis: which criteria to score, how to review a call with a rep and coach from it. Call speech analytics from AED 1,000 a month for 5,000 minutes.
-11 November 2026 · 7 min
-### Call quality control: QA team, software or both
-Call quality control: a QA specialist sampling calls or software scoring 100% of them. Do the maths in minutes. Call speech analytics from AED 1,000 a month.
-11 November 2026 · 7 min
-### How to train your team to work with AI agents
-How to train a team to work with AI agents: roles, ground rules, quality control and a plan for the first 2 weeks. Bitrix24 training at AED 200 an hour.
-11 November 2026 · 7 min
-### AI sales assistant: what it does and what it costs
-An AI sales assistant for a UAE sales team: WhatsApp replies, deal follow-up, tasks and daily chat reviews. AED 5,000 to implement, AED 500 a month support.
-11 November 2026 · 7 min
-### AI automation beyond sales: finance, procurement and hiring
-AI automation beyond sales: which finance, procurement and hiring tasks to hand to agents. One agent from AED 5,000, a team of agents AED 10,000.
-11 November 2026 · 7 min
-### AI agents for business: what is included and what it costs
-Turnkey AI agents for UAE companies: Start AED 5,000, Business AED 10,000, support at 10% a month. What each package covers and what you pay separately.
-11 November 2026 · 7 min
-### Where an AI agent fits into a business process
-Where a business process needs an AI agent, where CRM automation will do and where a person decides. One agent from AED 5,000, setup at AED 200 an hour.
-11 November 2026 · 7 min
-### AI adoption plan for a company: the first 90 days
-A 90-day AI adoption plan for a UAE company: process, owner, data, access and a pilot. One-agent pilot AED 5,000 plus AED 500 a month for support.
-11 November 2026 · 7 min
-## Calls
-### UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24
-UAE business telephony for CRM: SIP trunk or cloud PBX from du and e&, which suits a sales team, du prices as of 23 December 2026 and the Bitrix24 connection.
-23 December 2026 · 5 min
-### Call recording for business in the UAE: setup and cost
-What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
-21 December 2026 · 5 min
-### Call recording in UAE sales teams: consent and rules
-Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
-17 November 2026 · 7 min
 ## Documents
 ### AI document processing for procurement: from request to payment
 AI document processing for procurement: six documents in one purchase, matching order, delivery note and invoice, what people check and the cost in AED.
@@ -4875,6 +4890,139 @@ Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documen
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/sales-call-scorecard
+Title: Sales call scorecard: template, criteria and weights | MakeBiz
+
+Journal · Calls
+# Sales call scorecard: a 100-point template, weights and a worked example
+A call scorecard lets two reviewers give the same conversation the same score and shows the rep exactly what to fix. Below is a six-criterion template with weights, a worked example, how many calls you can realistically review by hand and what a UAE team should consider.
+A sales call scorecard is six to eight weighted criteria totalling 100 points: opening, discovery, solution fit, objections, next step and required items. Each criterion is rated 0, 1 or 2, and its score is the weight multiplied by the rating and divided by 2.
+MakeBiz Technologies · 29 December 2026 · 5 min read
+## Template: six criteria, 100 points
+| Criterion | What you can hear in the recording | Weight
+| Opening | Introduces self, company and purpose, checks it is a good time and which language the customer prefers | 10
+| Discovery | Open questions about the task, timing, budget and who makes the decision | 30
+| Solution fit | Talks about what the customer named, not the whole product | 15
+| Objections | Clarifies what is behind the objection, answers it and checks it is resolved | 15
+| Next step | A specific action with a date: meeting, quote, demo, and how it reaches the customer, for example on WhatsApp | 20
+| Required items | Mentions call recording where your policy requires it, states payment terms and timelines | 10
+| Total | | 100
+The weights reflect what moves a deal. In B2B sales, discovery and the next step together make up half the score. For a call that only confirms an order, the weights should be rearranged.
+## Scale and calculation
+Each criterion is scored on three levels: 0 not done, 1 partly done, 2 fully done. The criterion score is the weight multiplied by the rating and divided by 2. Three levels are simpler than a five-point scale: two reviewers give the same rating more often.
+| Criterion | Weight | Rating | Score
+| Opening | 10 | 2 | 10
+| Discovery | 30 | 1 | 15
+| Solution fit | 15 | 1 | 7.5
+| Objections | 15 | 2 | 15
+| Next step | 20 | 1 | 10
+| Required items | 10 | 2 | 10
+| Total | 100 | | 67.5
+The illustrative call scored 67.5 out of 100. The rep handled the objection well but asked few discovery questions and agreed a next step without a date. Those two criteria are what the coaching session covers. The figures are illustrative.
+### We will score every call against your scorecard
+We connect speech analytics to your call recordings and set the criteria to your script
+Discuss the setup
+## How many calls to score
+An illustrative team of four reps makes 25 calls a day each, 4 minutes on average. Over 22 working days that is 2,200 calls and 8,800 minutes of conversation a month.
+| Approach | What gets scored | Cost
+| Manual review of 5% of calls | 110 calls a month | about 27.5 reviewer hours at 15 minutes per call
+| Speech analytics | all 2,200 calls | 10,000-minute package, AED 1,700 a month
+MakeBiz Technologies speech analytics price from the pricing page, excluding VAT.
+Manual review shows a sample. Automated scoring shows every rep and every conversation, and the manager listens only to the problem calls. How the two approaches differ and how to combine them is covered in the guide on call quality control .
+## How to check that the scorecard works
+- Two reviewers score the same five calls independently.
+- If ratings on a criterion differ in more than one call out of five, rewrite it so that it can be heard in the recording.
+- Compare the average score of calls that led to a paid deal with calls that did not. If there is almost no difference, the scorecard measures the wrong things.
+- Repeat the check every quarter and after every script change.
+## What to consider in the UAE
+- Call language. Teams often speak to customers in English, Russian and Arabic. The scorecard should be the same for every language, and the reviewer must understand the language of the call.
+- Follow-up on WhatsApp. Many agreements move into chat. Check that the rep sent what was promised after the call, otherwise the next step exists only in words.
+- Call recording. Agree the rules for notifying customers about recording with your lawyer. The key points are collected in the guide on call recording in the UAE .
+## Common mistakes
+- Criteria that cannot be heard: "was confident", "showed care".
+- Twenty items instead of six to eight.
+- One scorecard for cold calls, demos and repeat customers.
+- A score without a coaching conversation.
+How to review calls with a rep and what to ask in the session is described in the guide on sales call analysis .
+## When a detailed scorecard is not needed
+If a rep makes fewer than 20 calls a week, the manager can listen to each one and use a short checklist. A weighted scorecard is needed when there are many calls, several reviewers, or scores must be comparable across reps.
+## Questions and answers
+**What is a sales call scorecard?**
+A list of six to eight weighted criteria used to rate a rep's conversation. Each criterion describes something you can hear in the recording.
+**Which criteria should it include?**
+Opening, discovery, solution fit, objection handling, a dated next step and the items your policy requires.
+**How do we calculate a call score?**
+For each criterion multiply the weight by the rating of 0, 1 or 2 and divide by 2, then add them up. The maximum is 100 points.
+**How many calls should we review manually?**
+As many as a reviewer can score without rushing. In the example above, 5% of calls take about 27.5 hours a month. To see every conversation, teams use speech analytics.
+**How much does automated call scoring cost?**
+At MakeBiz Technologies 5,000 minutes cost AED 1,000 a month, 10,000 minutes AED 1,700, and from 30,000 minutes from AED 4,000.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/lead-distribution-rules
+Title: Lead distribution rules for sales teams | MakeBiz
+
+Journal · Bitrix24
+# Lead distribution rules: methods, weights and setup in Bitrix24
+A lead nobody picks up simply waits until the customer goes elsewhere. Distribution rules decide who gets each enquiry from WhatsApp, a call, a form or email, and what happens if they do not reply. Below are five methods, an example with weights and how it is set up in Bitrix24.
+Leads are distributed in rotation, by weight, by an attribute such as language or emirate, to the owner of a known customer, or to everyone at once. Rules are usually combined. What matters is that every lead has one owner from the first minute and a response time after which it moves to the next rep.
+MakeBiz Technologies · 29 December 2026 · 5 min read
+## Five ways to distribute leads
+| Method | How it works | When it fits
+| Round robin | Each new lead goes to the next rep on the list | Reps are interchangeable and leads are similar
+| Weighted | Some reps get a larger share, for example senior ones | The team has new hires or uneven workloads
+| By attribute | Language, emirate, product, company size, source | Reps specialise
+| To the owner | A lead from a known customer goes straight to the rep who handles them | Many repeat enquiries
+| To everyone | Everyone sees the lead and the first free rep takes it | Speed matters most and the team is small
+Rules are usually combined: first check whether the customer is known, then an attribute such as language, and within a group distribute in rotation or by weight.
+## Illustrative example: 120 leads a week, four reps
+| Rep | Weight | Leads a week
+| Senior rep 1 | 30% | 36
+| Senior rep 2 | 30% | 36
+| Rep 3 | 25% | 30
+| New hire on probation | 15% | 18
+| Total | 100% | 120
+The new hire gets fewer leads while learning, and senior reps are not overloaded. After a month the weights are reviewed against each rep's conversion and response time. The figures are illustrative.
+### We will set up lead distribution
+We review your channels and team and configure Bitrix24 queues so no lead waits
+Discuss the setup
+## How to set it up in Bitrix24
+- Chats from messengers and social networks. In Open Channels you set an agent queue and a distribution mode: strictly in order, evenly or to everyone at once. You can also set how long to wait before passing the chat to the next agent if nobody replies.
+- Known customers. An Open Channel can check the customer in the CRM and route the chat to the person responsible for that customer.
+- Calls. Telephony queue groups have a distribution mode: exactly as queued, to everybody or evenly. Calls reach only employees who are online.
+- Forms and email. For CRM forms and connected mailboxes you set a responsible person or a queue of employees for new leads.
+- Custom conditions. Routing by lead fields, such as language or emirate, is done with a workflow. Availability depends on the plan.
+Based on helpdesk.bitrix24.com as of 29 December 2026: distributing inquiries from different channels, the Open Channels agent queue, telephony queue groups, assigning leads with a workflow.
+## Rules without which distribution breaks
+- Every lead has one owner from the first minute, including nights and weekends.
+- There is a response time after which the lead moves to the next rep. Without it, the lead waits for a rep who is on leave.
+- Leave and sick days remove a rep from the queue.
+- A repeat enquiry from a known customer goes to their rep, not into the rotation.
+- The manager can see leads with no reply and no next step.
+How response speed affects sales on WhatsApp is covered in the guide on lead response time . What to do with a departing rep's customers is in the guide on CRM handover when a rep leaves .
+## How to check that the rules work
+- Compare leads per rep with the weights every week.
+- Look at first response time by rep and by channel.
+- Check how many leads are left without an owner or a next activity.
+- Compare reps' conversion on the same sources: that shows who should get a larger weight.
+The first automation rules worth setting up are collected in the guide on the first five Bitrix24 automation rules .
+## When complex rules are not needed
+If the team has one or two reps or fewer than ten leads a day, one rule is enough: all leads go to one owner, and to a second person when the first is away. Complex distribution is needed when there are more than three reps, several channels and leads start getting lost between them.
+## Questions and answers
+**How should leads be distributed between reps?**
+In rotation, by weight, by an attribute such as language or product, to the owner of a known customer, or to everyone at once. These methods are usually combined.
+**What is weighted lead distribution?**
+Some reps get a larger share of leads, for example 30%, and a new hire 15%. Weights are reviewed against conversion and response time.
+**Can Bitrix24 distribute leads automatically?**
+Yes. Chats use an Open Channel queue, calls use queue groups, and forms and email use a responsible person or a queue. Custom conditions are set with a workflow.
+**What if a rep does not reply to a lead?**
+Set a response time after which the chat or lead passes to the next employee, and remove people on leave from the queue.
+**Where should a repeat enquiry go?**
+To the person responsible for that customer in the CRM, not into the general queue. That way the customer talks to someone who knows their history.
 
 ---
 
@@ -4941,6 +5089,134 @@ An activity is something the rep does with the client: a call, a meeting, an ema
 
 ---
 
+Page: https://makebiztechnologies.com/en/journal/bitrix24-vs-salesforce
+Title: Bitrix24 vs Salesforce for a mid-size company | MakeBiz
+
+Journal · Bitrix24
+# Bitrix24 vs Salesforce for a mid-size company: prices, yearly cost and how to choose
+A company of 30 to 60 people often chooses between Bitrix24 and Salesforce. The two systems price differently: one per company, the other per user. Below are licence prices from the official sites as of 29 December 2026, a yearly estimate in AED and the questions to ask before you choose.
+For a mid-size team the key difference is the pricing model: Bitrix24 sells a plan per organisation with a user limit, while Salesforce Sales Cloud charges per user. With 30 users a Bitrix24 Standard licence costs AED 4,368 a year and Salesforce Pro Suite about AED 132,210. Salesforce makes sense when the group already uses it or you have your own administrator.
+MakeBiz Technologies · 29 December 2026 · 5 min read
+## The key difference: price per company or per user
+Bitrix24 sells a cloud plan per organisation with a user limit: you can add people within the limit at no extra cost. Salesforce Sales Cloud charges per user per month. For a team of 30 to 60 people this is the main reason the budgets differ.
+| Plan | Price | How it is charged
+| Bitrix24 Standard | AED 364 a month ($99) | Per organisation, up to 50 users, billed annually
+| Bitrix24 Professional | AED 731 a month ($199) | Per organisation, up to 100 users, billed annually
+| Salesforce Starter Suite | $25 per user a month | Per user
+| Salesforce Pro Suite | $100 per user a month | Per user
+| Salesforce Core | $195 per user a month | Per user, billed annually
+Bitrix24: bitrix24.ae prices, also shown on our pricing page, billed annually. Salesforce: salesforce.com/sales/pricing as of 29 December 2026, in US dollars. Rate AED 3.6725 per dollar. Vendor prices change, so check the official sites before you decide.
+## Illustrative licence cost for a year
+We compare licences only, without implementation. A company with 30 users, and the same company a year later when it has grown to 60. The figures are illustrative, in AED.
+| Option | 30 users, monthly | 30 users, yearly | 60 users, yearly
+| Bitrix24 | 364 (Standard) | 4,368 | 8,772 (Professional)
+| Salesforce Starter Suite | about 2,754 | about 33,053 | about 66,105
+| Salesforce Pro Suite | about 11,018 | about 132,210 | about 264,420
+With 30 users, a Salesforce Pro Suite licence costs about AED 132,210 a year and Bitrix24 Standard AED 4,368. When the team grows to 60, Bitrix24 moves to Professional, while the Salesforce price grows with the number of users. This compares licences, not capabilities: the plans include different features.
+### We will compare the systems on your process
+We show Bitrix24 on your sales stages and estimate the first year in AED
+Book a demo
+## What to compare besides price
+- What one plan includes. Bitrix24 bundles tasks and projects, chats, video calls and other tools with the CRM. Salesforce has separate products for sales, service and marketing, and its sales CRM is Sales Cloud.
+- Who will administer it. Ask each contractor who will change the settings after launch, your own employee or a partner, and how many hours a month that will take.
+- What the group already uses. If head office or key customers work in Salesforce, integration and shared reporting may matter more than the price gap.
+- Channels in the UAE. Check how each system connects the WhatsApp and telephony your team uses and what that channel costs separately.
+- Interface language. Teams in Dubai often work in English and Russian, so check that the system is comfortable in both.
+## When to choose which
+| Situation | Usually fits
+| A team of 10 to 100 people needs CRM together with tasks and chats | Bitrix24
+| A limited licence budget while the team grows | Bitrix24
+| The group already runs on Salesforce | Salesforce
+| You have your own Salesforce administrator and complex sales processes | Salesforce
+What Bitrix24 implementation costs and what goes into the first year is covered in the guide on CRM implementation cost in Dubai . Which plan suits your team size is in the guide on Bitrix24 plans for 10, 25 and 50 users .
+## Common mistakes
+- Comparing the Salesforce per-user price with the Bitrix24 plan price without multiplying by the whole team.
+- Counting only the first year and forgetting that the team will grow.
+- Choosing by feature list without testing your own sales process in a demo.
+- Leaving out the cost of implementation and administration.
+A list of requirements to prepare before you ask for quotes is in the guide on the CRM requirements checklist .
+## When the comparison is not needed
+If the company already runs on one of the systems and it covers the sales process, moving for the sake of the licence price rarely pays off: data migration and retraining cost time and money. The comparison makes sense when you choose your first CRM or when the current system clearly falls short.
+## Questions and answers
+**Which is cheaper for a 30-person company: Bitrix24 or Salesforce?**
+On licences, Bitrix24: the Standard plan for up to 50 users costs AED 364 a month billed annually. Salesforce Pro Suite is $100 per user a month, about AED 11,018 a month for 30 people.
+**Why do Bitrix24 and Salesforce prices differ so much?**
+Bitrix24 sells a plan per organisation with a user limit, Salesforce charges per user. The larger the team, the bigger the gap.
+**When should we choose Salesforce?**
+When the group or key customers already work in Salesforce, you have your own administrator and complex sales processes where compatibility matters.
+**Is implementation included in the licence price?**
+No. Implementation is priced separately. Standard Bitrix24 CRM setup at MakeBiz Technologies starts from AED 10,000.
+**Where can we check current prices?**
+On the official sites: bitrix24.ae for Bitrix24 and salesforce.com/sales/pricing for Salesforce. Vendor prices change.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/bitrix24-support-hours
+Title: Bitrix24 support: how many hours a month you need | MakeBiz
+
+Journal · Bitrix24
+# Bitrix24 support: how many hours a month you need and which package costs less
+After implementation the CRM keeps changing: new fields, rules, reports and staff. That is why support is usually bought as a monthly package of hours. Below are package prices in AED, how to estimate your need from a request log and at what workload a larger package pays off.
+Most companies with 20 to 30 users need 5 to 10 hours of Bitrix24 support a month. The 5-hour package costs AED 1,250, 10 hours AED 2,300, 20 hours AED 4,200, and an hour beyond the package AED 250. The 10-hour package pays off from 10 hours a month and the 20-hour package from 18 hours.
+MakeBiz Technologies · 29 December 2026 · 5 min read
+## Packages and the price of an hour
+| Package | Monthly price | Price per hour within the package
+| 5 hours | AED 1,250 | AED 250
+| 10 hours | AED 2,300 | AED 230
+| 20 hours | AED 4,200 | AED 210
+| Hour beyond the package | AED 250 | as used
+MakeBiz Technologies prices from the pricing page, excluding VAT and licences.
+The larger the package, the cheaper the hour, but there is no point paying for hours you do not use. So first count how many hours support took in previous months.
+## How to estimate your need
+- Collect all Bitrix24 requests from the last three months: from staff, managers, chats and email.
+- Group them by type: small changes to fields and permissions, new automation rules, reports, adding users, errors.
+- Estimate how long each type took or would take.
+- Take an average month and add a buffer for the busy season.
+An illustrative log for one month at a company with 25 users:
+| Request type | Count | Hours each | Total hours
+| Small changes to fields, stages and permissions | 6 | 0.5 | 3
+| New automation rule | 2 | 1.5 | 3
+| New report for a manager | 1 | 2 | 2
+| Adding and setting up a user | 4 | 0.25 | 1
+| Total | 13 | | 9
+Nine hours a month. The figures are illustrative, your log may look different.
+### We will pick a support package
+We review your requests from recent months and suggest a package you will not overpay for
+Pick a package
+## Which package costs less at different workloads
+| Hours a month | 5-hour package + extra hours | 10-hour package | 20-hour package | Cheaper
+| 5 | 1,250 | 2,300 | 4,200 | 5 hours
+| 7 | 1,750 | 2,300 | 4,200 | 5 hours
+| 9 | 2,250 | 2,300 | 4,200 | 5 hours
+| 10 | 2,500 | 2,300 | 4,200 | 10 hours
+| 15 | 3,750 | 3,550 | 4,200 | 10 hours
+| 18 | 4,500 | 4,300 | 4,200 | 20 hours
+Amounts in AED. The 10-hour package becomes cheaper from 10 hours a month, the 20-hour package from 18 hours. In our nine-hour example it is cheaper to take 5 hours and pay for 4 extra hours: AED 2,250 against AED 2,300. If the workload grows, move to a larger package after a couple of months.
+## What support usually covers and what it does not
+- Support: changes to fields, stages and access permissions, simple automation rules, reports, answers to user questions, fixing errors.
+- A separate project: a new pipeline from scratch, an accounting system integration, data migration, complex workflows. These are estimated separately, at AED 200 per hour of work.
+What to put in the contract so the line between support and projects is clear is covered in the guide on the Bitrix24 implementation contract . How to check a contractor before signing is in the guide on choosing a Bitrix24 partner in the UAE .
+## What to ask your contractor
+- How time is counted: to the nearest 15 minutes or the nearest hour.
+- What happens to unused hours at the end of the month.
+- How long a request waits for a response and who answers.
+- Where you can see what the hours were spent on: a report per request.
+## When a support package is not needed
+If you have fewer than two or three requests a month and your own CRM administrator, paying for work as it comes is simpler. A package is useful when the CRM changes with the business every month and requests should not wait for a new estimate. The full first-year cost including support is in the guide on CRM implementation cost in Dubai .
+## Questions and answers
+**How many hours of Bitrix24 support do we need a month?**
+A company with 20 to 30 users usually needs 5 to 10 hours. A log of requests from the last three months gives a more precise answer.
+**How much does Bitrix24 support cost in the UAE?**
+At MakeBiz Technologies 5 hours cost AED 1,250 a month, 10 hours AED 2,300 and 20 hours AED 4,200. An hour beyond the package is AED 250.
+**When is a larger package worth it?**
+The 10-hour package pays off from 10 hours a month and the 20-hour package from 18 hours. Below that, a smaller package plus extra hours costs less.
+**What is not included in support?**
+Larger work: a new pipeline from scratch, accounting integration, data migration, complex workflows. These are estimated separately at AED 200 per hour.
+**Is the Bitrix24 licence included in the support price?**
+No. The licence is paid separately at the vendor price, and support prices exclude VAT.
+
+---
+
 Page: https://makebiztechnologies.com/en/journal/bitrix24-email-crm-gmail-outlook
 Title: Email in Bitrix24: Gmail and Outlook in your deals | MakeBiz
 
@@ -4998,6 +5274,71 @@ Emails saved to the CRM stay in the deal timelines as copies with attachments, e
 Better not: Gmail has sending limits, and the mailbox settings include a daily limit to keep you out of spam folders. Use dedicated tools for campaigns.
 **How much does it cost to connect email to Bitrix24?**
 The work is billed at AED 200 an hour or covered by a support package from AED 1,250 a month. The Bitrix24 licence is paid separately, and email only works on paid plans.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/ai-recruitment-screening
+Title: AI for recruitment screening: what to automate | MakeBiz
+
+Journal · AI agents
+# AI for recruitment screening: which stages to automate, time saved and the risks
+A high-volume vacancy in the UAE easily attracts hundreds of applications, and a recruiter spends days on the first pass. AI can take on the first filter, the reply to the candidate and a short chat interview. Below is which stages to hand over, how much time it saves on one vacancy, how to launch and what to watch out for.
+AI in recruitment screening handles the first pass on applications, an instant reply, a short chat interview and booking a meeting. The final decision and borderline rejections stay with a person. On an illustrative vacancy with 300 applications it cuts recruiter time from 20 hours to about 3.7.
+MakeBiz Technologies · 29 December 2026 · 5 min read
+## Which hiring stages to give to AI
+| Stage | What AI does | What stays with a person
+| First pass on applications | Checks CVs against the must-have requirements and sorts applications into groups | Approves the requirements and checks a sample of rejections
+| Reply to the candidate | Replies at once and asks follow-up questions on schedule, visa and experience | Decides which questions are acceptable
+| Short interview | Runs a first interview in chat to a script and records the answers | Reads the summary and decides who goes forward
+| Booking a meeting | Offers times from the recruiter's calendar | Runs the interview
+| Final decision | Not involved | Always a person
+AI provides speed and the first filter. The hiring decision and rejections in borderline cases stay with a person, which lowers the risk of the system screening out a good candidate because of how a CV is worded.
+## Illustrative example: one vacancy, 300 applications
+| Measure | Manual | With AI
+| Applications | 300 | 300
+| What the recruiter reviews | all 300 CVs at 4 minutes each | 40 shortlisted at 4 minutes and 30 rejected at 2 minutes
+| Recruiter minutes | 1,200 | 220
+| Recruiter hours | 20 | about 3.7
+The recruiter saves about 16 hours on one vacancy, and candidates get a reply the same day rather than a week later. Checking 30 rejected applications is how you notice early if the AI is screening out the wrong people. The figures are illustrative.
+### We will show AI screening on your vacancy
+We run applications from a past vacancy through the agent and compare with your recruiter's choice
+Book a demo
+## How to launch in four steps
+- Pick one vacancy with a high volume of applications, such as a sales rep or an administrator.
+- Write down the must-have requirements and what is not a requirement. For example, CRM experience is required, a particular university is not.
+- Run the applications from a past, closed vacancy through the AI and compare its shortlist with the recruiter's choice.
+- Go live on a real vacancy and check every rejection manually for the first two weeks.
+How to run an AI agent pilot with clear success criteria is covered in the guide on the 90-day AI adoption plan .
+## Risks and how to reduce them
+- Bias. AI can repeat the habits of past decisions. Keep age, gender, nationality and other traits unrelated to the job out of the criteria, and regularly review whom the system rejects.
+- AI-written CVs. Candidates use AI too, so a polished CV says less than it used to. A short interview with specific questions about past work is more useful than scoring the CV text.
+- Transparency. Tell candidates that the first conversation is with an AI assistant and give them a way to reach a person.
+- Personal data. CVs are personal data. Agree with your lawyer before launch where applications are stored and who can access them.
+## What it costs
+| Item | Price
+| One AI agent, Start package | AED 5,000 one-off
+| Agent maintenance | 10% of implementation cost a month
+| Demo on your process | free, 30-40 minutes
+MakeBiz Technologies prices from the pricing page, excluding VAT.
+For an AED 5,000 agent, maintenance comes to AED 500 a month. What the agent price includes and how the estimate is built is in the guide on AI agent costs for business , and how to pick a contractor in the guide on choosing an AI agent company in the UAE .
+## Common mistakes
+- Letting the AI make final rejections without spot checks.
+- Not writing down the vacancy requirements and expecting the AI to work out who you need.
+- Launching on every vacancy at once.
+- Hiding from candidates that they are talking to AI.
+## When AI screening is not needed
+If a vacancy gets fewer than 30 applications or you hire rare specialists through referrals, a recruiter will be faster alone. AI pays off on high-volume roles where applications arrive in hundreds and candidates who wait for a reply go to other employers.
+## Questions and answers
+**Which hiring stages can be given to AI?**
+The first pass on applications, the reply to the candidate, a short chat interview and booking a meeting. The final decision stays with a person.
+**How much time does AI screening save?**
+On an illustrative vacancy with 300 applications, recruiter time drops from 20 hours to about 3.7, and candidates get a reply the same day.
+**Can AI screen out a good candidate?**
+Yes, which is why every rejection is checked manually for the first two weeks and a sample of rejections is reviewed regularly after that.
+**Should candidates be told they are talking to AI?**
+Yes. Tell them that the first conversation is with an AI assistant and give them a way to reach a person.
+**How much does an AI screening agent cost?**
+At MakeBiz Technologies one agent costs from AED 5,000 one-off, with maintenance at 10% of implementation cost a month. The demo is free.
 
 ---
 

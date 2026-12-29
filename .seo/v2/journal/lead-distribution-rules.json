@@ -1,0 +1,114 @@
+{
+ "slug": "lead-distribution-rules",
+ "date": "2026-12-29",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Распределение лидов между менеджерами: правила | MakeBiz",
+  "desc": "Распределение лидов между менеджерами: пять способов, пример с весами на 120 лидов, как настроить очереди в Битрикс24 и правила, без которых лиды теряются.",
+  "h1": "Распределение лидов между менеджерами: способы, веса и настройка в Битрикс24",
+  "crumb": "Распределение лидов",
+  "lead": "Лид, который никому не достался, ждёт, пока клиент не уйдёт к другим. Правила распределения решают, кто получает каждое обращение из WhatsApp, звонка, формы или почты, и что происходит, если он не ответил. Ниже пять способов, пример с весами и как это настраивается в Битрикс24.",
+  "answer": "Лиды распределяют по очереди, с весами, по признаку вроде языка или эмирата, ответственному за известного клиента или всем сразу. Обычно правила комбинируют. Главное, чтобы у каждого лида был один ответственный с первой минуты и время ответа, после которого лид уходит следующему.",
+  "body": "<h2>Пять способов распределения</h2>\n<table><thead><tr><th>Способ</th><th>Как работает</th><th>Когда подходит</th></tr></thead><tbody>\n<tr><td><b>По очереди</b></td><td>Каждый новый лид следующему менеджеру в списке</td><td>Менеджеры взаимозаменяемы, лиды похожи</td></tr>\n<tr><td><b>С весами</b></td><td>Одни менеджеры получают большую долю, например опытные</td><td>В команде есть новички или разная нагрузка</td></tr>\n<tr><td><b>По признаку</b></td><td>Язык, эмират, продукт, размер компании, источник</td><td>Менеджеры специализируются</td></tr>\n<tr><td><b>Ответственному</b></td><td>Лид известного клиента сразу идёт тому, кто с ним работает</td><td>Много повторных обращений</td></tr>\n<tr><td><b>Всем сразу</b></td><td>Лид видят все, берёт первый свободный</td><td>Скорость важнее всего, команда маленькая</td></tr>\n</tbody></table>\n<p>Обычно правила комбинируют: сначала проверяют, известен ли клиент, затем признак вроде языка, а внутри группы распределяют по очереди или с весами.</p>\n<h2>Условный пример: 120 лидов в неделю, четыре менеджера</h2>\n<table><thead><tr><th>Менеджер</th><th>Вес</th><th>Лидов в неделю</th></tr></thead><tbody>\n<tr><td><b>Опытный менеджер 1</b></td><td>30%</td><td>36</td></tr>\n<tr><td><b>Опытный менеджер 2</b></td><td>30%</td><td>36</td></tr>\n<tr><td><b>Менеджер 3</b></td><td>25%</td><td>30</td></tr>\n<tr><td><b>Новичок на испытательном сроке</b></td><td>15%</td><td>18</td></tr>\n<tr><td><b>Итого</b></td><td>100%</td><td>120</td></tr>\n</tbody></table>\n<p>Новичок получает меньше лидов, пока учится, а опытные не перегружены сверх нормы. Через месяц веса пересматривают по конверсии и скорости ответа каждого. Цифры условные.</p>\n<!--cta-->\n<h2>Как это настроить в Битрикс24</h2>\n<ul>\n<li><b>Чаты из мессенджеров и соцсетей.</b> В открытых линиях задаётся очередь сотрудников и способ распределения: строго по порядку, равномерно или всем одновременно. Можно указать, через сколько времени передавать чат следующему, если сотрудник не ответил.</li>\n<li><b>Известный клиент.</b> Открытая линия может проверять клиента в CRM и отдавать чат ответственному за этого клиента.</li>\n<li><b>Звонки.</b> В телефонии настраиваются группы очереди и способ распределения: строго по очереди, всем или равномерно. Звонки получают только сотрудники, которые сейчас в сети.</li>\n<li><b>Формы и почта.</b> Для CRM-форм и подключённой почты задаётся ответственный или очередь сотрудников для новых лидов.</li>\n<li><b>Свои условия.</b> Распределение по полям лида, например языку или эмирату, делается бизнес-процессом. Наличие инструмента зависит от тарифа.</li>\n</ul>\n<p class=\"note\">По справке helpdesk.bitrix24.com на 29 декабря 2026: распределение обращений из разных каналов, очередь открытых линий, группы очереди телефонии, назначение лидов бизнес-процессом.</p>\n<h2>Правила, без которых распределение ломается</h2>\n<ol>\n<li>У каждого лида один ответственный с первой минуты, даже ночью и в выходные.</li>\n<li>Есть время ответа, после которого лид уходит следующему. Без него лид ждёт менеджера в отпуске.</li>\n<li>Отпуск и больничный исключают менеджера из очереди.</li>\n<li>Повторное обращение известного клиента идёт его менеджеру, а не по кругу.</li>\n<li>Руководитель видит лиды без ответа и без следующего шага.</li>\n</ol>\n<p>Как скорость ответа влияет на продажи в WhatsApp, разобрано в гайде <a href=\"/journal/whatsapp-lead-response-time\">о скорости ответа на лиды</a>. Что делать с клиентами ушедшего менеджера, в гайде <a href=\"/journal/crm-handover-sales-rep-leaves\">о передаче клиентов при уходе менеджера</a>.</p>\n<h2>Как проверить, что правила работают</h2>\n<ul>\n<li>Сравните число лидов на менеджера с весами раз в неделю.</li>\n<li>Посмотрите время первого ответа по каждому менеджеру и каналу.</li>\n<li>Проверьте, сколько лидов осталось без ответственного или без дела.</li>\n<li>Сравните конверсию менеджеров на одинаковых источниках: так видно, кому дать больший вес.</li>\n</ul>\n<p>Первые правила автоматизации, с которых стоит начать, собраны в гайде <a href=\"/journal/bitrix24-first-automation-rules\">о первых пяти правилах автоматизации Битрикс24</a>.</p>\n<h2>Когда сложные правила не нужны</h2>\n<p>Если в отделе один-два менеджера или лидов меньше десяти в день, хватит одного правила: все лиды идут одному ответственному, а при его отсутствии второму. Сложное распределение нужно, когда менеджеров больше трёх, каналов несколько и лиды начинают теряться между ними.</p>",
+  "mid": [
+   "Настроим распределение лидов",
+   "Разберём ваши каналы и команду и настроим очереди в Битрикс24 так, чтобы ни один лид не ждал",
+   "Обсудить настройку"
+  ],
+  "faq": [
+   [
+    "Как распределять лиды между менеджерами?",
+    "По очереди, с весами, по признаку вроде языка или продукта, ответственному за известного клиента или всем сразу. Обычно эти способы комбинируют."
+   ],
+   [
+    "Что такое распределение лидов с весами?",
+    "Одни менеджеры получают большую долю лидов, например 30%, а новичок 15%. Веса пересматривают по конверсии и скорости ответа."
+   ],
+   [
+    "Можно ли распределять лиды автоматически в Битрикс24?",
+    "Да. Для чатов настраивают очередь открытой линии, для звонков группы очереди, для форм и почты ответственного или очередь. Свои условия задают бизнес-процессом."
+   ],
+   [
+    "Что делать, если менеджер не отвечает на лид?",
+    "Задать время ответа, после которого чат или лид передаётся следующему сотруднику, и исключать из очереди тех, кто в отпуске."
+   ],
+   [
+    "Куда отправлять повторное обращение клиента?",
+    "Ответственному за этого клиента в CRM, а не по общей очереди. Так клиент говорит с человеком, который знает его историю."
+   ]
+  ],
+  "cta": [
+   "Наведём порядок в распределении лидов",
+   "Напишите, сколько у вас менеджеров и каналов. Предложим правила и настройку в Битрикс24"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Скорость ответа на лиды в WhatsApp"
+   ],
+   [
+    "/journal/crm-handover-sales-rep-leaves",
+    "Передача клиентов при уходе менеджера"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "Первые 5 правил автоматизации Битрикс24"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Lead distribution rules for sales teams | MakeBiz",
+  "desc": "Lead distribution rules for a sales team: five methods, a weighted example with 120 leads, how to set up Bitrix24 queues and rules that stop leads getting lost.",
+  "h1": "Lead distribution rules: methods, weights and setup in Bitrix24",
+  "crumb": "Lead distribution rules",
+  "lead": "A lead nobody picks up simply waits until the customer goes elsewhere. Distribution rules decide who gets each enquiry from WhatsApp, a call, a form or email, and what happens if they do not reply. Below are five methods, an example with weights and how it is set up in Bitrix24.",
+  "answer": "Leads are distributed in rotation, by weight, by an attribute such as language or emirate, to the owner of a known customer, or to everyone at once. Rules are usually combined. What matters is that every lead has one owner from the first minute and a response time after which it moves to the next rep.",
+  "body": "<h2>Five ways to distribute leads</h2>\n<table><thead><tr><th>Method</th><th>How it works</th><th>When it fits</th></tr></thead><tbody>\n<tr><td><b>Round robin</b></td><td>Each new lead goes to the next rep on the list</td><td>Reps are interchangeable and leads are similar</td></tr>\n<tr><td><b>Weighted</b></td><td>Some reps get a larger share, for example senior ones</td><td>The team has new hires or uneven workloads</td></tr>\n<tr><td><b>By attribute</b></td><td>Language, emirate, product, company size, source</td><td>Reps specialise</td></tr>\n<tr><td><b>To the owner</b></td><td>A lead from a known customer goes straight to the rep who handles them</td><td>Many repeat enquiries</td></tr>\n<tr><td><b>To everyone</b></td><td>Everyone sees the lead and the first free rep takes it</td><td>Speed matters most and the team is small</td></tr>\n</tbody></table>\n<p>Rules are usually combined: first check whether the customer is known, then an attribute such as language, and within a group distribute in rotation or by weight.</p>\n<h2>Illustrative example: 120 leads a week, four reps</h2>\n<table><thead><tr><th>Rep</th><th>Weight</th><th>Leads a week</th></tr></thead><tbody>\n<tr><td><b>Senior rep 1</b></td><td>30%</td><td>36</td></tr>\n<tr><td><b>Senior rep 2</b></td><td>30%</td><td>36</td></tr>\n<tr><td><b>Rep 3</b></td><td>25%</td><td>30</td></tr>\n<tr><td><b>New hire on probation</b></td><td>15%</td><td>18</td></tr>\n<tr><td><b>Total</b></td><td>100%</td><td>120</td></tr>\n</tbody></table>\n<p>The new hire gets fewer leads while learning, and senior reps are not overloaded. After a month the weights are reviewed against each rep's conversion and response time. The figures are illustrative.</p>\n<!--cta-->\n<h2>How to set it up in Bitrix24</h2>\n<ul>\n<li><b>Chats from messengers and social networks.</b> In Open Channels you set an agent queue and a distribution mode: strictly in order, evenly or to everyone at once. You can also set how long to wait before passing the chat to the next agent if nobody replies.</li>\n<li><b>Known customers.</b> An Open Channel can check the customer in the CRM and route the chat to the person responsible for that customer.</li>\n<li><b>Calls.</b> Telephony queue groups have a distribution mode: exactly as queued, to everybody or evenly. Calls reach only employees who are online.</li>\n<li><b>Forms and email.</b> For CRM forms and connected mailboxes you set a responsible person or a queue of employees for new leads.</li>\n<li><b>Custom conditions.</b> Routing by lead fields, such as language or emirate, is done with a workflow. Availability depends on the plan.</li>\n</ul>\n<p class=\"note\">Based on helpdesk.bitrix24.com as of 29 December 2026: distributing inquiries from different channels, the Open Channels agent queue, telephony queue groups, assigning leads with a workflow.</p>\n<h2>Rules without which distribution breaks</h2>\n<ol>\n<li>Every lead has one owner from the first minute, including nights and weekends.</li>\n<li>There is a response time after which the lead moves to the next rep. Without it, the lead waits for a rep who is on leave.</li>\n<li>Leave and sick days remove a rep from the queue.</li>\n<li>A repeat enquiry from a known customer goes to their rep, not into the rotation.</li>\n<li>The manager can see leads with no reply and no next step.</li>\n</ol>\n<p>How response speed affects sales on WhatsApp is covered in the guide <a href=\"/journal/whatsapp-lead-response-time\">on lead response time</a>. What to do with a departing rep's customers is in the guide <a href=\"/journal/crm-handover-sales-rep-leaves\">on CRM handover when a rep leaves</a>.</p>\n<h2>How to check that the rules work</h2>\n<ul>\n<li>Compare leads per rep with the weights every week.</li>\n<li>Look at first response time by rep and by channel.</li>\n<li>Check how many leads are left without an owner or a next activity.</li>\n<li>Compare reps' conversion on the same sources: that shows who should get a larger weight.</li>\n</ul>\n<p>The first automation rules worth setting up are collected in the guide <a href=\"/journal/bitrix24-first-automation-rules\">on the first five Bitrix24 automation rules</a>.</p>\n<h2>When complex rules are not needed</h2>\n<p>If the team has one or two reps or fewer than ten leads a day, one rule is enough: all leads go to one owner, and to a second person when the first is away. Complex distribution is needed when there are more than three reps, several channels and leads start getting lost between them.</p>",
+  "mid": [
+   "We will set up lead distribution",
+   "We review your channels and team and configure Bitrix24 queues so no lead waits",
+   "Discuss the setup"
+  ],
+  "faq": [
+   [
+    "How should leads be distributed between reps?",
+    "In rotation, by weight, by an attribute such as language or product, to the owner of a known customer, or to everyone at once. These methods are usually combined."
+   ],
+   [
+    "What is weighted lead distribution?",
+    "Some reps get a larger share of leads, for example 30%, and a new hire 15%. Weights are reviewed against conversion and response time."
+   ],
+   [
+    "Can Bitrix24 distribute leads automatically?",
+    "Yes. Chats use an Open Channel queue, calls use queue groups, and forms and email use a responsible person or a queue. Custom conditions are set with a workflow."
+   ],
+   [
+    "What if a rep does not reply to a lead?",
+    "Set a response time after which the chat or lead passes to the next employee, and remove people on leave from the queue."
+   ],
+   [
+    "Where should a repeat enquiry go?",
+    "To the person responsible for that customer in the CRM, not into the general queue. That way the customer talks to someone who knows their history."
+   ]
+  ],
+  "cta": [
+   "We will bring order to lead distribution",
+   "Tell us how many reps and channels you have. We will propose rules and a Bitrix24 setup"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Lead response speed in WhatsApp"
+   ],
+   [
+    "/journal/crm-handover-sales-rep-leaves",
+    "CRM handover when a sales rep leaves"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "First 5 Bitrix24 automation rules"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "slug": "bitrix24-vs-salesforce",
+ "date": "2026-12-29",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Битрикс24 или Salesforce для компании среднего размера | MakeBiz",
+  "desc": "Битрикс24 или Salesforce для компании на 30-60 человек в ОАЭ: цены лицензий на декабрь 2026, расчёт в AED на год, что сравнить кроме цены и как выбрать.",
+  "h1": "Битрикс24 или Salesforce для компании среднего размера: цены, расчёт на год и выбор",
+  "crumb": "Битрикс24 или Salesforce",
+  "lead": "Компания на 30-60 человек часто выбирает между Битрикс24 и Salesforce. Системы по-разному считают цену: одна за компанию, другая за каждого пользователя. Ниже цены лицензий с официальных сайтов на 29 декабря 2026, расчёт на год в AED и вопросы, которые стоит задать до выбора.",
+  "answer": "Для команды среднего размера главное различие в модели цены: Битрикс24 продаёт тариф на компанию с лимитом пользователей, Salesforce Sales Cloud берёт плату за каждого пользователя. При 30 пользователях лицензия Битрикс24 Standard стоит 4 368 AED в год, Salesforce Pro Suite около 132 210 AED. Salesforce оправдан, если группа уже работает в нём или есть свой администратор.",
+  "body": "<h2>Главное различие: цена за компанию или за пользователя</h2>\n<p>Битрикс24 продаёт облачный тариф на компанию с лимитом пользователей: внутри лимита можно добавлять людей без доплаты. Salesforce Sales Cloud считает цену за каждого пользователя в месяц. Для команды из 30-60 человек это главная причина разницы в бюджете.</p>\n<table><thead><tr><th>Тариф</th><th>Цена</th><th>Как считается</th></tr></thead><tbody>\n<tr><td><b>Битрикс24 Standard</b></td><td>364 AED в месяц (99 $)</td><td>На компанию, до 50 пользователей, оплата за год</td></tr>\n<tr><td><b>Битрикс24 Professional</b></td><td>731 AED в месяц (199 $)</td><td>На компанию, до 100 пользователей, оплата за год</td></tr>\n<tr><td><b>Salesforce Starter Suite</b></td><td>25 $ за пользователя в месяц</td><td>На каждого пользователя</td></tr>\n<tr><td><b>Salesforce Pro Suite</b></td><td>100 $ за пользователя в месяц</td><td>На каждого пользователя</td></tr>\n<tr><td><b>Salesforce Core</b></td><td>195 $ за пользователя в месяц</td><td>На каждого пользователя, оплата за год</td></tr>\n</tbody></table>\n<p class=\"note\">Битрикс24: цены bitrix24.ae, они же на нашей странице цен, при оплате за год. Salesforce: страница salesforce.com/sales/pricing на 29 декабря 2026, в долларах США. Курс 3,6725 AED за доллар. Цены вендоров меняются, перед решением проверьте их на официальных сайтах.</p>\n<h2>Условный расчёт лицензий на год</h2>\n<p>Сравним только лицензии, без внедрения. Компания на 30 пользователей и та же компания через год, когда выросла до 60. Цифры условные, в AED.</p>\n<table><thead><tr><th>Вариант</th><th>30 пользователей, в месяц</th><th>30 пользователей, в год</th><th>60 пользователей, в год</th></tr></thead><tbody>\n<tr><td><b>Битрикс24</b></td><td>364 (Standard)</td><td>4 368</td><td>8 772 (Professional)</td></tr>\n<tr><td><b>Salesforce Starter Suite</b></td><td>около 2 754</td><td>около 33 053</td><td>около 66 105</td></tr>\n<tr><td><b>Salesforce Pro Suite</b></td><td>около 11 018</td><td>около 132 210</td><td>около 264 420</td></tr>\n</tbody></table>\n<p>При 30 пользователях лицензия Salesforce Pro Suite стоит около 132 210 AED в год, Битрикс24 Standard 4 368 AED. Когда команда вырастает до 60 человек, Битрикс24 переходит на Professional, а у Salesforce цена растёт вместе с числом пользователей. Это сравнение лицензий, а не возможностей: тарифы включают разные функции.</p>\n<!--cta-->\n<h2>Что сравнить, кроме цены</h2>\n<ul>\n<li><b>Что входит в один тариф.</b> В Битрикс24 вместе с CRM идут задачи и проекты, чаты, видеозвонки и другие инструменты. У Salesforce отдельные продукты для продаж, сервиса и маркетинга, и CRM для продаж это Sales Cloud.</li>\n<li><b>Кто будет администрировать.</b> Спросите у каждого подрядчика, кто будет менять настройки после запуска: ваш сотрудник или партнёр, и сколько часов в месяц это займёт.</li>\n<li><b>Что уже работает в группе.</b> Если головной офис или клиенты работают в Salesforce, интеграция и общие отчёты могут быть важнее разницы в цене.</li>\n<li><b>Каналы в ОАЭ.</b> Проверьте, как каждая система подключает WhatsApp и телефонию, которыми пользуется ваша команда, и сколько стоит этот канал отдельно.</li>\n<li><b>Язык интерфейса.</b> Команды в Дубае часто работают на английском и русском, проверьте, что системой удобно пользоваться на обоих.</li>\n</ul>\n<h2>Когда что выбирать</h2>\n<table><thead><tr><th>Ситуация</th><th>Чаще подходит</th></tr></thead><tbody>\n<tr><td><b>Команда 10-100 человек, нужна CRM вместе с задачами и чатами</b></td><td>Битрикс24</td></tr>\n<tr><td><b>Ограниченный бюджет на лицензии при росте команды</b></td><td>Битрикс24</td></tr>\n<tr><td><b>Группа компаний уже работает в Salesforce</b></td><td>Salesforce</td></tr>\n<tr><td><b>Есть свой администратор Salesforce и сложные процессы продаж</b></td><td>Salesforce</td></tr>\n</tbody></table>\n<p>Сколько стоит внедрение Битрикс24 и что войдёт в первый год, разобрано в гайде <a href=\"/journal/crm-implementation-cost-dubai\">о стоимости внедрения CRM в Дубае</a>. Какой тариф выбрать под размер команды, в гайде <a href=\"/journal/bitrix24-plan-10-25-50-users\">о тарифах Битрикс24 на 10, 25 и 50 пользователей</a>.</p>\n<h2>Частые ошибки</h2>\n<ul>\n<li>Сравнивать цену за пользователя Salesforce с ценой тарифа Битрикс24 без пересчёта на всю команду.</li>\n<li>Считать только первый год и забывать, что команда вырастет.</li>\n<li>Выбирать по списку функций, не проверив свой процесс продаж на демо.</li>\n<li>Не учитывать стоимость внедрения и администрирования.</li>\n</ul>\n<p>Список требований до запроса предложений собран в гайде <a href=\"/journal/crm-requirements-checklist\">о чек-листе требований к CRM</a>.</p>\n<h2>Когда сравнение не нужно</h2>\n<p>Если компания уже работает в одной из систем и она закрывает процесс продаж, переезд ради цены лицензии редко окупается: миграция данных и обучение команды стоят денег и времени. Сравнение имеет смысл при выборе первой CRM или когда текущая система явно не справляется.</p>",
+  "mid": [
+   "Сравним системы на вашем процессе",
+   "Покажем Битрикс24 на ваших этапах продаж и посчитаем первый год в AED",
+   "Заказать демо"
+  ],
+  "faq": [
+   [
+    "Что дешевле для компании на 30 человек: Битрикс24 или Salesforce?",
+    "По лицензиям Битрикс24: тариф Standard на 50 пользователей стоит 364 AED в месяц при оплате за год. Salesforce Pro Suite стоит 100 $ за пользователя в месяц, для 30 человек около 11 018 AED в месяц."
+   ],
+   [
+    "Почему у Битрикс24 и Salesforce так отличается цена?",
+    "Битрикс24 продаёт тариф на компанию с лимитом пользователей, Salesforce берёт плату за каждого пользователя. Чем больше команда, тем больше разница."
+   ],
+   [
+    "Когда стоит выбрать Salesforce?",
+    "Если группа компаний или ключевые клиенты уже работают в Salesforce, есть свой администратор и сложные процессы продаж, где важна совместимость."
+   ],
+   [
+    "Входит ли внедрение в цену лицензии?",
+    "Нет. Внедрение считается отдельно. Стандартная настройка CRM Битрикс24 у MakeBiz Technologies стоит от 10 000 AED."
+   ],
+   [
+    "Где проверить актуальные цены?",
+    "На официальных сайтах: bitrix24.ae для Битрикс24 и salesforce.com/sales/pricing для Salesforce. Цены вендоров меняются."
+   ]
+  ],
+  "cta": [
+   "Посчитаем первый год с CRM",
+   "Напишите, сколько у вас пользователей и какие каналы продаж. Пришлём расчёт лицензии и внедрения в AED"
+  ],
+  "related": [
+   [
+    "/journal/crm-implementation-cost-dubai",
+    "Стоимость внедрения CRM в Дубае"
+   ],
+   [
+    "/journal/bitrix24-plan-10-25-50-users",
+    "Тариф Битрикс24 на 10, 25 или 50 пользователей"
+   ],
+   [
+    "/journal/crm-requirements-checklist",
+    "Чек-лист требований к CRM"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Bitrix24 vs Salesforce for a mid-size company | MakeBiz",
+  "desc": "Bitrix24 vs Salesforce for a 30 to 60 person company in the UAE: licence prices as of December 2026, an illustrative yearly cost in AED and how to choose.",
+  "h1": "Bitrix24 vs Salesforce for a mid-size company: prices, yearly cost and how to choose",
+  "crumb": "Bitrix24 vs Salesforce",
+  "lead": "A company of 30 to 60 people often chooses between Bitrix24 and Salesforce. The two systems price differently: one per company, the other per user. Below are licence prices from the official sites as of 29 December 2026, a yearly estimate in AED and the questions to ask before you choose.",
+  "answer": "For a mid-size team the key difference is the pricing model: Bitrix24 sells a plan per organisation with a user limit, while Salesforce Sales Cloud charges per user. With 30 users a Bitrix24 Standard licence costs AED 4,368 a year and Salesforce Pro Suite about AED 132,210. Salesforce makes sense when the group already uses it or you have your own administrator.",
+  "body": "<h2>The key difference: price per company or per user</h2>\n<p>Bitrix24 sells a cloud plan per organisation with a user limit: you can add people within the limit at no extra cost. Salesforce Sales Cloud charges per user per month. For a team of 30 to 60 people this is the main reason the budgets differ.</p>\n<table><thead><tr><th>Plan</th><th>Price</th><th>How it is charged</th></tr></thead><tbody>\n<tr><td><b>Bitrix24 Standard</b></td><td>AED 364 a month ($99)</td><td>Per organisation, up to 50 users, billed annually</td></tr>\n<tr><td><b>Bitrix24 Professional</b></td><td>AED 731 a month ($199)</td><td>Per organisation, up to 100 users, billed annually</td></tr>\n<tr><td><b>Salesforce Starter Suite</b></td><td>$25 per user a month</td><td>Per user</td></tr>\n<tr><td><b>Salesforce Pro Suite</b></td><td>$100 per user a month</td><td>Per user</td></tr>\n<tr><td><b>Salesforce Core</b></td><td>$195 per user a month</td><td>Per user, billed annually</td></tr>\n</tbody></table>\n<p class=\"note\">Bitrix24: bitrix24.ae prices, also shown on our pricing page, billed annually. Salesforce: salesforce.com/sales/pricing as of 29 December 2026, in US dollars. Rate AED 3.6725 per dollar. Vendor prices change, so check the official sites before you decide.</p>\n<h2>Illustrative licence cost for a year</h2>\n<p>We compare licences only, without implementation. A company with 30 users, and the same company a year later when it has grown to 60. The figures are illustrative, in AED.</p>\n<table><thead><tr><th>Option</th><th>30 users, monthly</th><th>30 users, yearly</th><th>60 users, yearly</th></tr></thead><tbody>\n<tr><td><b>Bitrix24</b></td><td>364 (Standard)</td><td>4,368</td><td>8,772 (Professional)</td></tr>\n<tr><td><b>Salesforce Starter Suite</b></td><td>about 2,754</td><td>about 33,053</td><td>about 66,105</td></tr>\n<tr><td><b>Salesforce Pro Suite</b></td><td>about 11,018</td><td>about 132,210</td><td>about 264,420</td></tr>\n</tbody></table>\n<p>With 30 users, a Salesforce Pro Suite licence costs about AED 132,210 a year and Bitrix24 Standard AED 4,368. When the team grows to 60, Bitrix24 moves to Professional, while the Salesforce price grows with the number of users. This compares licences, not capabilities: the plans include different features.</p>\n<!--cta-->\n<h2>What to compare besides price</h2>\n<ul>\n<li><b>What one plan includes.</b> Bitrix24 bundles tasks and projects, chats, video calls and other tools with the CRM. Salesforce has separate products for sales, service and marketing, and its sales CRM is Sales Cloud.</li>\n<li><b>Who will administer it.</b> Ask each contractor who will change the settings after launch, your own employee or a partner, and how many hours a month that will take.</li>\n<li><b>What the group already uses.</b> If head office or key customers work in Salesforce, integration and shared reporting may matter more than the price gap.</li>\n<li><b>Channels in the UAE.</b> Check how each system connects the WhatsApp and telephony your team uses and what that channel costs separately.</li>\n<li><b>Interface language.</b> Teams in Dubai often work in English and Russian, so check that the system is comfortable in both.</li>\n</ul>\n<h2>When to choose which</h2>\n<table><thead><tr><th>Situation</th><th>Usually fits</th></tr></thead><tbody>\n<tr><td><b>A team of 10 to 100 people needs CRM together with tasks and chats</b></td><td>Bitrix24</td></tr>\n<tr><td><b>A limited licence budget while the team grows</b></td><td>Bitrix24</td></tr>\n<tr><td><b>The group already runs on Salesforce</b></td><td>Salesforce</td></tr>\n<tr><td><b>You have your own Salesforce administrator and complex sales processes</b></td><td>Salesforce</td></tr>\n</tbody></table>\n<p>What Bitrix24 implementation costs and what goes into the first year is covered in the guide <a href=\"/journal/crm-implementation-cost-dubai\">on CRM implementation cost in Dubai</a>. Which plan suits your team size is in the guide <a href=\"/journal/bitrix24-plan-10-25-50-users\">on Bitrix24 plans for 10, 25 and 50 users</a>.</p>\n<h2>Common mistakes</h2>\n<ul>\n<li>Comparing the Salesforce per-user price with the Bitrix24 plan price without multiplying by the whole team.</li>\n<li>Counting only the first year and forgetting that the team will grow.</li>\n<li>Choosing by feature list without testing your own sales process in a demo.</li>\n<li>Leaving out the cost of implementation and administration.</li>\n</ul>\n<p>A list of requirements to prepare before you ask for quotes is in the guide <a href=\"/journal/crm-requirements-checklist\">on the CRM requirements checklist</a>.</p>\n<h2>When the comparison is not needed</h2>\n<p>If the company already runs on one of the systems and it covers the sales process, moving for the sake of the licence price rarely pays off: data migration and retraining cost time and money. The comparison makes sense when you choose your first CRM or when the current system clearly falls short.</p>",
+  "mid": [
+   "We will compare the systems on your process",
+   "We show Bitrix24 on your sales stages and estimate the first year in AED",
+   "Book a demo"
+  ],
+  "faq": [
+   [
+    "Which is cheaper for a 30-person company: Bitrix24 or Salesforce?",
+    "On licences, Bitrix24: the Standard plan for up to 50 users costs AED 364 a month billed annually. Salesforce Pro Suite is $100 per user a month, about AED 11,018 a month for 30 people."
+   ],
+   [
+    "Why do Bitrix24 and Salesforce prices differ so much?",
+    "Bitrix24 sells a plan per organisation with a user limit, Salesforce charges per user. The larger the team, the bigger the gap."
+   ],
+   [
+    "When should we choose Salesforce?",
+    "When the group or key customers already work in Salesforce, you have your own administrator and complex sales processes where compatibility matters."
+   ],
+   [
+    "Is implementation included in the licence price?",
+    "No. Implementation is priced separately. Standard Bitrix24 CRM setup at MakeBiz Technologies starts from AED 10,000."
+   ],
+   [
+    "Where can we check current prices?",
+    "On the official sites: bitrix24.ae for Bitrix24 and salesforce.com/sales/pricing for Salesforce. Vendor prices change."
+   ]
+  ],
+  "cta": [
+   "We will estimate your first year with a CRM",
+   "Tell us how many users you have and your sales channels. We will send a licence and implementation estimate in AED"
+  ],
+  "related": [
+   [
+    "/journal/crm-implementation-cost-dubai",
+    "CRM implementation cost in Dubai"
+   ],
+   [
+    "/journal/bitrix24-plan-10-25-50-users",
+    "Bitrix24 plan for 10, 25 or 50 users"
+   ],
+   [
+    "/journal/crm-requirements-checklist",
+    "CRM requirements checklist"
+   ]
+  ]
+ }
+}

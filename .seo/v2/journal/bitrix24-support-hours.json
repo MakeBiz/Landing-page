@@ -1,0 +1,114 @@
+{
+ "slug": "bitrix24-support-hours",
+ "date": "2026-12-29",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Поддержка Битрикс24: сколько часов в месяц нужно | MakeBiz",
+  "desc": "Поддержка Битрикс24 в ОАЭ: пакеты на 5, 10 и 20 часов в AED, как посчитать потребность по журналу запросов, какой пакет выгоднее и что уточнить.",
+  "h1": "Поддержка Битрикс24: сколько часов в месяц нужно и какой пакет выгоднее",
+  "crumb": "Сколько часов поддержки Битрикс24 нужно",
+  "lead": "После внедрения CRM продолжает меняться: новые поля, правила, отчёты, сотрудники. Поэтому поддержку обычно покупают пакетом часов на месяц. Ниже цены пакетов в AED, как посчитать свою потребность по журналу запросов и с какой нагрузки выгоднее брать пакет больше.",
+  "answer": "Большинству компаний на 20-30 пользователей хватает 5-10 часов поддержки Битрикс24 в месяц. Пакет на 5 часов стоит 1 250 AED, на 10 часов 2 300 AED, на 20 часов 4 200 AED, час сверх пакета 250 AED. Пакет на 10 часов выгоднее с 10 часов в месяц, на 20 часов с 18 часов.",
+  "body": "<h2>Пакеты и цена часа</h2>\n<table><thead><tr><th>Пакет</th><th>Цена в месяц</th><th>Цена часа внутри пакета</th></tr></thead><tbody>\n<tr><td><b>5 часов</b></td><td>1 250 AED</td><td>250 AED</td></tr>\n<tr><td><b>10 часов</b></td><td>2 300 AED</td><td>230 AED</td></tr>\n<tr><td><b>20 часов</b></td><td>4 200 AED</td><td>210 AED</td></tr>\n<tr><td><b>Час сверх пакета</b></td><td>250 AED</td><td>по факту</td></tr>\n</tbody></table>\n<p class=\"note\">Цены MakeBiz Technologies со страницы цен, без НДС и лицензий.</p>\n<p>Чем больше пакет, тем дешевле час, но переплачивать за часы, которые вы не используете, нет смысла. Поэтому сначала стоит посчитать, сколько часов уходило на поддержку в прошлые месяцы.</p>\n<h2>Как посчитать свою потребность</h2>\n<ol>\n<li>Соберите все запросы по Битрикс24 за последние три месяца: от сотрудников, руководителей, из чатов и писем.</li>\n<li>Разделите их на типы: мелкие правки полей и прав, новые правила автоматизации, отчёты, подключение пользователей, ошибки.</li>\n<li>Оцените, сколько времени ушло или ушло бы на каждый тип.</li>\n<li>Возьмите средний месяц и добавьте запас на сезон, когда нагрузка выше.</li>\n</ol>\n<p>Условный журнал одного месяца у компании на 25 пользователей:</p>\n<table><thead><tr><th>Тип запроса</th><th>Сколько</th><th>Часов на один</th><th>Всего часов</th></tr></thead><tbody>\n<tr><td><b>Мелкие правки полей, стадий и прав</b></td><td>6</td><td>0,5</td><td>3</td></tr>\n<tr><td><b>Новое правило автоматизации</b></td><td>2</td><td>1,5</td><td>3</td></tr>\n<tr><td><b>Новый отчёт для руководителя</b></td><td>1</td><td>2</td><td>2</td></tr>\n<tr><td><b>Подключение и настройка пользователя</b></td><td>4</td><td>0,25</td><td>1</td></tr>\n<tr><td><b>Итого</b></td><td>13</td><td></td><td>9</td></tr>\n</tbody></table>\n<p>Девять часов в месяц. Цифры условные, ваш журнал может выглядеть иначе.</p>\n<!--cta-->\n<h2>Какой пакет выгоднее при разной нагрузке</h2>\n<table><thead><tr><th>Часов в месяц</th><th>Пакет 5 часов + сверх пакета</th><th>Пакет 10 часов</th><th>Пакет 20 часов</th><th>Выгоднее</th></tr></thead><tbody>\n<tr><td><b>5</b></td><td>1 250</td><td>2 300</td><td>4 200</td><td>5 часов</td></tr>\n<tr><td><b>7</b></td><td>1 750</td><td>2 300</td><td>4 200</td><td>5 часов</td></tr>\n<tr><td><b>9</b></td><td>2 250</td><td>2 300</td><td>4 200</td><td>5 часов</td></tr>\n<tr><td><b>10</b></td><td>2 500</td><td>2 300</td><td>4 200</td><td>10 часов</td></tr>\n<tr><td><b>15</b></td><td>3 750</td><td>3 550</td><td>4 200</td><td>10 часов</td></tr>\n<tr><td><b>18</b></td><td>4 500</td><td>4 300</td><td>4 200</td><td>20 часов</td></tr>\n</tbody></table>\n<p>Суммы в AED. Пакет на 10 часов становится выгоднее с 10 часов в месяц, пакет на 20 часов с 18 часов. В нашем примере с девятью часами дешевле взять 5 часов и доплатить 4 часа сверх пакета: 2 250 AED против 2 300 AED. Если нагрузка растёт, через пару месяцев стоит перейти на пакет больше.</p>\n<h2>Что обычно входит в поддержку, а что нет</h2>\n<ul>\n<li><b>Поддержка:</b> правки полей, стадий, прав доступа, простые правила автоматизации, отчёты, ответы на вопросы пользователей, разбор ошибок.</li>\n<li><b>Отдельный проект:</b> новая воронка с нуля, интеграция с учётной системой, перенос данных, сложные бизнес-процессы. Такие работы считаются отдельной сметой, час работы 200 AED.</li>\n</ul>\n<p>Что прописать в договоре, чтобы граница между поддержкой и проектом была понятной, разобрано в гайде <a href=\"/journal/bitrix24-implementation-contract\">о договоре на внедрение Битрикс24</a>. Как проверить подрядчика до подписания, в гайде <a href=\"/journal/choose-bitrix24-partner-uae\">о выборе партнёра Битрикс24 в ОАЭ</a>.</p>\n<h2>Что уточнить у подрядчика</h2>\n<ul>\n<li>Как считается время: с точностью до 15 минут или до часа.</li>\n<li>Что происходит с неиспользованными часами в конце месяца.</li>\n<li>Сколько ждать ответа на запрос и кто отвечает.</li>\n<li>Где видно, на что ушли часы: отчёт по каждому запросу.</li>\n</ul>\n<h2>Когда пакет поддержки не нужен</h2>\n<p>Если запросов меньше двух-трёх в месяц и у вас есть свой администратор CRM, проще оплачивать работы по факту. Пакет нужен, когда CRM меняется вместе с бизнесом каждый месяц и важно, чтобы запрос не ждал новой сметы. Полную картину расходов на первый год с поддержкой можно посмотреть в гайде <a href=\"/journal/crm-implementation-cost-dubai\">о стоимости внедрения CRM в Дубае</a>.</p>",
+  "mid": [
+   "Подберём пакет поддержки",
+   "Разберём ваши запросы за последние месяцы и предложим пакет, который не придётся переплачивать",
+   "Подобрать пакет"
+  ],
+  "faq": [
+   [
+    "Сколько часов поддержки Битрикс24 нужно в месяц?",
+    "Компании на 20-30 пользователей обычно хватает 5-10 часов. Точнее покажет журнал запросов за последние три месяца."
+   ],
+   [
+    "Сколько стоит поддержка Битрикс24 в ОАЭ?",
+    "У MakeBiz Technologies 5 часов стоят 1 250 AED в месяц, 10 часов 2 300 AED, 20 часов 4 200 AED. Час сверх пакета 250 AED."
+   ],
+   [
+    "Когда выгоднее взять пакет больше?",
+    "Пакет на 10 часов выгоднее с 10 часов в месяц, пакет на 20 часов с 18 часов. При меньшей нагрузке дешевле малый пакет и доплата сверх него."
+   ],
+   [
+    "Что не входит в поддержку?",
+    "Крупные работы: новая воронка с нуля, интеграция с учётом, перенос данных, сложные бизнес-процессы. Их считают отдельной сметой, час работы 200 AED."
+   ],
+   [
+    "Входит ли лицензия Битрикс24 в цену поддержки?",
+    "Нет. Лицензия оплачивается отдельно по цене вендора, цены поддержки указаны без НДС."
+   ]
+  ],
+  "cta": [
+   "Посчитаем поддержку под вашу нагрузку",
+   "Напишите, сколько у вас пользователей и какие запросы приходят чаще всего. Предложим пакет часов в AED"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-implementation-contract",
+    "Договор на внедрение Битрикс24"
+   ],
+   [
+    "/journal/choose-bitrix24-partner-uae",
+    "Как выбрать партнёра Битрикс24 в ОАЭ"
+   ],
+   [
+    "/journal/crm-implementation-cost-dubai",
+    "Стоимость внедрения CRM в Дубае"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Bitrix24 support: how many hours a month you need | MakeBiz",
+  "desc": "Bitrix24 support in the UAE: 5, 10 and 20 hour packages in AED, how to estimate your need from a request log, which package costs less and what to ask.",
+  "h1": "Bitrix24 support: how many hours a month you need and which package costs less",
+  "crumb": "How many Bitrix24 support hours you need",
+  "lead": "After implementation the CRM keeps changing: new fields, rules, reports and staff. That is why support is usually bought as a monthly package of hours. Below are package prices in AED, how to estimate your need from a request log and at what workload a larger package pays off.",
+  "answer": "Most companies with 20 to 30 users need 5 to 10 hours of Bitrix24 support a month. The 5-hour package costs AED 1,250, 10 hours AED 2,300, 20 hours AED 4,200, and an hour beyond the package AED 250. The 10-hour package pays off from 10 hours a month and the 20-hour package from 18 hours.",
+  "body": "<h2>Packages and the price of an hour</h2>\n<table><thead><tr><th>Package</th><th>Monthly price</th><th>Price per hour within the package</th></tr></thead><tbody>\n<tr><td><b>5 hours</b></td><td>AED 1,250</td><td>AED 250</td></tr>\n<tr><td><b>10 hours</b></td><td>AED 2,300</td><td>AED 230</td></tr>\n<tr><td><b>20 hours</b></td><td>AED 4,200</td><td>AED 210</td></tr>\n<tr><td><b>Hour beyond the package</b></td><td>AED 250</td><td>as used</td></tr>\n</tbody></table>\n<p class=\"note\">MakeBiz Technologies prices from the pricing page, excluding VAT and licences.</p>\n<p>The larger the package, the cheaper the hour, but there is no point paying for hours you do not use. So first count how many hours support took in previous months.</p>\n<h2>How to estimate your need</h2>\n<ol>\n<li>Collect all Bitrix24 requests from the last three months: from staff, managers, chats and email.</li>\n<li>Group them by type: small changes to fields and permissions, new automation rules, reports, adding users, errors.</li>\n<li>Estimate how long each type took or would take.</li>\n<li>Take an average month and add a buffer for the busy season.</li>\n</ol>\n<p>An illustrative log for one month at a company with 25 users:</p>\n<table><thead><tr><th>Request type</th><th>Count</th><th>Hours each</th><th>Total hours</th></tr></thead><tbody>\n<tr><td><b>Small changes to fields, stages and permissions</b></td><td>6</td><td>0.5</td><td>3</td></tr>\n<tr><td><b>New automation rule</b></td><td>2</td><td>1.5</td><td>3</td></tr>\n<tr><td><b>New report for a manager</b></td><td>1</td><td>2</td><td>2</td></tr>\n<tr><td><b>Adding and setting up a user</b></td><td>4</td><td>0.25</td><td>1</td></tr>\n<tr><td><b>Total</b></td><td>13</td><td></td><td>9</td></tr>\n</tbody></table>\n<p>Nine hours a month. The figures are illustrative, your log may look different.</p>\n<!--cta-->\n<h2>Which package costs less at different workloads</h2>\n<table><thead><tr><th>Hours a month</th><th>5-hour package + extra hours</th><th>10-hour package</th><th>20-hour package</th><th>Cheaper</th></tr></thead><tbody>\n<tr><td><b>5</b></td><td>1,250</td><td>2,300</td><td>4,200</td><td>5 hours</td></tr>\n<tr><td><b>7</b></td><td>1,750</td><td>2,300</td><td>4,200</td><td>5 hours</td></tr>\n<tr><td><b>9</b></td><td>2,250</td><td>2,300</td><td>4,200</td><td>5 hours</td></tr>\n<tr><td><b>10</b></td><td>2,500</td><td>2,300</td><td>4,200</td><td>10 hours</td></tr>\n<tr><td><b>15</b></td><td>3,750</td><td>3,550</td><td>4,200</td><td>10 hours</td></tr>\n<tr><td><b>18</b></td><td>4,500</td><td>4,300</td><td>4,200</td><td>20 hours</td></tr>\n</tbody></table>\n<p>Amounts in AED. The 10-hour package becomes cheaper from 10 hours a month, the 20-hour package from 18 hours. In our nine-hour example it is cheaper to take 5 hours and pay for 4 extra hours: AED 2,250 against AED 2,300. If the workload grows, move to a larger package after a couple of months.</p>\n<h2>What support usually covers and what it does not</h2>\n<ul>\n<li><b>Support:</b> changes to fields, stages and access permissions, simple automation rules, reports, answers to user questions, fixing errors.</li>\n<li><b>A separate project:</b> a new pipeline from scratch, an accounting system integration, data migration, complex workflows. These are estimated separately, at AED 200 per hour of work.</li>\n</ul>\n<p>What to put in the contract so the line between support and projects is clear is covered in the guide <a href=\"/journal/bitrix24-implementation-contract\">on the Bitrix24 implementation contract</a>. How to check a contractor before signing is in the guide <a href=\"/journal/choose-bitrix24-partner-uae\">on choosing a Bitrix24 partner in the UAE</a>.</p>\n<h2>What to ask your contractor</h2>\n<ul>\n<li>How time is counted: to the nearest 15 minutes or the nearest hour.</li>\n<li>What happens to unused hours at the end of the month.</li>\n<li>How long a request waits for a response and who answers.</li>\n<li>Where you can see what the hours were spent on: a report per request.</li>\n</ul>\n<h2>When a support package is not needed</h2>\n<p>If you have fewer than two or three requests a month and your own CRM administrator, paying for work as it comes is simpler. A package is useful when the CRM changes with the business every month and requests should not wait for a new estimate. The full first-year cost including support is in the guide <a href=\"/journal/crm-implementation-cost-dubai\">on CRM implementation cost in Dubai</a>.</p>",
+  "mid": [
+   "We will pick a support package",
+   "We review your requests from recent months and suggest a package you will not overpay for",
+   "Pick a package"
+  ],
+  "faq": [
+   [
+    "How many hours of Bitrix24 support do we need a month?",
+    "A company with 20 to 30 users usually needs 5 to 10 hours. A log of requests from the last three months gives a more precise answer."
+   ],
+   [
+    "How much does Bitrix24 support cost in the UAE?",
+    "At MakeBiz Technologies 5 hours cost AED 1,250 a month, 10 hours AED 2,300 and 20 hours AED 4,200. An hour beyond the package is AED 250."
+   ],
+   [
+    "When is a larger package worth it?",
+    "The 10-hour package pays off from 10 hours a month and the 20-hour package from 18 hours. Below that, a smaller package plus extra hours costs less."
+   ],
+   [
+    "What is not included in support?",
+    "Larger work: a new pipeline from scratch, accounting integration, data migration, complex workflows. These are estimated separately at AED 200 per hour."
+   ],
+   [
+    "Is the Bitrix24 licence included in the support price?",
+    "No. The licence is paid separately at the vendor price, and support prices exclude VAT."
+   ]
+  ],
+  "cta": [
+   "We will size support to your workload",
+   "Tell us how many users you have and which requests come up most often. We will suggest an hour package in AED"
+  ],
+  "related": [
+   [
+    "/journal/bitrix24-implementation-contract",
+    "Bitrix24 implementation contract"
+   ],
+   [
+    "/journal/choose-bitrix24-partner-uae",
+    "How to choose a Bitrix24 partner in the UAE"
+   ],
+   [
+    "/journal/crm-implementation-cost-dubai",
+    "CRM implementation cost in Dubai"
+   ]
+  ]
+ }
+}

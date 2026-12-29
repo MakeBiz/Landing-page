@@ -1,0 +1,114 @@
+{
+ "slug": "sales-call-scorecard",
+ "date": "2026-12-29",
+ "rubric_ru": "Звонки",
+ "rubric_en": "Calls",
+ "ru": {
+  "title": "Карта оценки звонка продаж: шаблон и веса | MakeBiz",
+  "desc": "Карта оценки звонка продаж: шесть критериев с весами на 100 баллов, шкала 0-1-2, условный расчёт, сколько звонков проверять вручную и что учесть в ОАЭ.",
+  "h1": "Карта оценки звонка продаж: шаблон на 100 баллов, веса и расчёт",
+  "crumb": "Карта оценки звонка продаж",
+  "lead": "Карта оценки звонка нужна, чтобы два проверяющих ставили одному разговору одинаковый балл, а менеджер понимал, что именно исправить. Ниже шаблон из шести критериев с весами, пример расчёта, сколько звонков реально проверить вручную и что учесть команде в ОАЭ.",
+  "answer": "Карта оценки звонка продаж это 6-8 критериев с весами на 100 баллов: начало разговора, выявление задачи, предложение под задачу, возражения, следующий шаг и обязательные условия. Каждый критерий оценивают по шкале 0, 1 или 2, а балл равен весу, умноженному на оценку и делённому на 2.",
+  "body": "<h2>Шаблон: шесть критериев на 100 баллов</h2>\n<table><thead><tr><th>Критерий</th><th>Что слышно в записи</th><th>Вес</th></tr></thead><tbody>\n<tr><td><b>Начало разговора</b></td><td>Представился, назвал компанию и цель, проверил, удобно ли говорить, на каком языке клиенту удобнее</td><td>10</td></tr>\n<tr><td><b>Выявление задачи</b></td><td>Открытые вопросы о задаче, сроках, бюджете и о том, кто принимает решение</td><td>30</td></tr>\n<tr><td><b>Предложение под задачу</b></td><td>Говорит о том, что назвал клиент, а не обо всём продукте</td><td>15</td></tr>\n<tr><td><b>Возражения</b></td><td>Уточнил, что стоит за возражением, ответил по сути, проверил, снято ли оно</td><td>15</td></tr>\n<tr><td><b>Следующий шаг</b></td><td>Конкретное действие с датой: встреча, КП, демо, и как оно придёт клиенту, например в WhatsApp</td><td>20</td></tr>\n<tr><td><b>Обязательные условия</b></td><td>Предупредил о записи разговора, если это требует ваша политика, назвал условия оплаты и сроки</td><td>10</td></tr>\n<tr><td><b>Итого</b></td><td></td><td>100</td></tr>\n</tbody></table>\n<p>Веса отражают, что двигает сделку. В B2B-продаже выявление задачи и следующий шаг вместе дают половину балла. Для звонка, который только подтверждает заказ, веса нужно переставить.</p>\n<h2>Шкала и расчёт</h2>\n<p>Каждый критерий оценивается по трём уровням: 0 не сделано, 1 частично, 2 полностью. Балл критерия равен весу, умноженному на оценку и делённому на 2. Три уровня проще пятибалльной шкалы: два проверяющих чаще ставят одну и ту же оценку.</p>\n<table><thead><tr><th>Критерий</th><th>Вес</th><th>Оценка</th><th>Балл</th></tr></thead><tbody>\n<tr><td><b>Начало разговора</b></td><td>10</td><td>2</td><td>10</td></tr>\n<tr><td><b>Выявление задачи</b></td><td>30</td><td>1</td><td>15</td></tr>\n<tr><td><b>Предложение под задачу</b></td><td>15</td><td>1</td><td>7,5</td></tr>\n<tr><td><b>Возражения</b></td><td>15</td><td>2</td><td>15</td></tr>\n<tr><td><b>Следующий шаг</b></td><td>20</td><td>1</td><td>10</td></tr>\n<tr><td><b>Обязательные условия</b></td><td>10</td><td>2</td><td>10</td></tr>\n<tr><td><b>Итого</b></td><td>100</td><td></td><td>67,5</td></tr>\n</tbody></table>\n<p>Условный звонок набрал 67,5 из 100. Менеджер хорошо отработал возражение, но задал мало вопросов о задаче и договорился о следующем шаге без даты. На разборе обсуждают именно эти два критерия. Цифры условные.</p>\n<!--cta-->\n<h2>Сколько звонков оценивать</h2>\n<p>Условная команда из четырёх менеджеров делает по 25 звонков в день по 4 минуты. За 22 рабочих дня это 2 200 звонков и 8 800 минут разговоров в месяц.</p>\n<table><thead><tr><th>Подход</th><th>Что оценивается</th><th>Затраты</th></tr></thead><tbody>\n<tr><td><b>Ручная проверка 5% звонков</b></td><td>110 звонков в месяц</td><td>около 27,5 часа проверяющего при 15 минутах на звонок</td></tr>\n<tr><td><b>Речевая аналитика</b></td><td>все 2 200 звонков</td><td>пакет 10 000 минут, 1 700 AED в месяц</td></tr>\n</tbody></table>\n<p class=\"note\">Цена речевой аналитики MakeBiz Technologies со страницы цен, без НДС.</p>\n<p>При ручной проверке руководитель видит выборку, при автоматической каждого менеджера и каждый разговор, а слушает только проблемные. Чем отличаются эти подходы и как их совместить, разобрано в гайде <a href=\"/journal/call-quality-team-vs-system\">о контроле качества звонков</a>.</p>\n<h2>Как проверить, что карта оценки работает</h2>\n<ol>\n<li>Два проверяющих независимо оценивают одни и те же пять звонков.</li>\n<li>Если по какому-то критерию оценки расходятся чаще чем в одном звонке из пяти, перепишите его так, чтобы его можно было услышать в записи.</li>\n<li>Сравните средний балл звонков, после которых сделка дошла до оплаты, и звонков без оплаты. Если разницы почти нет, карта оценивает не то, что влияет на продажу.</li>\n<li>Повторяйте сверку раз в квартал и после каждого изменения скрипта.</li>\n</ol>\n<h2>Что учесть в ОАЭ</h2>\n<ul>\n<li><b>Язык разговора.</b> Команда часто говорит с клиентами на английском, русском и арабском. Карта оценки должна быть одной для всех языков, а проверяющий должен понимать язык звонка.</li>\n<li><b>Продолжение в WhatsApp.</b> Многие договорённости уходят в переписку. Проверяйте, отправил ли менеджер обещанное после звонка, иначе следующий шаг существует только на словах.</li>\n<li><b>Запись разговоров.</b> Правила предупреждения о записи стоит согласовать с юристом. Что важно учесть, собрано в гайде <a href=\"/journal/call-recording-consent-uae\">о записи звонков в ОАЭ</a>.</li>\n</ul>\n<h2>Частые ошибки</h2>\n<ul>\n<li>Критерии, которые нельзя услышать: «был уверен», «проявил заботу».</li>\n<li>Двадцать пунктов вместо шести-восьми.</li>\n<li>Одна карта для холодного звонка, демо и повторного клиента.</li>\n<li>Балл без разбора с менеджером.</li>\n</ul>\n<p>Как разбирать звонки с менеджером и что спрашивать на разборе, описано в гайде <a href=\"/journal/sales-call-analysis\">об анализе звонков продаж</a>.</p>\n<h2>Когда подробная карта не нужна</h2>\n<p>Если менеджер делает меньше 20 звонков в неделю, руководитель может послушать каждый и обойтись коротким чек-листом. Подробная карта с весами нужна, когда звонков много, проверяющих несколько или оценки должны быть сопоставимы между менеджерами.</p>",
+  "mid": [
+   "Оценим все звонки отдела по вашей карте",
+   "Подключим речевую аналитику к записям разговоров и настроим критерии под ваш скрипт",
+   "Обсудить подключение"
+  ],
+  "faq": [
+   [
+    "Что такое карта оценки звонка?",
+    "Это список из 6-8 критериев с весами, по которому оценивают разговор менеджера. Каждый критерий описывает то, что слышно в записи."
+   ],
+   [
+    "Какие критерии включить?",
+    "Начало разговора, выявление задачи, предложение под задачу, работа с возражениями, следующий шаг с датой и обязательные условия вашей политики."
+   ],
+   [
+    "Как посчитать балл звонка?",
+    "Для каждого критерия умножьте вес на оценку 0, 1 или 2 и разделите на 2, затем сложите. Максимум 100 баллов."
+   ],
+   [
+    "Сколько звонков проверять вручную?",
+    "Столько, сколько успевает проверяющий без спешки. В примере выше 5% звонков занимают около 27,5 часа в месяц. Чтобы видеть каждый разговор, используют речевую аналитику."
+   ],
+   [
+    "Сколько стоит автоматическая оценка звонков?",
+    "У MakeBiz Technologies 5 000 минут стоят 1 000 AED в месяц, 10 000 минут 1 700 AED, от 30 000 минут от 4 000 AED."
+   ]
+  ],
+  "cta": [
+   "Настроим оценку звонков под ваш скрипт",
+   "Напишите, сколько у вас менеджеров и звонков в день. Предложим критерии и пакет минут в AED"
+  ],
+  "related": [
+   [
+    "/journal/sales-call-analysis",
+    "Анализ звонков продаж"
+   ],
+   [
+    "/journal/call-quality-team-vs-system",
+    "Контроль качества звонков: команда или система"
+   ],
+   [
+    "/journal/call-recording-consent-uae",
+    "Запись звонков в ОАЭ: правила согласия"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Sales call scorecard: template, criteria and weights | MakeBiz",
+  "desc": "Sales call scorecard: six weighted criteria totalling 100 points, a 0-1-2 scale, a worked example, how many calls to review by hand and what matters in the UAE.",
+  "h1": "Sales call scorecard: a 100-point template, weights and a worked example",
+  "crumb": "Sales call scorecard",
+  "lead": "A call scorecard lets two reviewers give the same conversation the same score and shows the rep exactly what to fix. Below is a six-criterion template with weights, a worked example, how many calls you can realistically review by hand and what a UAE team should consider.",
+  "answer": "A sales call scorecard is six to eight weighted criteria totalling 100 points: opening, discovery, solution fit, objections, next step and required items. Each criterion is rated 0, 1 or 2, and its score is the weight multiplied by the rating and divided by 2.",
+  "body": "<h2>Template: six criteria, 100 points</h2>\n<table><thead><tr><th>Criterion</th><th>What you can hear in the recording</th><th>Weight</th></tr></thead><tbody>\n<tr><td><b>Opening</b></td><td>Introduces self, company and purpose, checks it is a good time and which language the customer prefers</td><td>10</td></tr>\n<tr><td><b>Discovery</b></td><td>Open questions about the task, timing, budget and who makes the decision</td><td>30</td></tr>\n<tr><td><b>Solution fit</b></td><td>Talks about what the customer named, not the whole product</td><td>15</td></tr>\n<tr><td><b>Objections</b></td><td>Clarifies what is behind the objection, answers it and checks it is resolved</td><td>15</td></tr>\n<tr><td><b>Next step</b></td><td>A specific action with a date: meeting, quote, demo, and how it reaches the customer, for example on WhatsApp</td><td>20</td></tr>\n<tr><td><b>Required items</b></td><td>Mentions call recording where your policy requires it, states payment terms and timelines</td><td>10</td></tr>\n<tr><td><b>Total</b></td><td></td><td>100</td></tr>\n</tbody></table>\n<p>The weights reflect what moves a deal. In B2B sales, discovery and the next step together make up half the score. For a call that only confirms an order, the weights should be rearranged.</p>\n<h2>Scale and calculation</h2>\n<p>Each criterion is scored on three levels: 0 not done, 1 partly done, 2 fully done. The criterion score is the weight multiplied by the rating and divided by 2. Three levels are simpler than a five-point scale: two reviewers give the same rating more often.</p>\n<table><thead><tr><th>Criterion</th><th>Weight</th><th>Rating</th><th>Score</th></tr></thead><tbody>\n<tr><td><b>Opening</b></td><td>10</td><td>2</td><td>10</td></tr>\n<tr><td><b>Discovery</b></td><td>30</td><td>1</td><td>15</td></tr>\n<tr><td><b>Solution fit</b></td><td>15</td><td>1</td><td>7.5</td></tr>\n<tr><td><b>Objections</b></td><td>15</td><td>2</td><td>15</td></tr>\n<tr><td><b>Next step</b></td><td>20</td><td>1</td><td>10</td></tr>\n<tr><td><b>Required items</b></td><td>10</td><td>2</td><td>10</td></tr>\n<tr><td><b>Total</b></td><td>100</td><td></td><td>67.5</td></tr>\n</tbody></table>\n<p>The illustrative call scored 67.5 out of 100. The rep handled the objection well but asked few discovery questions and agreed a next step without a date. Those two criteria are what the coaching session covers. The figures are illustrative.</p>\n<!--cta-->\n<h2>How many calls to score</h2>\n<p>An illustrative team of four reps makes 25 calls a day each, 4 minutes on average. Over 22 working days that is 2,200 calls and 8,800 minutes of conversation a month.</p>\n<table><thead><tr><th>Approach</th><th>What gets scored</th><th>Cost</th></tr></thead><tbody>\n<tr><td><b>Manual review of 5% of calls</b></td><td>110 calls a month</td><td>about 27.5 reviewer hours at 15 minutes per call</td></tr>\n<tr><td><b>Speech analytics</b></td><td>all 2,200 calls</td><td>10,000-minute package, AED 1,700 a month</td></tr>\n</tbody></table>\n<p class=\"note\">MakeBiz Technologies speech analytics price from the pricing page, excluding VAT.</p>\n<p>Manual review shows a sample. Automated scoring shows every rep and every conversation, and the manager listens only to the problem calls. How the two approaches differ and how to combine them is covered in the guide <a href=\"/journal/call-quality-team-vs-system\">on call quality control</a>.</p>\n<h2>How to check that the scorecard works</h2>\n<ol>\n<li>Two reviewers score the same five calls independently.</li>\n<li>If ratings on a criterion differ in more than one call out of five, rewrite it so that it can be heard in the recording.</li>\n<li>Compare the average score of calls that led to a paid deal with calls that did not. If there is almost no difference, the scorecard measures the wrong things.</li>\n<li>Repeat the check every quarter and after every script change.</li>\n</ol>\n<h2>What to consider in the UAE</h2>\n<ul>\n<li><b>Call language.</b> Teams often speak to customers in English, Russian and Arabic. The scorecard should be the same for every language, and the reviewer must understand the language of the call.</li>\n<li><b>Follow-up on WhatsApp.</b> Many agreements move into chat. Check that the rep sent what was promised after the call, otherwise the next step exists only in words.</li>\n<li><b>Call recording.</b> Agree the rules for notifying customers about recording with your lawyer. The key points are collected in the guide <a href=\"/journal/call-recording-consent-uae\">on call recording in the UAE</a>.</li>\n</ul>\n<h2>Common mistakes</h2>\n<ul>\n<li>Criteria that cannot be heard: \"was confident\", \"showed care\".</li>\n<li>Twenty items instead of six to eight.</li>\n<li>One scorecard for cold calls, demos and repeat customers.</li>\n<li>A score without a coaching conversation.</li>\n</ul>\n<p>How to review calls with a rep and what to ask in the session is described in the guide <a href=\"/journal/sales-call-analysis\">on sales call analysis</a>.</p>\n<h2>When a detailed scorecard is not needed</h2>\n<p>If a rep makes fewer than 20 calls a week, the manager can listen to each one and use a short checklist. A weighted scorecard is needed when there are many calls, several reviewers, or scores must be comparable across reps.</p>",
+  "mid": [
+   "We will score every call against your scorecard",
+   "We connect speech analytics to your call recordings and set the criteria to your script",
+   "Discuss the setup"
+  ],
+  "faq": [
+   [
+    "What is a sales call scorecard?",
+    "A list of six to eight weighted criteria used to rate a rep's conversation. Each criterion describes something you can hear in the recording."
+   ],
+   [
+    "Which criteria should it include?",
+    "Opening, discovery, solution fit, objection handling, a dated next step and the items your policy requires."
+   ],
+   [
+    "How do we calculate a call score?",
+    "For each criterion multiply the weight by the rating of 0, 1 or 2 and divide by 2, then add them up. The maximum is 100 points."
+   ],
+   [
+    "How many calls should we review manually?",
+    "As many as a reviewer can score without rushing. In the example above, 5% of calls take about 27.5 hours a month. To see every conversation, teams use speech analytics."
+   ],
+   [
+    "How much does automated call scoring cost?",
+    "At MakeBiz Technologies 5,000 minutes cost AED 1,000 a month, 10,000 minutes AED 1,700, and from 30,000 minutes from AED 4,000."
+   ]
+  ],
+  "cta": [
+   "We will set up call scoring for your script",
+   "Tell us how many reps you have and how many calls a day they make. We will suggest criteria and a minutes package in AED"
+  ],
+  "related": [
+   [
+    "/journal/sales-call-analysis",
+    "Sales call analysis"
+   ],
+   [
+    "/journal/call-quality-team-vs-system",
+    "Call quality control: team or software"
+   ],
+   [
+    "/journal/call-recording-consent-uae",
+    "Call recording consent in the UAE"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "slug": "ai-recruitment-screening",
+ "date": "2026-12-29",
+ "rubric_ru": "ИИ-агенты",
+ "rubric_en": "AI agents",
+ "ru": {
+  "title": "ИИ в отборе кандидатов: какие этапы отдать | MakeBiz",
+  "desc": "ИИ в отборе кандидатов для компаний в ОАЭ: какие этапы найма отдать ИИ, условный расчёт на 300 откликов, запуск за четыре шага, риски и цена агента в AED.",
+  "h1": "ИИ в отборе кандидатов: какие этапы отдать, сколько времени это экономит и риски",
+  "crumb": "ИИ в отборе кандидатов",
+  "lead": "На массовую вакансию в ОАЭ легко приходят сотни откликов, и рекрутер тратит дни на первый разбор. ИИ может взять на себя первый фильтр, ответ кандидату и короткое интервью в чате. Ниже какие этапы стоит отдать, сколько времени это экономит на одной вакансии, как запустить и чего опасаться.",
+  "answer": "ИИ в отборе кандидатов берёт на себя первичный разбор откликов, мгновенный ответ, короткое интервью в чате и назначение встречи. Финальное решение и спорные отказы остаются за человеком. На условной вакансии с 300 откликами это сокращает время рекрутера с 20 часов примерно до 3,7.",
+  "body": "<h2>Какие этапы найма отдать ИИ</h2>\n<table><thead><tr><th>Этап</th><th>Что делает ИИ</th><th>Что остаётся человеку</th></tr></thead><tbody>\n<tr><td><b>Первичный разбор откликов</b></td><td>Сверяет резюме с обязательными требованиями вакансии и раскладывает отклики на группы</td><td>Утверждает требования и проверяет выборку отклонённых</td></tr>\n<tr><td><b>Ответ кандидату</b></td><td>Сразу отвечает, задаёт уточняющие вопросы о графике, визе, опыте</td><td>Решает, какие вопросы допустимы</td></tr>\n<tr><td><b>Короткое интервью</b></td><td>Проводит первое интервью в чате по сценарию и записывает ответы</td><td>Читает итог и решает, кого звать дальше</td></tr>\n<tr><td><b>Назначение встречи</b></td><td>Предлагает время по календарю рекрутера</td><td>Проводит интервью</td></tr>\n<tr><td><b>Финальное решение</b></td><td>Не участвует</td><td>Всегда человек</td></tr>\n</tbody></table>\n<p>ИИ берёт на себя скорость и первый фильтр. Решение о найме и отказ по спорным случаям остаются за человеком: так меньше риск, что система отсеет хорошего кандидата из-за формулировки в резюме.</p>\n<h2>Условный расчёт: одна вакансия, 300 откликов</h2>\n<table><thead><tr><th>Показатель</th><th>Вручную</th><th>С ИИ</th></tr></thead><tbody>\n<tr><td><b>Откликов</b></td><td>300</td><td>300</td></tr>\n<tr><td><b>Что смотрит рекрутер</b></td><td>все 300 резюме по 4 минуты</td><td>40 отобранных по 4 минуты и 30 отклонённых по 2 минуты</td></tr>\n<tr><td><b>Минут рекрутера</b></td><td>1 200</td><td>220</td></tr>\n<tr><td><b>Часов рекрутера</b></td><td>20</td><td>около 3,7</td></tr>\n</tbody></table>\n<p>Рекрутер экономит около 16 часов на одной вакансии, и кандидаты получают ответ в тот же день, а не через неделю. Проверка 30 отклонённых откликов нужна, чтобы вовремя заметить, если ИИ отсеивает не тех. Цифры условные.</p>\n<!--cta-->\n<h2>Как запустить за четыре шага</h2>\n<ol>\n<li>Выберите одну вакансию с большим потоком откликов, например менеджер по продажам или администратор.</li>\n<li>Запишите обязательные требования и то, что требованием не является. Например, опыт в CRM обязателен, конкретный университет нет.</li>\n<li>Пропустите через ИИ отклики прошлой закрытой вакансии и сравните его отбор с тем, кого выбрал рекрутер.</li>\n<li>Запустите на живой вакансии, первые две недели проверяйте все отклонения вручную.</li>\n</ol>\n<p>Как устроить пилот ИИ-агента с понятными критериями успеха, разобрано в гайде <a href=\"/journal/ai-adoption-plan\">о плане внедрения ИИ на 90 дней</a>.</p>\n<h2>Риски и как их снизить</h2>\n<ul>\n<li><b>Предвзятость.</b> ИИ может повторить привычки прошлых решений. Не используйте в критериях возраст, пол, национальность и другие признаки, не связанные с работой, и регулярно смотрите, кого система отклоняет.</li>\n<li><b>Резюме, написанные с помощью ИИ.</b> Кандидаты тоже пользуются нейросетями, поэтому гладкое резюме говорит меньше, чем раньше. Короткое интервью с конкретными вопросами о прошлом опыте полезнее оценки текста резюме.</li>\n<li><b>Открытость.</b> Скажите кандидату, что первое общение ведёт ИИ-ассистент, и дайте способ связаться с человеком.</li>\n<li><b>Персональные данные.</b> Резюме это персональные данные. Где хранятся отклики и кто к ним имеет доступ, стоит согласовать с юристом до запуска.</li>\n</ul>\n<h2>Сколько это стоит</h2>\n<table><thead><tr><th>Что</th><th>Цена</th></tr></thead><tbody>\n<tr><td><b>Один ИИ-агент, пакет Start</b></td><td>5 000 AED разово</td></tr>\n<tr><td><b>Сопровождение агента</b></td><td>10% стоимости внедрения в месяц</td></tr>\n<tr><td><b>Демо на вашем процессе</b></td><td>бесплатно, 30-40 минут</td></tr>\n</tbody></table>\n<p class=\"note\">Цены MakeBiz Technologies со страницы цен, без НДС.</p>\n<p>Для агента за 5 000 AED сопровождение составит 500 AED в месяц. Что входит в цену агента и из чего складывается смета, разобрано в гайде <a href=\"/journal/ai-agents-for-business-cost\">о стоимости ИИ-агентов для бизнеса</a>, а как выбрать подрядчика, в гайде <a href=\"/journal/choose-ai-agent-company-uae\">о выборе компании по разработке ИИ-агентов в ОАЭ</a>.</p>\n<h2>Частые ошибки</h2>\n<ul>\n<li>Дать ИИ право окончательного отказа без выборочной проверки.</li>\n<li>Не записать требования вакансии и ждать, что ИИ сам поймёт, кто нужен.</li>\n<li>Запустить сразу на всех вакансиях.</li>\n<li>Скрывать от кандидата, что с ним общается ИИ.</li>\n</ul>\n<h2>Когда ИИ в отборе не нужен</h2>\n<p>Если на вакансию приходит меньше 30 откликов или вы нанимаете редких специалистов по рекомендациям, рекрутер справится быстрее сам. ИИ окупается на массовых вакансиях, где отклики идут сотнями, а кандидаты ждут ответа и уходят к другим работодателям.</p>",
+  "mid": [
+   "Покажем ИИ-отбор на вашей вакансии",
+   "Пропустим отклики прошлой вакансии через агента и сравним с выбором вашего рекрутера",
+   "Заказать демо"
+  ],
+  "faq": [
+   [
+    "Какие этапы найма можно отдать ИИ?",
+    "Первичный разбор откликов, ответ кандидату, короткое интервью в чате и назначение встречи. Финальное решение остаётся за человеком."
+   ],
+   [
+    "Сколько времени экономит ИИ в отборе?",
+    "На условной вакансии с 300 откликами время рекрутера сокращается с 20 часов примерно до 3,7, а кандидаты получают ответ в тот же день."
+   ],
+   [
+    "Может ли ИИ отсеять хорошего кандидата?",
+    "Да, поэтому первые две недели все отказы проверяют вручную, а дальше регулярно смотрят выборку отклонённых."
+   ],
+   [
+    "Нужно ли говорить кандидату, что с ним общается ИИ?",
+    "Да. Скажите, что первое общение ведёт ИИ-ассистент, и дайте способ связаться с человеком."
+   ],
+   [
+    "Сколько стоит ИИ-агент для отбора?",
+    "У MakeBiz Technologies один агент стоит от 5 000 AED разово, сопровождение 10% стоимости внедрения в месяц. Демо бесплатно."
+   ]
+  ],
+  "cta": [
+   "Запустим ИИ-отбор на одной вакансии",
+   "Напишите, какую вакансию и сколько откликов вы получаете. Предложим сценарий и смету в AED"
+  ],
+  "related": [
+   [
+    "/journal/ai-agents-for-business-cost",
+    "ИИ-агенты для бизнеса: что входит и сколько стоит"
+   ],
+   [
+    "/journal/choose-ai-agent-company-uae",
+    "Как выбрать компанию по ИИ-агентам в ОАЭ"
+   ],
+   [
+    "/journal/ai-adoption-plan",
+    "План внедрения ИИ: первые 90 дней"
+   ]
+  ]
+ },
+ "en": {
+  "title": "AI for recruitment screening: what to automate | MakeBiz",
+  "desc": "AI for recruitment screening in the UAE: which hiring stages to give to AI, an example with 300 applications, a four-step launch, risks and agent cost in AED.",
+  "h1": "AI for recruitment screening: which stages to automate, time saved and the risks",
+  "crumb": "AI for recruitment screening",
+  "lead": "A high-volume vacancy in the UAE easily attracts hundreds of applications, and a recruiter spends days on the first pass. AI can take on the first filter, the reply to the candidate and a short chat interview. Below is which stages to hand over, how much time it saves on one vacancy, how to launch and what to watch out for.",
+  "answer": "AI in recruitment screening handles the first pass on applications, an instant reply, a short chat interview and booking a meeting. The final decision and borderline rejections stay with a person. On an illustrative vacancy with 300 applications it cuts recruiter time from 20 hours to about 3.7.",
+  "body": "<h2>Which hiring stages to give to AI</h2>\n<table><thead><tr><th>Stage</th><th>What AI does</th><th>What stays with a person</th></tr></thead><tbody>\n<tr><td><b>First pass on applications</b></td><td>Checks CVs against the must-have requirements and sorts applications into groups</td><td>Approves the requirements and checks a sample of rejections</td></tr>\n<tr><td><b>Reply to the candidate</b></td><td>Replies at once and asks follow-up questions on schedule, visa and experience</td><td>Decides which questions are acceptable</td></tr>\n<tr><td><b>Short interview</b></td><td>Runs a first interview in chat to a script and records the answers</td><td>Reads the summary and decides who goes forward</td></tr>\n<tr><td><b>Booking a meeting</b></td><td>Offers times from the recruiter's calendar</td><td>Runs the interview</td></tr>\n<tr><td><b>Final decision</b></td><td>Not involved</td><td>Always a person</td></tr>\n</tbody></table>\n<p>AI provides speed and the first filter. The hiring decision and rejections in borderline cases stay with a person, which lowers the risk of the system screening out a good candidate because of how a CV is worded.</p>\n<h2>Illustrative example: one vacancy, 300 applications</h2>\n<table><thead><tr><th>Measure</th><th>Manual</th><th>With AI</th></tr></thead><tbody>\n<tr><td><b>Applications</b></td><td>300</td><td>300</td></tr>\n<tr><td><b>What the recruiter reviews</b></td><td>all 300 CVs at 4 minutes each</td><td>40 shortlisted at 4 minutes and 30 rejected at 2 minutes</td></tr>\n<tr><td><b>Recruiter minutes</b></td><td>1,200</td><td>220</td></tr>\n<tr><td><b>Recruiter hours</b></td><td>20</td><td>about 3.7</td></tr>\n</tbody></table>\n<p>The recruiter saves about 16 hours on one vacancy, and candidates get a reply the same day rather than a week later. Checking 30 rejected applications is how you notice early if the AI is screening out the wrong people. The figures are illustrative.</p>\n<!--cta-->\n<h2>How to launch in four steps</h2>\n<ol>\n<li>Pick one vacancy with a high volume of applications, such as a sales rep or an administrator.</li>\n<li>Write down the must-have requirements and what is not a requirement. For example, CRM experience is required, a particular university is not.</li>\n<li>Run the applications from a past, closed vacancy through the AI and compare its shortlist with the recruiter's choice.</li>\n<li>Go live on a real vacancy and check every rejection manually for the first two weeks.</li>\n</ol>\n<p>How to run an AI agent pilot with clear success criteria is covered in the guide <a href=\"/journal/ai-adoption-plan\">on the 90-day AI adoption plan</a>.</p>\n<h2>Risks and how to reduce them</h2>\n<ul>\n<li><b>Bias.</b> AI can repeat the habits of past decisions. Keep age, gender, nationality and other traits unrelated to the job out of the criteria, and regularly review whom the system rejects.</li>\n<li><b>AI-written CVs.</b> Candidates use AI too, so a polished CV says less than it used to. A short interview with specific questions about past work is more useful than scoring the CV text.</li>\n<li><b>Transparency.</b> Tell candidates that the first conversation is with an AI assistant and give them a way to reach a person.</li>\n<li><b>Personal data.</b> CVs are personal data. Agree with your lawyer before launch where applications are stored and who can access them.</li>\n</ul>\n<h2>What it costs</h2>\n<table><thead><tr><th>Item</th><th>Price</th></tr></thead><tbody>\n<tr><td><b>One AI agent, Start package</b></td><td>AED 5,000 one-off</td></tr>\n<tr><td><b>Agent maintenance</b></td><td>10% of implementation cost a month</td></tr>\n<tr><td><b>Demo on your process</b></td><td>free, 30-40 minutes</td></tr>\n</tbody></table>\n<p class=\"note\">MakeBiz Technologies prices from the pricing page, excluding VAT.</p>\n<p>For an AED 5,000 agent, maintenance comes to AED 500 a month. What the agent price includes and how the estimate is built is in the guide <a href=\"/journal/ai-agents-for-business-cost\">on AI agent costs for business</a>, and how to pick a contractor in the guide <a href=\"/journal/choose-ai-agent-company-uae\">on choosing an AI agent company in the UAE</a>.</p>\n<h2>Common mistakes</h2>\n<ul>\n<li>Letting the AI make final rejections without spot checks.</li>\n<li>Not writing down the vacancy requirements and expecting the AI to work out who you need.</li>\n<li>Launching on every vacancy at once.</li>\n<li>Hiding from candidates that they are talking to AI.</li>\n</ul>\n<h2>When AI screening is not needed</h2>\n<p>If a vacancy gets fewer than 30 applications or you hire rare specialists through referrals, a recruiter will be faster alone. AI pays off on high-volume roles where applications arrive in hundreds and candidates who wait for a reply go to other employers.</p>",
+  "mid": [
+   "We will show AI screening on your vacancy",
+   "We run applications from a past vacancy through the agent and compare with your recruiter's choice",
+   "Book a demo"
+  ],
+  "faq": [
+   [
+    "Which hiring stages can be given to AI?",
+    "The first pass on applications, the reply to the candidate, a short chat interview and booking a meeting. The final decision stays with a person."
+   ],
+   [
+    "How much time does AI screening save?",
+    "On an illustrative vacancy with 300 applications, recruiter time drops from 20 hours to about 3.7, and candidates get a reply the same day."
+   ],
+   [
+    "Can AI screen out a good candidate?",
+    "Yes, which is why every rejection is checked manually for the first two weeks and a sample of rejections is reviewed regularly after that."
+   ],
+   [
+    "Should candidates be told they are talking to AI?",
+    "Yes. Tell them that the first conversation is with an AI assistant and give them a way to reach a person."
+   ],
+   [
+    "How much does an AI screening agent cost?",
+    "At MakeBiz Technologies one agent costs from AED 5,000 one-off, with maintenance at 10% of implementation cost a month. The demo is free."
+   ]
+  ],
+  "cta": [
+   "We will launch AI screening on one vacancy",
+   "Tell us which vacancy and how many applications you receive. We will suggest a scenario and an estimate in AED"
+  ],
+  "related": [
+   [
+    "/journal/ai-agents-for-business-cost",
+    "AI agents for business: what is included and the cost"
+   ],
+   [
+    "/journal/choose-ai-agent-company-uae",
+    "How to choose an AI agent company in the UAE"
+   ],
+   [
+    "/journal/ai-adoption-plan",
+    "AI adoption plan: the first 90 days"
+   ]
+  ]
+ }
+}
