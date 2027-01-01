@@ -1,0 +1,114 @@
+{
+ "slug": "payment-follow-up-invoice-to-paid",
+ "date": "2027-01-01",
+ "rubric_ru": "Автоматизация",
+ "rubric_en": "Automation",
+ "ru": {
+  "title": "Контроль оплаты счетов в CRM: от счёта до оплаты | MakeBiz",
+  "desc": "Контроль оплаты счетов в CRM: стадии счёта, график напоминаний клиенту до и после срока, кто отвечает, что умеет Битрикс24 и условный расчёт срока оплаты в AED.",
+  "h1": "Контроль оплаты счетов в CRM: стадии, график напоминаний и кто отвечает",
+  "crumb": "Контроль оплаты счетов в CRM",
+  "lead": "Сделка закрыта, счёт отправлен, и все считают работу сделанной. А деньги приходят через полтора месяца или не приходят вовсе, потому что никто не напомнил вовремя. Если у счёта в CRM есть стадии, срок оплаты и ответственный, напоминания уходят по графику, а руководитель видит, какие деньги и у кого задерживаются. Ниже стадии счёта, график напоминаний и условный расчёт.",
+  "answer": "Чтобы контролировать оплату в CRM, у каждого счёта должны быть срок оплаты, ответственный и стадии от выставления до оплаты. Напоминания идут по графику: за 3 дня до срока, в день срока, через 7, 14 и 30 дней после. В Битрикс24 правила автоматизации умеют запускаться до даты из поля, а триггеры отслеживают оплату счёта и переводят его на следующую стадию.",
+  "body": "<h2>Стадии счёта</h2>\n<table><thead><tr><th>Стадия</th><th>Что значит</th><th>Кто отвечает</th></tr></thead><tbody>\n<tr><td><b>Выставлен</b></td><td>Счёт создан и отправлен клиенту</td><td>Менеджер</td></tr>\n<tr><td><b>Получен клиентом</b></td><td>Клиент подтвердил, что счёт у него и принят к оплате</td><td>Менеджер</td></tr>\n<tr><td><b>Срок оплаты наступил</b></td><td>Дата оплаты прошла, денег нет</td><td>Менеджер</td></tr>\n<tr><td><b>Просрочен больше 14 дней</b></td><td>Разговор с клиентом о дате оплаты</td><td>Менеджер и руководитель</td></tr>\n<tr><td><b>Просрочен больше 30 дней</b></td><td>Решение: график, приостановка работ, претензия</td><td>Руководитель и финансы</td></tr>\n<tr><td><b>Оплачен</b></td><td>Деньги на счёте</td><td>Финансы отмечают, CRM переводит</td></tr>\n</tbody></table>\n<p>Стадия «получен клиентом» рано ловит типичные проблемы: счёт ушёл не тому человеку, в нём не те реквизиты или нужен номер заказа на закупку.</p>\n<h2>График напоминаний</h2>\n<table><thead><tr><th>Когда</th><th>Что отправить</th><th>Кто</th></tr></thead><tbody>\n<tr><td><b>За 3 дня до срока</b></td><td>Вежливое напоминание с номером счёта, суммой и датой</td><td>Автоматически</td></tr>\n<tr><td><b>В день срока</b></td><td>Напоминание и ссылка на счёт</td><td>Автоматически</td></tr>\n<tr><td><b>Через 7 дней после срока</b></td><td>Звонок или сообщение: что мешает оплате, когда ждать</td><td>Менеджер</td></tr>\n<tr><td><b>Через 14 дней</b></td><td>Разговор с тем, кто принимает решение, письменная дата оплаты</td><td>Менеджер и руководитель</td></tr>\n<tr><td><b>Через 30 дней</b></td><td>Решение о дальнейших шагах по договору</td><td>Руководитель</td></tr>\n</tbody></table>\n<p>Первые два напоминания можно отправлять автоматически. С 7 дней после срока нужен человек, который выяснит причину.</p>\n<h2>Что умеет Битрикс24</h2>\n<ul>\n<li><b>Правила автоматизации по дате.</b> Правило можно запустить до события или после него по полю с датой, например отправить напоминание за день до срока оплаты.</li>\n<li><b>Триггеры по оплате.</b> Триггер отслеживает оплату счёта и переводит сделку или счёт на следующую стадию.</li>\n<li><b>Бизнес-процессы для счетов.</b> Процесс может создать счёт по данным сделки и перевести его в стадию «оплачен», когда клиент заплатил.</li>\n</ul>\n<p>Как выстроить путь клиента от первой заявки до оплаты целиком, разобрано в гайде <a href=\"/journal/sales-automation-lead-to-payment\">об автоматизации продаж от заявки до оплаты</a>.</p>\n<!--cta-->\n<h2>Условный расчёт: сколько денег ждёт</h2>\n<p>Условная компания выставляет счета на 600 000 AED в месяц без VAT, срок оплаты 30 дней. Сейчас клиенты платят в среднем через 52 дня. Предположим, что с графиком напоминаний средний срок сокращается до 38 дней.</p>\n<table><thead><tr><th>Показатель</th><th>Сейчас</th><th>С напоминаниями</th></tr></thead><tbody>\n<tr><td><b>Выставлено в день, AED</b></td><td>20 000</td><td>20 000</td></tr>\n<tr><td><b>Средний срок оплаты, дней</b></td><td>52</td><td>38</td></tr>\n<tr><td><b>Денег в неоплаченных счетах, AED</b></td><td>1 040 000</td><td>760 000</td></tr>\n<tr><td><b>Освободится, AED</b></td><td></td><td>280 000</td></tr>\n</tbody></table>\n<p>Расчёт такой: 600 000 AED в месяц это около 20 000 AED в календарный день, умноженные на средний срок оплаты. Сокращение срока на 14 дней освобождает 280 000 AED, которые иначе лежали бы в долгах клиентов. Цифры условные. Какие ещё показатели собственнику стоит видеть каждую неделю, в гайде <a href=\"/journal/owner-dashboard-weekly-metrics\">о дашборде собственника</a>.</p>\n<h2>Что обычно идёт не так</h2>\n<ul>\n<li>Напоминание отправляют от имени системы без номера счёта и суммы, и клиент не понимает, о чём речь.</li>\n<li>Никто не отвечает за оплату: менеджер считает, что это финансы, финансы считают, что это менеджер.</li>\n<li>Оплату отмечают в учёте, но не в CRM, и клиенту продолжают напоминать об оплаченном счёте.</li>\n<li>На просрочку реагируют только через месяц, когда договориться уже труднее.</li>\n</ul>\n<h2>Сколько это стоит</h2>\n<p>Настройку стадий, правил и отчёта считаем по ставке 200 AED в час со страницы цен MakeBiz Technologies, без VAT. Условная оценка для одной воронки счетов с пятью правилами и отчётом по просрочке: 6-8 часов, то есть 1 200 - 1 600 AED. Если оплаты нужно подтягивать из учётной системы, интеграция с учётом считается отдельно, от 10 000 AED. Лицензия Битрикс24 оплачивается отдельно.</p>\n<h2>Когда отдельный контроль оплат не нужен</h2>\n<p>Если вы работаете по полной предоплате или счетов меньше десяти в месяц и бухгалтер видит каждый, достаточно еженедельной сверки. Контроль в CRM нужен, когда счетов много, сроки оплаты длинные, а просрочка заметно влияет на деньги компании.</p>",
+  "mid": [
+   "Настроим контроль оплат в CRM",
+   "Соберём стадии счёта, правила напоминаний и отчёт по просрочке в вашем Битрикс24",
+   "Обсудить задачу"
+  ],
+  "faq": [
+   [
+    "Как контролировать оплату счетов в CRM?",
+    "Завести у каждого счёта срок оплаты, ответственного и стадии от выставления до оплаты, настроить напоминания по графику и каждую неделю смотреть просрочку по срокам."
+   ],
+   [
+    "Когда напоминать клиенту об оплате?",
+    "Удобный график: за 3 дня до срока, в день срока, через 7, 14 и 30 дней после. Первые два напоминания можно отправлять автоматически, дальше нужен разговор."
+   ],
+   [
+    "Может ли Битрикс24 сам отметить, что счёт оплачен?",
+    "Триггеры и бизнес-процессы Битрикс24 отслеживают оплату счёта и переводят его на стадию оплаты. Если деньги приходят на банковский счёт, а не через оплату в Битрикс24, нужна связь с учётной системой или отметка финансов."
+   ],
+   [
+    "Кто должен отвечать за оплату счёта?",
+    "Менеджер, который вёл сделку, до 14 дней просрочки. Дальше подключается руководитель, а решения по просрочке больше 30 дней принимают вместе с финансами."
+   ],
+   [
+    "Сколько стоит настройка контроля оплат?",
+    "Условно 6-8 часов по ставке 200 AED, то есть 1 200 - 1 600 AED без VAT. Интеграция с учётной системой от 10 000 AED и лицензия Битрикс24 оплачиваются отдельно."
+   ]
+  ],
+  "cta": [
+   "Настроим контроль оплаты счетов",
+   "Напишите, сколько счетов вы выставляете в месяц и на каких условиях оплаты. Предложим стадии, график напоминаний и оценку в часах"
+  ],
+  "related": [
+   [
+    "/journal/sales-automation-lead-to-payment",
+    "Автоматизация продаж от заявки до оплаты"
+   ],
+   [
+    "/journal/owner-dashboard-weekly-metrics",
+    "Дашборд собственника"
+   ],
+   [
+    "/journal/contract-renewal-reminders-crm",
+    "Напоминания о продлении договоров"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Payment follow-up in CRM: from invoice to paid | MakeBiz",
+  "desc": "Payment follow-up in CRM: invoice stages, a reminder schedule before and after the due date, who owns it, what Bitrix24 offers and a worked example in AED.",
+  "h1": "Payment follow-up in CRM: invoice stages, reminder schedule and ownership",
+  "crumb": "Payment follow-up in CRM",
+  "lead": "The deal is won, the invoice is sent and everyone considers the job done. Then the money arrives six weeks later, or not at all, because nobody followed up in time. If each invoice in the CRM has stages, a due date and an owner, reminders go out on schedule and the manager sees which payments are late and with whom. Below are the invoice stages, a reminder schedule and an illustrative calculation.",
+  "answer": "To follow up payments in a CRM, each invoice needs a due date, an owner and stages from issued to paid. Reminders follow a schedule: 3 days before the due date, on the due date, then 7, 14 and 30 days after. In Bitrix24, automation rules can run before a date held in a field, and triggers track invoice payment and move the invoice to the next stage.",
+  "body": "<h2>Invoice stages</h2>\n<table><thead><tr><th>Stage</th><th>What it means</th><th>Who owns it</th></tr></thead><tbody>\n<tr><td><b>Issued</b></td><td>The invoice is created and sent to the customer</td><td>Rep</td></tr>\n<tr><td><b>Received by customer</b></td><td>The customer has confirmed they have it and it is accepted for payment</td><td>Rep</td></tr>\n<tr><td><b>Due date reached</b></td><td>The due date has passed and there is no payment</td><td>Rep</td></tr>\n<tr><td><b>Overdue more than 14 days</b></td><td>A conversation with the customer about a payment date</td><td>Rep and manager</td></tr>\n<tr><td><b>Overdue more than 30 days</b></td><td>A decision: payment plan, pausing work, a formal claim</td><td>Manager and finance</td></tr>\n<tr><td><b>Paid</b></td><td>The money is in the account</td><td>Finance confirms, the CRM moves it</td></tr>\n</tbody></table>\n<p>The Received by customer stage catches typical problems early: the invoice went to the wrong person, the details are wrong or a purchase order number is needed.</p>\n<h2>Reminder schedule</h2>\n<table><thead><tr><th>When</th><th>What to send</th><th>Who</th></tr></thead><tbody>\n<tr><td><b>3 days before the due date</b></td><td>A polite reminder with the invoice number, amount and date</td><td>Automatic</td></tr>\n<tr><td><b>On the due date</b></td><td>A reminder and a link to the invoice</td><td>Automatic</td></tr>\n<tr><td><b>7 days after the due date</b></td><td>A call or message: what is holding up payment and when to expect it</td><td>Rep</td></tr>\n<tr><td><b>14 days after</b></td><td>A conversation with the decision maker and a payment date in writing</td><td>Rep and manager</td></tr>\n<tr><td><b>30 days after</b></td><td>A decision on next steps under the contract</td><td>Manager</td></tr>\n</tbody></table>\n<p>The first two reminders can go out automatically. From 7 days overdue you need a person who finds out why.</p>\n<h2>What Bitrix24 offers</h2>\n<ul>\n<li><b>Date-based automation rules.</b> A rule can run before or after a date held in a field, for example sending a reminder one day before payment is due.</li>\n<li><b>Payment triggers.</b> A trigger tracks invoice payment and moves the deal or invoice to the next stage.</li>\n<li><b>Workflows for invoices.</b> A workflow can create an invoice from deal data and move it to the Paid stage when the customer pays.</li>\n</ul>\n<p>How to build the whole customer journey from first enquiry to payment is covered in the guide <a href=\"/journal/sales-automation-lead-to-payment\">on sales automation from lead to payment</a>.</p>\n<!--cta-->\n<h2>Illustrative calculation: how much money is waiting</h2>\n<p>An illustrative company invoices AED 600,000 a month excluding VAT on 30-day terms. Today customers pay after 52 days on average. Assume that a reminder schedule brings the average down to 38 days.</p>\n<table><thead><tr><th>Metric</th><th>Today</th><th>With reminders</th></tr></thead><tbody>\n<tr><td><b>Invoiced per day, AED</b></td><td>20,000</td><td>20,000</td></tr>\n<tr><td><b>Average days to pay</b></td><td>52</td><td>38</td></tr>\n<tr><td><b>Money in unpaid invoices, AED</b></td><td>1,040,000</td><td>760,000</td></tr>\n<tr><td><b>Released, AED</b></td><td></td><td>280,000</td></tr>\n</tbody></table>\n<p>The calculation: AED 600,000 a month is about AED 20,000 per calendar day, multiplied by the average days to pay. Cutting the average by 14 days releases AED 280,000 that would otherwise sit in customer debt. The figures are illustrative. Which other metrics an owner should see every week is in the guide <a href=\"/journal/owner-dashboard-weekly-metrics\">on the owner dashboard</a>.</p>\n<h2>What usually goes wrong</h2>\n<ul>\n<li>The reminder comes from the system without the invoice number or amount, and the customer does not know what it is about.</li>\n<li>Nobody owns payment: the rep thinks it is finance, finance thinks it is the rep.</li>\n<li>Payment is recorded in accounting but not in the CRM, so the customer keeps getting reminders about a paid invoice.</li>\n<li>Nobody reacts until a month overdue, when it is harder to agree a date.</li>\n</ul>\n<h2>What it costs</h2>\n<p>Setting up stages, rules and the report is charged at AED 200 per hour, as listed on the MakeBiz Technologies pricing page, excluding VAT. An illustrative estimate for one invoice pipeline with five rules and an overdue report is 6 to 8 hours, which is AED 1,200 to 1,600. If payments need to come in from your accounting system, the accounting integration is priced separately, from AED 10,000. The Bitrix24 licence is paid separately.</p>\n<h2>When separate payment follow-up is not needed</h2>\n<p>With full prepayment, or fewer than ten invoices a month, a weekly reconciliation is enough. Follow-up in the CRM is needed when there are many invoices, long payment terms and late payments that noticeably affect the company's cash.</p>",
+  "mid": [
+   "We will set up payment follow-up in your CRM",
+   "We build invoice stages, reminder rules and an overdue report in your Bitrix24",
+   "Discuss your case"
+  ],
+  "faq": [
+   [
+    "How do you follow up invoice payments in a CRM?",
+    "Give each invoice a due date, an owner and stages from issued to paid, set up reminders on a schedule and review overdue invoices by age every week."
+   ],
+   [
+    "When should you remind a customer about payment?",
+    "A practical schedule is 3 days before the due date, on the due date, then 7, 14 and 30 days after. The first two reminders can be automatic, after that you need a conversation."
+   ],
+   [
+    "Can Bitrix24 mark an invoice as paid by itself?",
+    "Bitrix24 triggers and workflows track invoice payment and move the invoice to the paid stage. If money arrives by bank transfer rather than through payment in Bitrix24, you need a link to your accounting system or a confirmation from finance."
+   ],
+   [
+    "Who should own payment of an invoice?",
+    "The rep who ran the deal, up to 14 days overdue. After that the manager joins, and decisions on anything over 30 days overdue are taken together with finance."
+   ],
+   [
+    "How much does payment follow-up setup cost?",
+    "Illustratively 6 to 8 hours at AED 200 per hour, which is AED 1,200 to 1,600 excluding VAT. An accounting integration from AED 10,000 and the Bitrix24 licence are paid separately."
+   ]
+  ],
+  "cta": [
+   "We will set up invoice payment follow-up",
+   "Tell us how many invoices you issue each month and on what payment terms. We will suggest stages, a reminder schedule and an estimate in hours"
+  ],
+  "related": [
+   [
+    "/journal/sales-automation-lead-to-payment",
+    "Sales automation from lead to payment"
+   ],
+   [
+    "/journal/owner-dashboard-weekly-metrics",
+    "Owner dashboard"
+   ],
+   [
+    "/journal/contract-renewal-reminders-crm",
+    "Contract renewal reminders"
+   ]
+  ]
+ }
+}

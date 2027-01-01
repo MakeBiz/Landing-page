@@ -4695,22 +4695,12 @@ Title: MakeBiz Journal: Bitrix24 and CRM guides for the UAE
 MakeBiz Journal
 # Journal: guides to Bitrix24 and CRM in the UAE
 Short answers to the questions companies ask before a CRM project in Dubai and across the Emirates: choosing a partner, plans, WhatsApp, processes and data
-The MakeBiz Technologies journal has 61 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
-Calls Bitrix24 AI agents Messaging Analytics Documents Automation Training Real estate Licences
-## Calls
-### Sales call scorecard: a 100-point template, weights and a worked example
-Sales call scorecard: six weighted criteria totalling 100 points, a 0-1-2 scale, a worked example, how many calls to review by hand and what matters in the UAE.
-29 December 2026 · 5 min
-### UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24
-UAE business telephony for CRM: SIP trunk or cloud PBX from du and e&, which suits a sales team, du prices as of 23 December 2026 and the Bitrix24 connection.
-23 December 2026 · 5 min
-### Call recording for business in the UAE: setup and cost
-What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
-21 December 2026 · 5 min
-### Call recording in UAE sales teams: consent and rules
-Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
-17 November 2026 · 7 min
+The MakeBiz Technologies journal has 66 guides for UAE companies: each opens with a short answer, then a table, a worked example and prices in AED with the date they were checked. New articles come out twice a week, market updates are in the news .
+Bitrix24 Analytics Automation Messaging Calls AI agents Documents Training Real estate Licences
 ## Bitrix24
+### Supplier invoice approval in Bitrix24: from request to payment without chasing emails
+Supplier invoice approval in Bitrix24: the standard Purchase Request, a custom workflow with thresholds, an approval matrix, a timing example and cost in AED.
+1 January 2027 · 5 min
 ### Lead distribution rules: methods, weights and setup in Bitrix24
 Lead distribution rules for a sales team: five methods, a weighted example with 120 leads, how to set up Bitrix24 queues and rules that stop leads getting lost.
 29 December 2026 · 5 min
@@ -4777,6 +4767,85 @@ CRM for a UAE car service centre: bay bookings, vehicle history, WhatsApp servic
 ### How to choose a Bitrix24 partner in the UAE
 Choosing a Bitrix24 partner in the UAE: vendor directory listing, contract and AED invoices, a fixed estimate, access ownership, support. 8 checks and a table.
 10 November 2026 · 7 min
+## Analytics
+### Sales commission from CRM data: plan types, deal fields and a worked example
+Sales commission from CRM data in the UAE: four plan types, the deal fields you need, a worked example in AED on payments and margin, and how to avoid disputes.
+1 January 2027 · 6 min
+### Sales KPIs for a UAE team: eight metrics, formulas and where to find them in the CRM
+Sales KPIs for a UAE sales team: eight metrics with formulas, where to find the data in the CRM, how often to check them, WhatsApp and AED points, an example.
+26 December 2026 · 5 min
+### Quarterly sales plan in CRM: how to split it by month and by rep
+How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
+22 December 2026 · 9 min
+### Sales analytics software: how to choose one for your team
+Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
+21 December 2026 · 5 min
+### Deal loss reasons in CRM: how to set them up and use them
+Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
+15 December 2026 · 8 min
+### Owner dashboard: what to track every week
+An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
+8 December 2026 · 8 min
+### Sales forecasting from CRM data
+Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
+11 November 2026 · 7 min
+### End-to-end marketing analytics: from ad click to payment
+End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
+11 November 2026 · 7 min
+### Why CRM reports lie and how to fix them
+Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
+11 November 2026 · 7 min
+### BI implementation: stages, timeline and roles
+BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
+11 November 2026 · 7 min
+## Automation
+### Payment follow-up in CRM: invoice stages, reminder schedule and ownership
+Payment follow-up in CRM: invoice stages, a reminder schedule before and after the due date, who owns it, what Bitrix24 offers and a worked example in AED.
+1 January 2027 · 6 min
+### Contract renewal reminders in CRM: dates, schedule and setup in Bitrix24
+Contract renewal reminders in CRM: which dates to store, a 90, 60 and 30 day schedule, rules in Bitrix24 and an illustrative revenue at risk calculation in AED.
+1 January 2027 · 6 min
+### First 5 automation rules for a UAE sales team in Bitrix24
+Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.
+1 December 2026 · 8 min
+### Sales automation: from lead to payment
+Sales automation in the UAE: CRM rules, an AI agent and AED invoices with 5% VAT from your accounting system. Bitrix24 setup from AED 10,000, live from 14 days.
+11 November 2026 · 7 min
+### RPA or AI agents: which to choose for automation
+RPA or AI agents compared by task type: where a rule-based bot is enough, where you need an agent, and where both. One AI agent from AED 5,000.
+11 November 2026 · 7 min
+### Procurement automation: from purchase request to supplier choice
+Procurement automation for a UAE company: six stages from purchase request to supplier choice and where an AI agent fits. One agent, AED 5,000 one-off.
+11 November 2026 · 8 min
+## Messaging
+### Customer service SLA in CRM: which targets to set and how to track them
+Customer service SLA in CRM: first response and resolution targets by priority, UAE working hours, Bitrix24 Open Channels and a breach rate calculation.
+1 January 2027 · 6 min
+### Button chatbot or AI agent on WhatsApp: how to choose by task
+A button chatbot or an AI agent on WhatsApp: a task-by-task comparison, prices in AED, illustrative payback maths, when a bot is enough and how a hybrid works.
+26 December 2026 · 5 min
+### AI customer support agent on WhatsApp: what to hand it and when to call a person
+An AI support agent on WhatsApp: what to hand it, when to pass to a person under WhatsApp rules, the 24-hour window, metrics and a four-week launch plan.
+26 December 2026 · 5 min
+### Lead response speed: how to answer first in WhatsApp
+How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
+1 December 2026 · 7 min
+### WhatsApp Business API or WhatsApp Web in your CRM
+WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
+10 November 2026 · 7 min
+## Calls
+### Sales call scorecard: a 100-point template, weights and a worked example
+Sales call scorecard: six weighted criteria totalling 100 points, a 0-1-2 scale, a worked example, how many calls to review by hand and what matters in the UAE.
+29 December 2026 · 5 min
+### UAE business telephony for CRM: what du and e& offer and how to connect Bitrix24
+UAE business telephony for CRM: SIP trunk or cloud PBX from du and e&, which suits a sales team, du prices as of 23 December 2026 and the Bitrix24 connection.
+23 December 2026 · 5 min
+### Call recording for business in the UAE: setup and cost
+What call recording needs in the UAE: a du or e& line, a PBX, a recording notice and a CRM. Three ways to connect it to Bitrix24 and prices in AED.
+21 December 2026 · 5 min
+### Call recording in UAE sales teams: consent and rules
+Recording sales calls in the UAE: what Article 431 of Law 31/2021 and the PDPL say, how to tell clients and store recordings in CRM. Speech analytics from AED 1,000.
+17 November 2026 · 7 min
 ## AI agents
 ### AI for recruitment screening: which stages to automate, time saved and the risks
 AI for recruitment screening in the UAE: which hiring stages to give to AI, an example with 300 applications, a four-step launch, risks and agent cost in AED.
@@ -4814,47 +4883,6 @@ Where a business process needs an AI agent, where CRM automation will do and whe
 ### AI adoption plan for a company: the first 90 days
 A 90-day AI adoption plan for a UAE company: process, owner, data, access and a pilot. One-agent pilot AED 5,000 plus AED 500 a month for support.
 11 November 2026 · 7 min
-## Messaging
-### Button chatbot or AI agent on WhatsApp: how to choose by task
-A button chatbot or an AI agent on WhatsApp: a task-by-task comparison, prices in AED, illustrative payback maths, when a bot is enough and how a hybrid works.
-26 December 2026 · 5 min
-### AI customer support agent on WhatsApp: what to hand it and when to call a person
-An AI support agent on WhatsApp: what to hand it, when to pass to a person under WhatsApp rules, the 24-hour window, metrics and a four-week launch plan.
-26 December 2026 · 5 min
-### Lead response speed: how to answer first in WhatsApp
-How to answer WhatsApp leads first: Open Channel queue, forwarding from 1 minute, night auto-replies, first response KPI. WhatsApp connection AED 500.
-1 December 2026 · 7 min
-### WhatsApp Business API or WhatsApp Web in your CRM
-WhatsApp Business API or WhatsApp Web in a CRM for a UAE company: WhatsApp terms, the 24-hour window, limits, cost. We connect it to Bitrix24 for AED 500.
-10 November 2026 · 7 min
-## Analytics
-### Sales KPIs for a UAE team: eight metrics, formulas and where to find them in the CRM
-Sales KPIs for a UAE sales team: eight metrics with formulas, where to find the data in the CRM, how often to check them, WhatsApp and AED points, an example.
-26 December 2026 · 5 min
-### Quarterly sales plan in CRM: how to split it by month and by rep
-How to split a quarterly sales plan in AED by month and by rep, allow for Ramadan 2027 and set the plan up in Bitrix24. Worked example for AED 1,500,000.
-22 December 2026 · 9 min
-### Sales analytics software: how to choose one for your team
-Sales analytics software: four types, what fits a team of 3, 10 or 30 reps, seven checks to run during a free trial and prices in AED.
-21 December 2026 · 5 min
-### Deal loss reasons in CRM: how to set them up and use them
-Deal loss reasons in CRM: a list of 7 values, a required field in Bitrix24, rules that bring clients back and a monthly review. Setup at AED 200 an hour.
-15 December 2026 · 8 min
-### Owner dashboard: what to track every week
-An owner screen with 5 blocks: revenue and pace, pipeline coverage, receivables, ABC clients, ad payback. MakeBiz BI from AED 300 a month, 14 days free.
-8 December 2026 · 8 min
-### Sales forecasting from CRM data
-Sales forecasting from CRM data: stage probabilities, sales cycle, rep forecast and plan on one dashboard. MakeBiz BI from AED 700 a month, 14 days free.
-11 November 2026 · 7 min
-### End-to-end marketing analytics: from ad click to payment
-End-to-end analytics for a UAE company: UTM tags, Google Ads, Meta, CRM and payments in one chain. Dashboard on the MakeBiz BI Pro plan, AED 1,000 a month.
-11 November 2026 · 7 min
-### Why CRM reports lie and how to fix them
-Why CRM reports show the wrong numbers: duplicates, empty fields, vague stages. A fix plan, plus BI dashboards from AED 300 a month with 14 days free.
-11 November 2026 · 7 min
-### BI implementation: stages, timeline and roles
-BI implementation for a UAE company: five stages, data sources, data model and roles. MakeBiz BI at AED 300, 700 or 1,000 a month, 14 days free.
-11 November 2026 · 7 min
 ## Documents
 ### AI document processing for procurement: from request to payment
 AI document processing for procurement: six documents in one purchase, matching order, delivery note and invoice, what people check and the cost in AED.
@@ -4865,19 +4893,6 @@ How to compare supplier quotes in the UAE: a 9-column template, criteria weights
 ### AI invoice and document recognition: what it does and where it stops
 AI recognition for invoices, quotes and price lists: OCR versus Document AI, PDFs and scans, where a person stays in the loop. One agent AED 5,000, free demo.
 11 November 2026 · 7 min
-## Automation
-### First 5 automation rules for a UAE sales team in Bitrix24
-Five Bitrix24 automation rules for month one: lead distribution, dated activities, stalled deals, payment trigger, repeat sales. Setup from AED 10,000.
-1 December 2026 · 8 min
-### Sales automation: from lead to payment
-Sales automation in the UAE: CRM rules, an AI agent and AED invoices with 5% VAT from your accounting system. Bitrix24 setup from AED 10,000, live from 14 days.
-11 November 2026 · 7 min
-### RPA or AI agents: which to choose for automation
-RPA or AI agents compared by task type: where a rule-based bot is enough, where you need an agent, and where both. One AI agent from AED 5,000.
-11 November 2026 · 7 min
-### Procurement automation: from purchase request to supplier choice
-Procurement automation for a UAE company: six stages from purchase request to supplier choice and where an AI agent fits. One agent, AED 5,000 one-off.
-11 November 2026 · 8 min
 ## Training
 ### Onboarding sales staff to CRM in two weeks
 How to get a new sales rep working in Bitrix24 in 10 working days: the plan, the CRM policy and checks in CRM data. Training at AED 200 an hour.
@@ -4890,6 +4905,326 @@ Sales pipeline stages for Dubai brokers, off-plan and secondary: fields, documen
 ### Which Bitrix24 plan for 10, 25 or 50 users
 Bitrix24 plan for a team of 10, 25 or 50 in the UAE: Standard at AED 364 a month for the whole portal, and when you need Professional. bitrix24.ae prices in AED.
 10 November 2026 · 6 min
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/supplier-invoice-approval-bitrix24
+Title: Supplier invoice approval in Bitrix24 | MakeBiz
+
+Journal · Bitrix24
+# Supplier invoice approval in Bitrix24: from request to payment without chasing emails
+A supplier invoice often waits not because there is no money, but because nobody is sure who should approve it or where it is now. In Bitrix24 approval can run through a workflow: the invoice moves from one approver to the next, each gets an assignment, and the accountant sees when it can be paid. Below are the standard option, a custom workflow with amount thresholds and an illustrative timing calculation.
+In Bitrix24 supplier invoices are approved through workflows. There is a standard Purchase Request workflow in Feed: the request goes to the direct manager, then up to the final approver and on to the employee who processes the invoice. For amount thresholds and several approvers you set up a custom workflow. Assignments can be completed in the mobile app.
+MakeBiz Technologies · 1 January 2027 · 5 min read
+## Two ways to do it in Bitrix24
+| Option | How it works | When it fits
+| Standard Purchase Request | Started in Feed. The request goes to the direct manager, up the chain to the final approver, then to the employee who processes the invoice | One approval chain for all purchases
+| Custom workflow | The route depends on amount, department or expense category. Invoices can be kept in a separate list or a smart process with stages | Different thresholds, several approvers, an invoice register is needed
+In the standard request the only required field is the title, and you can add the amount, currency and the invoice file. On first launch you specify the final approver and the employee who processes the invoice. Whether the workflow is available depends on your plan, so check the Bitrix24 pricing page. The request status is visible in Feed and in the workflows section.
+## An approval matrix by amount
+Before configuring anything, agree who approves what. An illustrative matrix for a Dubai company:
+| Invoice amount excluding VAT | Who approves | Time allowed per step
+| Up to AED 5,000 | Head of department | 1 working day
+| AED 5,000 to 25,000 | Head of department, then finance manager | 1 working day
+| Over AED 25,000 | Head of department, finance manager, owner | 1 working day
+| Outside the category budget | Finance manager as well, at any amount | 1 working day
+The thresholds are illustrative. What matters is that they are written down and the same for everyone. The workflow then picks the route by amount, instead of an employee deciding whom to message.
+## Illustrative calculation: how long an invoice waits
+An illustrative company with 80 supplier invoices a month. Today invoices are approved by email and messenger, and at each step an invoice waits 2 working days on average. On average an invoice has 2 approval steps.
+| Metric | By email | Through a workflow
+| Average steps | 2 | 2
+| Days waiting per step | 2 | 0.5
+| Days from receipt to ready to pay | 4 | 1
+| Invoices awaiting approval on a normal day | 16 | 4
+The number of waiting invoices is about 4 new invoices per working day over 20 working days, multiplied by the days waiting. The figures are illustrative. The time per step does not shrink by itself: the approver gets an assignment in Bitrix24 and in the mobile app, and an overdue assignment is visible at once.
+### We will set up invoice approval
+We build an approval matrix by amount and configure the workflow in your Bitrix24
+Discuss your case
+## How to set up a custom workflow
+- Create an invoice register: a list or a smart process with supplier, amount excluding VAT, VAT, expense category, department, payment due date and the invoice file.
+- Write down the approval matrix and turn the thresholds into workflow conditions.
+- For each step, set up an assignment for the approver with approve and reject buttons and a required comment on rejection.
+- After the last approval the invoice moves to a To pay stage and the accountant is notified.
+- After payment the accountant records the date and payment reference, and the invoice goes to the archive.
+- Once a week, review invoices that have sat on one step longer than allowed.
+If invoices arrive as PDF by email, the register fields can be filled automatically. How document recognition works is covered in the guide on AI document processing for procurement . How a smart process differs from a list and when you need one is in the guide on Bitrix24 smart processes .
+## What it costs
+A custom approval workflow is charged at AED 200 per hour, as listed on the MakeBiz Technologies pricing page, excluding VAT. An illustrative estimate for one register, three thresholds and four roles is 12 to 16 hours, which is AED 2,400 to 3,200. We give an exact estimate after a short review of your matrix. The Bitrix24 licence is paid separately.
+## When a custom workflow is not needed
+If you have fewer than twenty invoices a month, one person always approves and nothing is delayed, the standard Purchase Request or even a shared chat is enough. A custom workflow pays off when there are several approvers, different thresholds and an accountant who spends time asking whether an invoice can be paid.
+## Questions and answers
+**Can supplier invoices be approved in Bitrix24?**
+Yes, through workflows. There is a standard Purchase Request workflow in Feed, and for amount thresholds and several approvers you set up a custom workflow.
+**Who receives a purchase request in the standard workflow?**
+First the employee's direct manager, then up the chain to the final approver. After approval the request goes to the employee who processes the invoice.
+**Can invoices be approved from a phone?**
+Yes. Workflow assignments can be completed in the Bitrix24 mobile app, which also shows how many assignments are still waiting for a decision.
+**How do you set different routes for different amounts?**
+Write down the approval matrix and turn the thresholds into conditions in a custom workflow. The workflow then picks the chain based on the invoice amount.
+**How much does setting up invoice approval cost?**
+Custom setup is charged at AED 200 per hour. For one register, three thresholds and four roles an illustrative estimate is 12 to 16 hours. The Bitrix24 licence is paid separately.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/sales-commission-crm
+Title: Sales commission from CRM data: how to calculate it | MakeBiz
+
+Journal · Analytics
+# Sales commission from CRM data: plan types, deal fields and a worked example
+Sales commission is usually worked out in a spreadsheet at the end of the month, and almost every month it causes arguments: whose deal it was, what counts as paid, whether the discount matters. When you calculate it directly from CRM data, the rules are visible to everyone in advance, and the argument is about facts rather than formulas. Below are four plan types, the fields you need and an illustrative calculation in AED.
+Commission from CRM data is calculated on paid deals: the payment amount or deal margin is multiplied by the rep's rate, and the rate depends on plan attainment. The deal needs an owner, an amount excluding VAT, a payment date, a margin and a discount flag. The rules are written down before the period starts, and each rep can see what they have earned so far.
+MakeBiz Technologies · 1 January 2027 · 6 min read
+## Four commission plan types
+| Plan | How it is calculated | When it fits
+| Percentage of payments | Rate multiplied by the value of paid deals | Margins are similar across deals and discounts are rare
+| Tiers by plan attainment | The rate rises as the plan is met | You need to pull the team towards the plan
+| Percentage of margin | Rate multiplied by margin rather than revenue | The rep influences price and discount
+| One-off bonus | A fixed amount per deal of a given type | New customers, renewals, a complex product
+In practice plans are combined: for example, a percentage of margin with tiers by plan attainment. The more complex the plan, the more important it is that reps see their own calculation every day rather than on payday.
+## The deal fields you need
+- Owner. The person the commission goes to. If two people worked the deal, you need a field for each person's share.
+- Amount excluding VAT. Commission is almost always calculated without tax, otherwise the 5% VAT turns into an extra payout.
+- Payment date. Commission is earned in the month of payment, not the month of signing.
+- Cost or margin. Needed if commission is based on margin.
+- Discount. A flag showing the rep gave more than the permitted discount. You can reduce the rate on it.
+- Deal type. New customer, repeat sale, renewal: if each has its own rate.
+If these fields are missing or filled in at random, any plan will be disputed. Why CRM data drifts away from reality and how to fix it is covered in the guide on why CRM reports lie .
+## Illustrative example: tiers and margin
+An illustrative rep with a monthly plan of AED 200,000 in payments excluding VAT. The rate on margin is 8% below 80% of plan, 10% from 80% to 100% of plan and 12% above plan. The rate for the tier reached applies to the whole month's margin.
+| Deal | Payment, AED | Margin, AED
+| Deal 1 | 60,000 | 18,000
+| Deal 2 | 45,000 | 13,500
+| Deal 3 | 70,000 | 17,500
+| Deal 4 | 40,000 | 14,000
+| Total | 215,000 | 63,000
+Payments are AED 215,000, which is 107.5% of plan, so the tier is 12%. Commission is 12% of AED 63,000 margin, which is AED 7,560. If deal 4 had been paid next month, payments would be AED 175,000, 87.5% of plan, the tier would be 10%, and commission for the month would be 10% of AED 49,000, which is AED 4,900. The figures are illustrative, but the example shows the team why the payment date matters.
+### We will calculate commission from your CRM
+We set up the fields and a report so each rep sees their commission without spreadsheets
+Discuss the setup
+## How to avoid disputes
+- Write the rules down before the period starts: rates, tiers, what counts as paid, what happens with refunds.
+- Give each deal one owner or a recorded share for each participant.
+- Decide in advance what happens with part payments and with refunds to the customer.
+- Show each rep their payments, margin and commission in the CRM during the month.
+- Close the month: after the close date, deals from the previous period are not changed without a note of what was changed.
+## What usually goes wrong
+- Commission on the amount including VAT. The company pays a percentage on tax it passes on anyway.
+- Commission in the month of signing. The rep is paid for a deal that may never be paid.
+- The plan changes mid-quarter. Trust in the calculation is lost for a long time.
+- Nobody sees the calculation before payday. Every month starts with an argument.
+How to link commission to a plan by month and by rep is covered in the guide on a quarterly sales plan in CRM . Which other metrics to track for the team is in the guide on sales KPIs for a UAE sales team .
+## When you do not need to calculate it in the CRM
+If the team has two or three reps, few deals and a simple plan, a spreadsheet at the end of the month is enough. Moving the calculation into the CRM is worth it when you have more than five reps, tiers or margin-based rates, and commission disputes every month.
+## Questions and answers
+**How do you calculate sales commission from CRM data?**
+Take the rep's deals paid in the month, add up the payments or margin excluding VAT and multiply by the rate, which depends on plan attainment. The rules and rates are written down before the period starts.
+**Should commission be based on revenue or margin?**
+On margin if the rep influences price and discount. On revenue if prices are fixed and margins are similar across deals.
+**When should commission be earned: on signing or on payment?**
+Usually on payment. The company does not pay for deals that brought in no money, and the rep has a reason to make sure the customer pays on time.
+**Should VAT be included in the commission base?**
+As a rule, no. Commission is calculated on the amount excluding VAT, because the tax is not the company's income.
+**What if two reps worked the same deal?**
+Agree the shares in advance and add a field for each rep's share to the deal. The commission is then split automatically, without an argument at the end of the month.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/payment-follow-up-invoice-to-paid
+Title: Payment follow-up in CRM: from invoice to paid | MakeBiz
+
+Journal · Automation
+# Payment follow-up in CRM: invoice stages, reminder schedule and ownership
+The deal is won, the invoice is sent and everyone considers the job done. Then the money arrives six weeks later, or not at all, because nobody followed up in time. If each invoice in the CRM has stages, a due date and an owner, reminders go out on schedule and the manager sees which payments are late and with whom. Below are the invoice stages, a reminder schedule and an illustrative calculation.
+To follow up payments in a CRM, each invoice needs a due date, an owner and stages from issued to paid. Reminders follow a schedule: 3 days before the due date, on the due date, then 7, 14 and 30 days after. In Bitrix24, automation rules can run before a date held in a field, and triggers track invoice payment and move the invoice to the next stage.
+MakeBiz Technologies · 1 January 2027 · 6 min read
+## Invoice stages
+| Stage | What it means | Who owns it
+| Issued | The invoice is created and sent to the customer | Rep
+| Received by customer | The customer has confirmed they have it and it is accepted for payment | Rep
+| Due date reached | The due date has passed and there is no payment | Rep
+| Overdue more than 14 days | A conversation with the customer about a payment date | Rep and manager
+| Overdue more than 30 days | A decision: payment plan, pausing work, a formal claim | Manager and finance
+| Paid | The money is in the account | Finance confirms, the CRM moves it
+The Received by customer stage catches typical problems early: the invoice went to the wrong person, the details are wrong or a purchase order number is needed.
+## Reminder schedule
+| When | What to send | Who
+| 3 days before the due date | A polite reminder with the invoice number, amount and date | Automatic
+| On the due date | A reminder and a link to the invoice | Automatic
+| 7 days after the due date | A call or message: what is holding up payment and when to expect it | Rep
+| 14 days after | A conversation with the decision maker and a payment date in writing | Rep and manager
+| 30 days after | A decision on next steps under the contract | Manager
+The first two reminders can go out automatically. From 7 days overdue you need a person who finds out why.
+## What Bitrix24 offers
+- Date-based automation rules. A rule can run before or after a date held in a field, for example sending a reminder one day before payment is due.
+- Payment triggers. A trigger tracks invoice payment and moves the deal or invoice to the next stage.
+- Workflows for invoices. A workflow can create an invoice from deal data and move it to the Paid stage when the customer pays.
+How to build the whole customer journey from first enquiry to payment is covered in the guide on sales automation from lead to payment .
+### We will set up payment follow-up in your CRM
+We build invoice stages, reminder rules and an overdue report in your Bitrix24
+Discuss your case
+## Illustrative calculation: how much money is waiting
+An illustrative company invoices AED 600,000 a month excluding VAT on 30-day terms. Today customers pay after 52 days on average. Assume that a reminder schedule brings the average down to 38 days.
+| Metric | Today | With reminders
+| Invoiced per day, AED | 20,000 | 20,000
+| Average days to pay | 52 | 38
+| Money in unpaid invoices, AED | 1,040,000 | 760,000
+| Released, AED | | 280,000
+The calculation: AED 600,000 a month is about AED 20,000 per calendar day, multiplied by the average days to pay. Cutting the average by 14 days releases AED 280,000 that would otherwise sit in customer debt. The figures are illustrative. Which other metrics an owner should see every week is in the guide on the owner dashboard .
+## What usually goes wrong
+- The reminder comes from the system without the invoice number or amount, and the customer does not know what it is about.
+- Nobody owns payment: the rep thinks it is finance, finance thinks it is the rep.
+- Payment is recorded in accounting but not in the CRM, so the customer keeps getting reminders about a paid invoice.
+- Nobody reacts until a month overdue, when it is harder to agree a date.
+## What it costs
+Setting up stages, rules and the report is charged at AED 200 per hour, as listed on the MakeBiz Technologies pricing page, excluding VAT. An illustrative estimate for one invoice pipeline with five rules and an overdue report is 6 to 8 hours, which is AED 1,200 to 1,600. If payments need to come in from your accounting system, the accounting integration is priced separately, from AED 10,000. The Bitrix24 licence is paid separately.
+## When separate payment follow-up is not needed
+With full prepayment, or fewer than ten invoices a month, a weekly reconciliation is enough. Follow-up in the CRM is needed when there are many invoices, long payment terms and late payments that noticeably affect the company's cash.
+## Questions and answers
+**How do you follow up invoice payments in a CRM?**
+Give each invoice a due date, an owner and stages from issued to paid, set up reminders on a schedule and review overdue invoices by age every week.
+**When should you remind a customer about payment?**
+A practical schedule is 3 days before the due date, on the due date, then 7, 14 and 30 days after. The first two reminders can be automatic, after that you need a conversation.
+**Can Bitrix24 mark an invoice as paid by itself?**
+Bitrix24 triggers and workflows track invoice payment and move the invoice to the paid stage. If money arrives by bank transfer rather than through payment in Bitrix24, you need a link to your accounting system or a confirmation from finance.
+**Who should own payment of an invoice?**
+The rep who ran the deal, up to 14 days overdue. After that the manager joins, and decisions on anything over 30 days overdue are taken together with finance.
+**How much does payment follow-up setup cost?**
+Illustratively 6 to 8 hours at AED 200 per hour, which is AED 1,200 to 1,600 excluding VAT. An accounting integration from AED 10,000 and the Bitrix24 licence are paid separately.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/customer-service-sla-crm
+Title: Customer service SLA in CRM: targets and tracking | MakeBiz
+
+Journal · Messaging
+# Customer service SLA in CRM: which targets to set and how to track them
+A customer writes on WhatsApp or on your website and waits. Nobody has written down how long is acceptable, so each employee decides for themselves. An SLA is an agreement on how many minutes or hours a customer waits for a first response and how long it takes to resolve the request. Below is how to choose targets, what counts as a breach and what Bitrix24 offers for tracking.
+A customer service SLA sets two targets: first response and resolution, for each priority and in working hours only. For every request the CRM records when it arrived, when it got a first response and when it was closed, and you track the share handled within target. Bitrix24 Open Channels provide an agent queue, forwarding to the next agent when nobody answers, working hours and a report with initial response time.
+MakeBiz Technologies · 1 January 2027 · 6 min read
+## Two targets in every SLA
+- First response. The time from the customer's message to an employee's first reply on the substance. An auto-reply saying the message was received does not count.
+- Resolution. The time until the request is closed and the customer has confirmed it, or has not come back with the same issue.
+Both are counted in working hours. In the UAE many companies work Monday to Friday, so a request sent late on Saturday waits until Monday. If you promise customers weekend replies, that is a separate schedule with its own target.
+## Targets by priority
+Targets depend on what has happened to the customer. An illustrative example for a service company:
+| Priority | Example | First response | Resolution
+| Critical | What the customer pays for is not working | 15 minutes | 4 working hours
+| High | Working with errors, a workaround exists | 1 working hour | 1 working day
+| Normal | A question, request or change | 2 working hours | 3 working days
+| Low | A suggestion or idea | 1 working day | as planned
+The figures are a starting point, not a recommendation. Begin with what the team can meet 9 times out of 10 today, and tighten as the process settles.
+## What Bitrix24 Open Channels offer
+Requests from messengers, social networks and website chat arrive in Open Channels. The settings and data useful for an SLA are:
+- An agent queue with distribution in order, evenly or to everyone at once.
+- Idle time before forwarding to the next agent. If an agent does not respond within the set time, the conversation moves to the next agent in the queue.
+- Agent availability check. Requests are not sent to agents who are away.
+- Open Channel working hours with a time zone setting.
+- Data for each conversation: initial response time, agent response time and time until closed.
+- Quality rating from the customer after the conversation.
+First response speed on WhatsApp is covered in detail in the guide on lead response speed in WhatsApp . If requests relate to warranty and repairs, it is easier to run them in a separate pipeline, as described in the guide on after-sales service in Bitrix24 .
+### We will set up an SLA in your CRM
+We write down targets by priority and set up the queue and a breach report in Bitrix24
+Discuss your case
+## Illustrative calculation: share within target
+An illustrative company with 1,200 requests a month and a first response target of 2 working hours for normal priority. The breakdown by actual first response time:
+| First response time | Requests | Share
+| Up to 30 minutes | 540 | 45%
+| 30 minutes to 2 hours | 420 | 35%
+| 2 to 4 hours | 180 | 15%
+| Over 4 hours | 60 | 5%
+| Total | 1,200 | 100%
+960 requests met the target, which is 80%. There were 240 breaches, 60 of which waited more than four hours. If the goal is 90%, breaches must fall to 120 a month, which means halving them. Start with those 60 longest waits: the cause is usually a few recurring situations. The figures are illustrative.
+## How to introduce an SLA step by step
+- Bring every request channel into the CRM. A request on an employee's personal phone cannot be measured.
+- Write down priorities and targets, show them to the team and agree them with the head of service.
+- Set working hours and the agent queue, and turn on forwarding to the next agent when nobody answers.
+- For the first month only measure, with no penalties. The aim is to see the real picture.
+- Every week review the longest waits and look for the cause, not someone to blame.
+- After a month, adjust the targets and add the share within target to the team's metrics.
+## What usually goes wrong
+- Tracking average response time. One request that waited a whole day hides among a hundred quick ones.
+- Counting an auto-reply as the first response. The customer still waits just as long.
+- One target for every request, so a critical problem waits in the general queue.
+## When a formal SLA is not needed
+If you get fewer than ten requests a day and one or two people answer and see everything, a simple rule such as replying within an hour is enough. A formal SLA is needed when there are several agents and many channels, and customers expect a defined service level under their contracts.
+## Questions and answers
+**What is a customer service SLA?**
+An agreement on timing: how long a customer waits for a first response and how long it takes to resolve the request, for each priority and in working hours.
+**Which metrics should you track for an SLA?**
+The share of requests with a first response within target, the share resolved on time and the number of longest waits, which you review every week.
+**Can you set up an SLA in Bitrix24?**
+For requests from messengers and chat there are Open Channels: an agent queue, forwarding to the next agent when nobody answers, working hours, initial response time data and quality ratings. Targets and a breach report are configured around your priorities.
+**Does an auto-reply count as a first response?**
+No. A first response is a message from an employee or an agent about the substance of the customer's request.
+**What about requests at the weekend?**
+Either count their wait from the start of the working day, or introduce a duty rota with its own weekend target.
+
+---
+
+Page: https://makebiztechnologies.com/en/journal/contract-renewal-reminders-crm
+Title: Contract renewal reminders in CRM | MakeBiz
+
+Journal · Automation
+# Contract renewal reminders in CRM: dates, schedule and setup in Bitrix24
+A service, rental or subscription contract ends, and someone remembers the renewal only after the customer has signed with another supplier or simply stopped paying. If the end date and notice period are stored in the CRM, the rep gets a reminder in good time and the manager sees every renewal due next quarter. Below are the dates you need, a practical reminder schedule and how to set it up in Bitrix24.
+For renewal reminders in a CRM, store the contract end date and the notice deadline, not just the signing date. Reminders follow a schedule, for example 90, 60 and 30 days before the notice deadline. In Bitrix24, automation rules can run before a date held in a deal field, create an activity for the rep and send a notification.
+MakeBiz Technologies · 1 January 2027 · 6 min read
+## Which dates to store
+| Field | What it is | Why you need it
+| Start date | The day the contract takes effect | To track the term and customer history
+| End date | The last day of the contract | The key date for renewal
+| Notice period | How many days' notice either side must give to end or change the contract | The deadline is calculated from it
+| Notice deadline | End date minus the notice period | The renewal conversation must be finished by then
+| Auto-renewal | Whether the contract renews itself if nobody objects | Changes the reminder scenario
+| Annual value excluding VAT | What the contract is worth | Shows which renewals matter most
+The most common mistake is setting reminders from the end date. If the contract has a 60-day notice period, 30 days before the end date is too late to change the terms. Build the schedule from the notice deadline.
+## Reminder schedule
+| When | What happens | Who
+| 90 days before the deadline | Check how the customer uses the service, any complaints, open deals or debts | Rep
+| 60 days | Talk to the customer about plans and new terms | Rep
+| 30 days | Send the renewal proposal | Rep
+| 7 days | If there is no answer, the manager joins the conversation | Manager
+| The deadline | The decision is recorded: renew, change terms or close | Rep and manager
+For small contracts two reminders, at 60 and 30 days, are enough.
+## How to set it up in Bitrix24
+In Bitrix24 automation rules you can choose when a rule runs: immediately, after a delay, before an event or at an exact time, and you can use date fields to calculate it. So the setup is simple:
+- In the deal, or in a Contracts smart process, create fields for the end date, notice period, notice deadline, auto-renewal and annual value.
+- Fill in the notice deadline with a rule rather than by hand, so the rep cannot get the calculation wrong.
+- Add rules that run 90, 60 and 30 days before the notice deadline and create an activity for the rep with a clear title.
+- A rule at 7 days notifies the manager if the deal has still not moved.
+- When the contract is renewed, the new deal or record gets new dates and the cycle starts again.
+Why every deal needs a dated next step is covered in the guide on activities in Bitrix24 . Which automation rules to start with is in the guide on the first five Bitrix24 automation rules .
+### We will set up renewal reminders
+We add contract dates to your CRM and build rules that remind the rep in time
+Discuss the setup
+## Illustrative calculation: how much revenue is at risk
+An illustrative service company in Dubai with 120 active annual contracts, averaging AED 18,000 excluding VAT. Assume that without reminders 15% of contracts are not renewed because the conversation started too late, and with reminders that falls to 5%.
+| Metric | Without reminders | With reminders
+| Contracts up for renewal in a year | 120 | 120
+| Lost because the conversation started late | 18 | 6
+| Revenue at risk, AED | 324,000 | 108,000
+| Difference, AED | | 216,000
+AED 216,000 a year from the same customers. The figures are illustrative. To find your own rate, check contracts that ended last year without renewal.
+## What usually goes wrong
+- The end date is only in the contract file, not in the CRM.
+- The reminder is calculated from the end date rather than the notice deadline.
+- The reminder goes to a rep who has already left. How to keep customers when someone leaves is covered in the guide on CRM handover .
+- The contract was renewed but the dates in the CRM were not updated, so the next reminder cycle never started.
+## What it costs
+Setting up the fields and rules is charged at AED 200 per hour, as listed on the MakeBiz Technologies pricing page, excluding VAT. An illustrative estimate for the contract fields and four rules is 4 to 6 hours, which is AED 800 to 1,200. Moving contracts into the CRM from a spreadsheet is separate work. The Bitrix24 licence is paid separately.
+## When a reminder system is not needed
+If you have fewer than twenty contracts and they all renew on the same date, a calendar entry is enough. A system is needed when there are many contracts with different dates and renewals make up a noticeable share of revenue.
+## Questions and answers
+**Which contract dates should be stored in the CRM?**
+The start date, end date, notice period, notice deadline and an auto-renewal flag. The annual contract value is useful for setting priorities.
+**How many days before renewal should you be reminded?**
+A practical schedule is 90, 60 and 30 days before the notice deadline, with one more reminder to the manager at 7 days. For small contracts two reminders are enough.
+**Can Bitrix24 send a reminder before a date held in a field?**
+Yes. Automation rules can run before an event, after it or at an exact time, using date fields.
+**What about contracts with auto-renewal?**
+Remind anyway. The notice deadline matters even more for them: it is the last day to change the terms, otherwise the contract renews on the old ones.
+**How much does setting up renewal reminders cost?**
+Illustratively 4 to 6 hours at AED 200 per hour, which is AED 800 to 1,200 excluding VAT. Moving contracts from a spreadsheet and the Bitrix24 licence are paid separately.
 
 ---
 

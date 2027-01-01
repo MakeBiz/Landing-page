@@ -1,0 +1,114 @@
+{
+ "slug": "supplier-invoice-approval-bitrix24",
+ "date": "2027-01-01",
+ "rubric_ru": "Битрикс24",
+ "rubric_en": "Bitrix24",
+ "ru": {
+  "title": "Согласование счетов поставщиков в Битрикс24 | MakeBiz",
+  "desc": "Согласование счетов поставщиков в Битрикс24: стандартная заявка на закупку, свой процесс с порогами по сумме, матрица согласования, расчёт сроков и цена в AED.",
+  "h1": "Согласование счетов поставщиков в Битрикс24: от заявки до оплаты без писем и звонков",
+  "crumb": "Согласование счетов поставщиков в Битрикс24",
+  "lead": "Счёт поставщика часто ждёт оплаты не потому, что нет денег, а потому, что непонятно, кто должен его одобрить и где он сейчас. В Битрикс24 согласование можно провести через бизнес-процесс: счёт сам идёт от одного согласующего к другому, каждый получает задание, а бухгалтер видит, что можно платить. Ниже стандартный вариант, свой процесс с порогами по сумме и условный расчёт сроков.",
+  "answer": "В Битрикс24 счета поставщиков согласуют через бизнес-процессы. Есть стандартный процесс «Заявка на закупку» в Ленте: запрос уходит руководителю, затем финальному согласующему и сотруднику, который обрабатывает счёт. Для порогов по сумме и нескольких согласующих настраивают свой процесс. Задания можно выполнять в мобильном приложении.",
+  "body": "<h2>Два способа в Битрикс24</h2>\n<table><thead><tr><th>Способ</th><th>Как работает</th><th>Когда подходит</th></tr></thead><tbody>\n<tr><td><b>Стандартная «Заявка на закупку»</b></td><td>Запускается в Ленте. Запрос идёт непосредственному руководителю, выше по цепочке до финального согласующего, затем сотруднику, который обрабатывает счёт</td><td>Одна цепочка согласования для всех покупок</td></tr>\n<tr><td><b>Свой бизнес-процесс</b></td><td>Маршрут зависит от суммы, отдела, статьи расходов. Можно вести счета в отдельном списке или смарт-процессе со стадиями</td><td>Разные пороги, несколько согласующих, нужен реестр счетов</td></tr>\n</tbody></table>\n<p>В стандартной заявке обязательное поле только название, можно добавить сумму, валюту и файл счёта. При первом запуске указывают финального согласующего и сотрудника, который обрабатывает счёт. Доступность процесса зависит от тарифа, это стоит проверить на странице тарифов Битрикс24. Статус заявки видно в Ленте и в разделе бизнес-процессов.</p>\n<h2>Матрица согласования по суммам</h2>\n<p>Прежде чем настраивать процесс, договоритесь, кто и что одобряет. Условная матрица для компании в Дубае:</p>\n<table><thead><tr><th>Сумма счёта без VAT</th><th>Кто согласует</th><th>Срок на каждом шаге</th></tr></thead><tbody>\n<tr><td><b>До 5 000 AED</b></td><td>Руководитель отдела</td><td>1 рабочий день</td></tr>\n<tr><td><b>5 000 - 25 000 AED</b></td><td>Руководитель отдела, затем финансовый менеджер</td><td>1 рабочий день</td></tr>\n<tr><td><b>Больше 25 000 AED</b></td><td>Руководитель отдела, финансовый менеджер, собственник</td><td>1 рабочий день</td></tr>\n<tr><td><b>Вне бюджета статьи</b></td><td>Дополнительно финансовый менеджер, при любой сумме</td><td>1 рабочий день</td></tr>\n</tbody></table>\n<p>Пороги условные. Главное, чтобы они были записаны и одинаковы для всех. Тогда процесс сам выбирает маршрут по сумме, а не сотрудник решает, кому написать.</p>\n<h2>Условный расчёт: сколько ждёт счёт</h2>\n<p>Условная компания, 80 счетов поставщиков в месяц. Сейчас счёт согласуют по почте и в мессенджерах, и на каждом шаге он ждёт в среднем 2 рабочих дня. В среднем у счёта 2 шага согласования.</p>\n<table><thead><tr><th>Показатель</th><th>По почте</th><th>Через бизнес-процесс</th></tr></thead><tbody>\n<tr><td><b>Шагов в среднем</b></td><td>2</td><td>2</td></tr>\n<tr><td><b>Дней ожидания на шаге</b></td><td>2</td><td>0,5</td></tr>\n<tr><td><b>Дней от получения до «можно платить»</b></td><td>4</td><td>1</td></tr>\n<tr><td><b>Счетов, ждущих одобрения, в обычный день</b></td><td>16</td><td>4</td></tr>\n</tbody></table>\n<p>Число ждущих счетов посчитано так: около 4 новых счетов в рабочий день при 20 рабочих днях, умноженные на дни ожидания. Цифры условные. Срок на шаге сокращается не сам по себе: согласующий получает задание в Битрикс24 и в мобильном приложении, а просроченное задание видно сразу.</p>\n<!--cta-->\n<h2>Как настроить свой процесс</h2>\n<ol>\n<li>Заведите реестр счетов: список или смарт-процесс с полями поставщик, сумма без VAT, VAT, статья расходов, отдел, срок оплаты, файл счёта.</li>\n<li>Запишите матрицу согласования и перенесите пороги в условия бизнес-процесса.</li>\n<li>Для каждого шага настройте задание согласующему с кнопками одобрить и отклонить и обязательным комментарием при отказе.</li>\n<li>После последнего одобрения счёт переходит в стадию «к оплате», бухгалтер получает уведомление.</li>\n<li>После оплаты бухгалтер отмечает дату и номер платежа, счёт уходит в архив.</li>\n<li>Раз в неделю смотрите счета, которые дольше срока стоят на одном шаге.</li>\n</ol>\n<p>Если счета приходят в PDF на почту, поля реестра можно заполнять автоматически. Как работает распознавание документов, разобрано в гайде <a href=\"/journal/ai-document-processing-procurement\">об ИИ для документов в закупках</a>. Чем смарт-процесс отличается от списка и когда он нужен, в гайде <a href=\"/journal/bitrix24-smart-processes\">о смарт-процессах Битрикс24</a>.</p>\n<h2>Сколько это стоит</h2>\n<p>Настройка своего процесса согласования считается по ставке 200 AED в час со страницы цен MakeBiz Technologies, без VAT. Условная оценка для одного реестра, трёх порогов и четырёх ролей: 12-16 часов, то есть 2 400 - 3 200 AED. Точную смету называем после короткого разбора вашей матрицы. Лицензия Битрикс24 оплачивается отдельно.</p>\n<h2>Когда свой процесс не нужен</h2>\n<p>Если счетов меньше двадцати в месяц, согласует всегда один человек и задержек нет, хватит стандартной заявки на закупку или даже общего чата. Свой процесс окупается, когда согласующих несколько, пороги разные, а бухгалтер тратит время на вопросы «можно ли платить».</p>",
+  "mid": [
+   "Настроим согласование счетов",
+   "Соберём матрицу согласования по суммам и настроим бизнес-процесс в вашем Битрикс24",
+   "Обсудить задачу"
+  ],
+  "faq": [
+   [
+    "Можно ли согласовывать счета поставщиков в Битрикс24?",
+    "Да, через бизнес-процессы. Есть стандартная заявка на закупку в Ленте, а для порогов по сумме и нескольких согласующих настраивают свой процесс."
+   ],
+   [
+    "Кто получает заявку на закупку в стандартном процессе?",
+    "Сначала непосредственный руководитель сотрудника, дальше по цепочке до финального согласующего. После одобрения заявка уходит сотруднику, который обрабатывает счёт."
+   ],
+   [
+    "Можно ли одобрять счета с телефона?",
+    "Да. Задания бизнес-процессов выполняются в мобильном приложении Битрикс24, там же видно, сколько ещё заданий ждёт решения."
+   ],
+   [
+    "Как сделать разные маршруты для разных сумм?",
+    "Записать матрицу согласования и перенести пороги в условия своего бизнес-процесса. Процесс сам выбирает цепочку по сумме счёта."
+   ],
+   [
+    "Сколько стоит настройка согласования счетов?",
+    "Своя настройка считается по ставке 200 AED в час. Для одного реестра, трёх порогов и четырёх ролей условная оценка 12-16 часов. Лицензия Битрикс24 оплачивается отдельно."
+   ]
+  ],
+  "cta": [
+   "Настроим согласование счетов поставщиков",
+   "Напишите, сколько счетов в месяц проходит согласование и кто их одобряет. Предложим схему и оценку в часах"
+  ],
+  "related": [
+   [
+    "/journal/ai-document-processing-procurement",
+    "ИИ для документов в закупках"
+   ],
+   [
+    "/journal/bitrix24-smart-processes",
+    "Смарт-процессы Битрикс24"
+   ],
+   [
+    "/journal/supplier-quote-comparison",
+    "Сравнение КП поставщиков"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Supplier invoice approval in Bitrix24 | MakeBiz",
+  "desc": "Supplier invoice approval in Bitrix24: the standard Purchase Request, a custom workflow with thresholds, an approval matrix, a timing example and cost in AED.",
+  "h1": "Supplier invoice approval in Bitrix24: from request to payment without chasing emails",
+  "crumb": "Supplier invoice approval in Bitrix24",
+  "lead": "A supplier invoice often waits not because there is no money, but because nobody is sure who should approve it or where it is now. In Bitrix24 approval can run through a workflow: the invoice moves from one approver to the next, each gets an assignment, and the accountant sees when it can be paid. Below are the standard option, a custom workflow with amount thresholds and an illustrative timing calculation.",
+  "answer": "In Bitrix24 supplier invoices are approved through workflows. There is a standard Purchase Request workflow in Feed: the request goes to the direct manager, then up to the final approver and on to the employee who processes the invoice. For amount thresholds and several approvers you set up a custom workflow. Assignments can be completed in the mobile app.",
+  "body": "<h2>Two ways to do it in Bitrix24</h2>\n<table><thead><tr><th>Option</th><th>How it works</th><th>When it fits</th></tr></thead><tbody>\n<tr><td><b>Standard Purchase Request</b></td><td>Started in Feed. The request goes to the direct manager, up the chain to the final approver, then to the employee who processes the invoice</td><td>One approval chain for all purchases</td></tr>\n<tr><td><b>Custom workflow</b></td><td>The route depends on amount, department or expense category. Invoices can be kept in a separate list or a smart process with stages</td><td>Different thresholds, several approvers, an invoice register is needed</td></tr>\n</tbody></table>\n<p>In the standard request the only required field is the title, and you can add the amount, currency and the invoice file. On first launch you specify the final approver and the employee who processes the invoice. Whether the workflow is available depends on your plan, so check the Bitrix24 pricing page. The request status is visible in Feed and in the workflows section.</p>\n<h2>An approval matrix by amount</h2>\n<p>Before configuring anything, agree who approves what. An illustrative matrix for a Dubai company:</p>\n<table><thead><tr><th>Invoice amount excluding VAT</th><th>Who approves</th><th>Time allowed per step</th></tr></thead><tbody>\n<tr><td><b>Up to AED 5,000</b></td><td>Head of department</td><td>1 working day</td></tr>\n<tr><td><b>AED 5,000 to 25,000</b></td><td>Head of department, then finance manager</td><td>1 working day</td></tr>\n<tr><td><b>Over AED 25,000</b></td><td>Head of department, finance manager, owner</td><td>1 working day</td></tr>\n<tr><td><b>Outside the category budget</b></td><td>Finance manager as well, at any amount</td><td>1 working day</td></tr>\n</tbody></table>\n<p>The thresholds are illustrative. What matters is that they are written down and the same for everyone. The workflow then picks the route by amount, instead of an employee deciding whom to message.</p>\n<h2>Illustrative calculation: how long an invoice waits</h2>\n<p>An illustrative company with 80 supplier invoices a month. Today invoices are approved by email and messenger, and at each step an invoice waits 2 working days on average. On average an invoice has 2 approval steps.</p>\n<table><thead><tr><th>Metric</th><th>By email</th><th>Through a workflow</th></tr></thead><tbody>\n<tr><td><b>Average steps</b></td><td>2</td><td>2</td></tr>\n<tr><td><b>Days waiting per step</b></td><td>2</td><td>0.5</td></tr>\n<tr><td><b>Days from receipt to ready to pay</b></td><td>4</td><td>1</td></tr>\n<tr><td><b>Invoices awaiting approval on a normal day</b></td><td>16</td><td>4</td></tr>\n</tbody></table>\n<p>The number of waiting invoices is about 4 new invoices per working day over 20 working days, multiplied by the days waiting. The figures are illustrative. The time per step does not shrink by itself: the approver gets an assignment in Bitrix24 and in the mobile app, and an overdue assignment is visible at once.</p>\n<!--cta-->\n<h2>How to set up a custom workflow</h2>\n<ol>\n<li>Create an invoice register: a list or a smart process with supplier, amount excluding VAT, VAT, expense category, department, payment due date and the invoice file.</li>\n<li>Write down the approval matrix and turn the thresholds into workflow conditions.</li>\n<li>For each step, set up an assignment for the approver with approve and reject buttons and a required comment on rejection.</li>\n<li>After the last approval the invoice moves to a To pay stage and the accountant is notified.</li>\n<li>After payment the accountant records the date and payment reference, and the invoice goes to the archive.</li>\n<li>Once a week, review invoices that have sat on one step longer than allowed.</li>\n</ol>\n<p>If invoices arrive as PDF by email, the register fields can be filled automatically. How document recognition works is covered in the guide <a href=\"/journal/ai-document-processing-procurement\">on AI document processing for procurement</a>. How a smart process differs from a list and when you need one is in the guide <a href=\"/journal/bitrix24-smart-processes\">on Bitrix24 smart processes</a>.</p>\n<h2>What it costs</h2>\n<p>A custom approval workflow is charged at AED 200 per hour, as listed on the MakeBiz Technologies pricing page, excluding VAT. An illustrative estimate for one register, three thresholds and four roles is 12 to 16 hours, which is AED 2,400 to 3,200. We give an exact estimate after a short review of your matrix. The Bitrix24 licence is paid separately.</p>\n<h2>When a custom workflow is not needed</h2>\n<p>If you have fewer than twenty invoices a month, one person always approves and nothing is delayed, the standard Purchase Request or even a shared chat is enough. A custom workflow pays off when there are several approvers, different thresholds and an accountant who spends time asking whether an invoice can be paid.</p>",
+  "mid": [
+   "We will set up invoice approval",
+   "We build an approval matrix by amount and configure the workflow in your Bitrix24",
+   "Discuss your case"
+  ],
+  "faq": [
+   [
+    "Can supplier invoices be approved in Bitrix24?",
+    "Yes, through workflows. There is a standard Purchase Request workflow in Feed, and for amount thresholds and several approvers you set up a custom workflow."
+   ],
+   [
+    "Who receives a purchase request in the standard workflow?",
+    "First the employee's direct manager, then up the chain to the final approver. After approval the request goes to the employee who processes the invoice."
+   ],
+   [
+    "Can invoices be approved from a phone?",
+    "Yes. Workflow assignments can be completed in the Bitrix24 mobile app, which also shows how many assignments are still waiting for a decision."
+   ],
+   [
+    "How do you set different routes for different amounts?",
+    "Write down the approval matrix and turn the thresholds into conditions in a custom workflow. The workflow then picks the chain based on the invoice amount."
+   ],
+   [
+    "How much does setting up invoice approval cost?",
+    "Custom setup is charged at AED 200 per hour. For one register, three thresholds and four roles an illustrative estimate is 12 to 16 hours. The Bitrix24 licence is paid separately."
+   ]
+  ],
+  "cta": [
+   "We will set up supplier invoice approval",
+   "Tell us how many invoices need approval each month and who approves them. We will suggest a flow and an estimate in hours"
+  ],
+  "related": [
+   [
+    "/journal/ai-document-processing-procurement",
+    "AI document processing for procurement"
+   ],
+   [
+    "/journal/bitrix24-smart-processes",
+    "Bitrix24 smart processes"
+   ],
+   [
+    "/journal/supplier-quote-comparison",
+    "Comparing supplier quotes"
+   ]
+  ]
+ }
+}

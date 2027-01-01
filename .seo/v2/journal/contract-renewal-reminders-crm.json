@@ -1,0 +1,114 @@
+{
+ "slug": "contract-renewal-reminders-crm",
+ "date": "2027-01-01",
+ "rubric_ru": "Автоматизация",
+ "rubric_en": "Automation",
+ "ru": {
+  "title": "Напоминания о продлении договоров в CRM | MakeBiz",
+  "desc": "Напоминания о продлении договоров в CRM: какие даты хранить, график за 90, 60 и 30 дней, настройка правил в Битрикс24 и расчёт выручки под риском в AED.",
+  "h1": "Напоминания о продлении договоров в CRM: даты, график и настройка в Битрикс24",
+  "crumb": "Напоминания о продлении договоров в CRM",
+  "lead": "Договор на обслуживание, аренду или подписку заканчивается, а о продлении вспоминают, когда клиент уже подписал договор с другим поставщиком или просто перестал платить. Если дата окончания и срок уведомления хранятся в CRM, напоминание приходит менеджеру заранее, а руководитель видит все продления следующего квартала. Ниже какие даты нужны, удобный график напоминаний и как это настраивается в Битрикс24.",
+  "answer": "Для напоминаний о продлении в CRM храните дату окончания договора и крайнюю дату уведомления, а не только дату подписания. Напоминания ставят по графику, например за 90, 60 и 30 дней до крайней даты. В Битрикс24 правила автоматизации умеют запускаться до даты из поля сделки, ставить дело менеджеру и отправлять уведомление.",
+  "body": "<h2>Какие даты хранить</h2>\n<table><thead><tr><th>Поле</th><th>Что это</th><th>Зачем нужно</th></tr></thead><tbody>\n<tr><td><b>Дата начала</b></td><td>С какого дня действует договор</td><td>Считать срок и историю клиента</td></tr>\n<tr><td><b>Дата окончания</b></td><td>Последний день действия</td><td>Главная дата для продления</td></tr>\n<tr><td><b>Срок уведомления</b></td><td>За сколько дней стороны предупреждают о прекращении или изменении</td><td>Отсюда считается крайняя дата</td></tr>\n<tr><td><b>Крайняя дата решения</b></td><td>Дата окончания минус срок уведомления</td><td>К ней разговор о продлении должен закончиться</td></tr>\n<tr><td><b>Автопродление</b></td><td>Продлевается ли договор сам, если никто не возразил</td><td>Меняет сценарий напоминаний</td></tr>\n<tr><td><b>Сумма в год без VAT</b></td><td>Сколько стоит договор</td><td>Видно, какие продления важнее</td></tr>\n</tbody></table>\n<p>Самая частая ошибка: напоминание ставят от даты окончания. Если в договоре срок уведомления 60 дней, то за 30 дней до окончания менять условия уже поздно. Считайте график от крайней даты решения.</p>\n<h2>График напоминаний</h2>\n<table><thead><tr><th>Когда</th><th>Что происходит</th><th>Кто</th></tr></thead><tbody>\n<tr><td><b>За 90 дней до крайней даты</b></td><td>Проверить, как клиент пользуется услугой, есть ли жалобы, сделки или долги</td><td>Менеджер</td></tr>\n<tr><td><b>За 60 дней</b></td><td>Разговор с клиентом о планах и новых условиях</td><td>Менеджер</td></tr>\n<tr><td><b>За 30 дней</b></td><td>Отправить предложение о продлении</td><td>Менеджер</td></tr>\n<tr><td><b>За 7 дней</b></td><td>Если ответа нет, руководитель подключается к разговору</td><td>Руководитель</td></tr>\n<tr><td><b>Крайняя дата</b></td><td>Решение зафиксировано: продлеваем, меняем условия или закрываем</td><td>Менеджер и руководитель</td></tr>\n</tbody></table>\n<p>Для небольших договоров хватит двух напоминаний, за 60 и 30 дней.</p>\n<h2>Как это настраивается в Битрикс24</h2>\n<p>В правилах автоматизации Битрикс24 можно выбрать время запуска: сразу, через какое-то время, до события или в точное время, а для расчёта использовать поля с датой. Поэтому схема простая:</p>\n<ol>\n<li>Создайте в сделке или в смарт-процессе «Договоры» поля: дата окончания, срок уведомления, крайняя дата решения, автопродление, сумма в год.</li>\n<li>Крайнюю дату решения заполняйте правилом, а не вручную, чтобы менеджер не ошибся в расчёте.</li>\n<li>Добавьте правила, которые запускаются за 90, 60 и 30 дней до крайней даты и ставят менеджеру дело с понятным названием.</li>\n<li>Правило за 7 дней отправляет уведомление руководителю, если сделка всё ещё не продвинулась.</li>\n<li>Когда договор продлён, новая сделка или новая запись получает новые даты, и цикл начинается заново.</li>\n</ol>\n<p>Почему у каждой сделки должен быть следующий шаг с датой, разобрано в гайде <a href=\"/journal/crm-next-step-activities-bitrix24\">о делах в Битрикс24</a>. С каких правил автоматизации удобно начать, в гайде <a href=\"/journal/bitrix24-first-automation-rules\">о первых пяти роботах Битрикс24</a>.</p>\n<!--cta-->\n<h2>Условный расчёт: сколько выручки под риском</h2>\n<p>Условная сервисная компания в Дубае, 120 действующих договоров на год, средняя сумма 18 000 AED без VAT. Предположим, что без системы напоминаний 15% договоров не продлеваются из-за того, что разговор начали поздно, а с напоминаниями таких остаётся 5%.</p>\n<table><thead><tr><th>Показатель</th><th>Без напоминаний</th><th>С напоминаниями</th></tr></thead><tbody>\n<tr><td><b>Договоров на продление за год</b></td><td>120</td><td>120</td></tr>\n<tr><td><b>Потеряно из-за позднего разговора</b></td><td>18</td><td>6</td></tr>\n<tr><td><b>Выручка под риском, AED</b></td><td>324 000</td><td>108 000</td></tr>\n<tr><td><b>Разница, AED</b></td><td></td><td>216 000</td></tr>\n</tbody></table>\n<p>216 000 AED в год при тех же клиентах. Цифры условные. Свою долю легко найти по договорам, которые закончились за прошлый год без продления.</p>\n<h2>Что обычно идёт не так</h2>\n<ul>\n<li>Дата окончания лежит только в файле договора, в CRM её нет.</li>\n<li>Напоминание считают от даты окончания, а не от крайней даты уведомления.</li>\n<li>Напоминание приходит менеджеру, который уже уволился. Как не терять клиентов при уходе сотрудника, в гайде <a href=\"/journal/crm-handover-sales-rep-leaves\">о передаче клиентов в CRM</a>.</li>\n<li>Договор продлили, а даты в CRM не обновили, и следующий цикл напоминаний не запустился.</li>\n</ul>\n<h2>Сколько это стоит</h2>\n<p>Настройку полей и правил считаем по ставке 200 AED в час со страницы цен MakeBiz Technologies, без VAT. Условная оценка для полей договора и четырёх правил: 4-6 часов, то есть 800 - 1 200 AED. Если договоры нужно перенести в CRM из таблицы, это отдельная работа. Лицензия Битрикс24 оплачивается отдельно.</p>\n<h2>Когда система напоминаний не нужна</h2>\n<p>Если договоров меньше двадцати и все они продлеваются в одну дату, хватит записи в календаре. Система нужна, когда договоров много, даты разные, а от продления зависит заметная часть выручки.</p>",
+  "mid": [
+   "Настроим напоминания о продлении",
+   "Добавим даты договоров в CRM и соберём правила, которые напомнят менеджеру вовремя",
+   "Обсудить настройку"
+  ],
+  "faq": [
+   [
+    "Какие даты договора нужно хранить в CRM?",
+    "Дату начала, дату окончания, срок уведомления, крайнюю дату решения и отметку об автопродлении. Для приоритета полезна и сумма договора в год."
+   ],
+   [
+    "За сколько дней напоминать о продлении?",
+    "Удобный график: за 90, 60 и 30 дней до крайней даты решения и ещё раз за 7 дней руководителю. Для небольших договоров хватит двух напоминаний."
+   ],
+   [
+    "Можно ли в Битрикс24 поставить напоминание до даты из поля?",
+    "Да. Правила автоматизации можно запускать до события, после него или в точное время, используя поля с датой."
+   ],
+   [
+    "Что делать с договорами с автопродлением?",
+    "Напоминать всё равно. Крайняя дата уведомления для них ещё важнее: это последний день, когда можно изменить условия, иначе договор продлится на старых."
+   ],
+   [
+    "Сколько стоит настройка напоминаний о продлении?",
+    "Условно 4-6 часов по ставке 200 AED, то есть 800 - 1 200 AED без VAT. Перенос договоров из таблицы и лицензия Битрикс24 оплачиваются отдельно."
+   ]
+  ],
+  "cta": [
+   "Настроим продления договоров в CRM",
+   "Напишите, сколько у вас действующих договоров и на какие сроки. Предложим поля, график напоминаний и оценку в часах"
+  ],
+  "related": [
+   [
+    "/journal/crm-next-step-activities-bitrix24",
+    "Следующий шаг по сделке в Битрикс24"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "Первые 5 роботов Битрикс24"
+   ],
+   [
+    "/journal/crm-handover-sales-rep-leaves",
+    "Передача клиентов при уходе менеджера"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Contract renewal reminders in CRM | MakeBiz",
+  "desc": "Contract renewal reminders in CRM: which dates to store, a 90, 60 and 30 day schedule, rules in Bitrix24 and an illustrative revenue at risk calculation in AED.",
+  "h1": "Contract renewal reminders in CRM: dates, schedule and setup in Bitrix24",
+  "crumb": "Contract renewal reminders in CRM",
+  "lead": "A service, rental or subscription contract ends, and someone remembers the renewal only after the customer has signed with another supplier or simply stopped paying. If the end date and notice period are stored in the CRM, the rep gets a reminder in good time and the manager sees every renewal due next quarter. Below are the dates you need, a practical reminder schedule and how to set it up in Bitrix24.",
+  "answer": "For renewal reminders in a CRM, store the contract end date and the notice deadline, not just the signing date. Reminders follow a schedule, for example 90, 60 and 30 days before the notice deadline. In Bitrix24, automation rules can run before a date held in a deal field, create an activity for the rep and send a notification.",
+  "body": "<h2>Which dates to store</h2>\n<table><thead><tr><th>Field</th><th>What it is</th><th>Why you need it</th></tr></thead><tbody>\n<tr><td><b>Start date</b></td><td>The day the contract takes effect</td><td>To track the term and customer history</td></tr>\n<tr><td><b>End date</b></td><td>The last day of the contract</td><td>The key date for renewal</td></tr>\n<tr><td><b>Notice period</b></td><td>How many days' notice either side must give to end or change the contract</td><td>The deadline is calculated from it</td></tr>\n<tr><td><b>Notice deadline</b></td><td>End date minus the notice period</td><td>The renewal conversation must be finished by then</td></tr>\n<tr><td><b>Auto-renewal</b></td><td>Whether the contract renews itself if nobody objects</td><td>Changes the reminder scenario</td></tr>\n<tr><td><b>Annual value excluding VAT</b></td><td>What the contract is worth</td><td>Shows which renewals matter most</td></tr>\n</tbody></table>\n<p>The most common mistake is setting reminders from the end date. If the contract has a 60-day notice period, 30 days before the end date is too late to change the terms. Build the schedule from the notice deadline.</p>\n<h2>Reminder schedule</h2>\n<table><thead><tr><th>When</th><th>What happens</th><th>Who</th></tr></thead><tbody>\n<tr><td><b>90 days before the deadline</b></td><td>Check how the customer uses the service, any complaints, open deals or debts</td><td>Rep</td></tr>\n<tr><td><b>60 days</b></td><td>Talk to the customer about plans and new terms</td><td>Rep</td></tr>\n<tr><td><b>30 days</b></td><td>Send the renewal proposal</td><td>Rep</td></tr>\n<tr><td><b>7 days</b></td><td>If there is no answer, the manager joins the conversation</td><td>Manager</td></tr>\n<tr><td><b>The deadline</b></td><td>The decision is recorded: renew, change terms or close</td><td>Rep and manager</td></tr>\n</tbody></table>\n<p>For small contracts two reminders, at 60 and 30 days, are enough.</p>\n<h2>How to set it up in Bitrix24</h2>\n<p>In Bitrix24 automation rules you can choose when a rule runs: immediately, after a delay, before an event or at an exact time, and you can use date fields to calculate it. So the setup is simple:</p>\n<ol>\n<li>In the deal, or in a Contracts smart process, create fields for the end date, notice period, notice deadline, auto-renewal and annual value.</li>\n<li>Fill in the notice deadline with a rule rather than by hand, so the rep cannot get the calculation wrong.</li>\n<li>Add rules that run 90, 60 and 30 days before the notice deadline and create an activity for the rep with a clear title.</li>\n<li>A rule at 7 days notifies the manager if the deal has still not moved.</li>\n<li>When the contract is renewed, the new deal or record gets new dates and the cycle starts again.</li>\n</ol>\n<p>Why every deal needs a dated next step is covered in the guide <a href=\"/journal/crm-next-step-activities-bitrix24\">on activities in Bitrix24</a>. Which automation rules to start with is in the guide <a href=\"/journal/bitrix24-first-automation-rules\">on the first five Bitrix24 automation rules</a>.</p>\n<!--cta-->\n<h2>Illustrative calculation: how much revenue is at risk</h2>\n<p>An illustrative service company in Dubai with 120 active annual contracts, averaging AED 18,000 excluding VAT. Assume that without reminders 15% of contracts are not renewed because the conversation started too late, and with reminders that falls to 5%.</p>\n<table><thead><tr><th>Metric</th><th>Without reminders</th><th>With reminders</th></tr></thead><tbody>\n<tr><td><b>Contracts up for renewal in a year</b></td><td>120</td><td>120</td></tr>\n<tr><td><b>Lost because the conversation started late</b></td><td>18</td><td>6</td></tr>\n<tr><td><b>Revenue at risk, AED</b></td><td>324,000</td><td>108,000</td></tr>\n<tr><td><b>Difference, AED</b></td><td></td><td>216,000</td></tr>\n</tbody></table>\n<p>AED 216,000 a year from the same customers. The figures are illustrative. To find your own rate, check contracts that ended last year without renewal.</p>\n<h2>What usually goes wrong</h2>\n<ul>\n<li>The end date is only in the contract file, not in the CRM.</li>\n<li>The reminder is calculated from the end date rather than the notice deadline.</li>\n<li>The reminder goes to a rep who has already left. How to keep customers when someone leaves is covered in the guide <a href=\"/journal/crm-handover-sales-rep-leaves\">on CRM handover</a>.</li>\n<li>The contract was renewed but the dates in the CRM were not updated, so the next reminder cycle never started.</li>\n</ul>\n<h2>What it costs</h2>\n<p>Setting up the fields and rules is charged at AED 200 per hour, as listed on the MakeBiz Technologies pricing page, excluding VAT. An illustrative estimate for the contract fields and four rules is 4 to 6 hours, which is AED 800 to 1,200. Moving contracts into the CRM from a spreadsheet is separate work. The Bitrix24 licence is paid separately.</p>\n<h2>When a reminder system is not needed</h2>\n<p>If you have fewer than twenty contracts and they all renew on the same date, a calendar entry is enough. A system is needed when there are many contracts with different dates and renewals make up a noticeable share of revenue.</p>",
+  "mid": [
+   "We will set up renewal reminders",
+   "We add contract dates to your CRM and build rules that remind the rep in time",
+   "Discuss the setup"
+  ],
+  "faq": [
+   [
+    "Which contract dates should be stored in the CRM?",
+    "The start date, end date, notice period, notice deadline and an auto-renewal flag. The annual contract value is useful for setting priorities."
+   ],
+   [
+    "How many days before renewal should you be reminded?",
+    "A practical schedule is 90, 60 and 30 days before the notice deadline, with one more reminder to the manager at 7 days. For small contracts two reminders are enough."
+   ],
+   [
+    "Can Bitrix24 send a reminder before a date held in a field?",
+    "Yes. Automation rules can run before an event, after it or at an exact time, using date fields."
+   ],
+   [
+    "What about contracts with auto-renewal?",
+    "Remind anyway. The notice deadline matters even more for them: it is the last day to change the terms, otherwise the contract renews on the old ones."
+   ],
+   [
+    "How much does setting up renewal reminders cost?",
+    "Illustratively 4 to 6 hours at AED 200 per hour, which is AED 800 to 1,200 excluding VAT. Moving contracts from a spreadsheet and the Bitrix24 licence are paid separately."
+   ]
+  ],
+  "cta": [
+   "We will set up contract renewals in your CRM",
+   "Tell us how many active contracts you have and their terms. We will suggest the fields, a reminder schedule and an estimate in hours"
+  ],
+  "related": [
+   [
+    "/journal/crm-next-step-activities-bitrix24",
+    "Next step on every deal in Bitrix24"
+   ],
+   [
+    "/journal/bitrix24-first-automation-rules",
+    "First 5 Bitrix24 automation rules"
+   ],
+   [
+    "/journal/crm-handover-sales-rep-leaves",
+    "CRM handover when a rep leaves"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "slug": "customer-service-sla-crm",
+ "date": "2027-01-01",
+ "rubric_ru": "Мессенджеры",
+ "rubric_en": "Messaging",
+ "ru": {
+  "title": "SLA клиентского сервиса в CRM: нормы и контроль | MakeBiz",
+  "desc": "SLA клиентского сервиса в CRM: первый ответ и решение по приоритетам, рабочие часы в ОАЭ, что умеют открытые линии Битрикс24 и условный расчёт доли нарушений.",
+  "h1": "SLA клиентского сервиса в CRM: какие нормы поставить и как их контролировать",
+  "crumb": "SLA клиентского сервиса в CRM",
+  "lead": "Клиент пишет в WhatsApp или на сайт и ждёт. Сколько ждать нормально, в компании обычно никто не записал, поэтому каждый сотрудник решает сам. SLA это договорённость, за сколько минут или часов клиент получает первый ответ и за сколько решается его вопрос. Ниже как выбрать нормы, что считать нарушением и что для контроля есть в Битрикс24.",
+  "answer": "SLA клиентского сервиса задаёт два срока: первый ответ и решение вопроса, отдельно для каждого приоритета и только в рабочие часы. В CRM для каждого обращения фиксируют время поступления, первого ответа и закрытия и считают долю обращений в пределах нормы. В открытых линиях Битрикс24 есть очередь операторов, передача следующему при молчании, рабочие часы и отчёт со временем первого ответа.",
+  "body": "<h2>Два срока в любом SLA</h2>\n<ul>\n<li><b>Первый ответ.</b> Время от обращения клиента до первого сообщения сотрудника по сути. Автоответ «мы получили ваше сообщение» не считается.</li>\n<li><b>Решение.</b> Время до момента, когда вопрос закрыт и клиент это подтвердил или не вернулся с тем же вопросом.</li>\n</ul>\n<p>Оба срока считают в рабочих часах. В ОАЭ у многих компаний рабочая неделя с понедельника по пятницу, и обращение в субботу вечером ждёт до понедельника. Если вы обещаете клиентам ответ в выходные, это отдельный график и отдельная норма.</p>\n<h2>Нормы по приоритетам</h2>\n<p>Нормы зависят от того, что случилось у клиента. Условный пример для сервисной компании:</p>\n<table><thead><tr><th>Приоритет</th><th>Пример</th><th>Первый ответ</th><th>Решение</th></tr></thead><tbody>\n<tr><td><b>Критичный</b></td><td>Не работает то, за что клиент платит</td><td>15 минут</td><td>4 рабочих часа</td></tr>\n<tr><td><b>Высокий</b></td><td>Работает с ошибкой, есть обходной путь</td><td>1 рабочий час</td><td>1 рабочий день</td></tr>\n<tr><td><b>Обычный</b></td><td>Вопрос, просьба, изменение</td><td>2 рабочих часа</td><td>3 рабочих дня</td></tr>\n<tr><td><b>Низкий</b></td><td>Пожелание, идея</td><td>1 рабочий день</td><td>по плану работ</td></tr>\n</tbody></table>\n<p>Цифры в таблице не рекомендация, а отправная точка. Начните с того, что команда может выполнить в 9 случаях из 10 сейчас, и ужесточайте по мере того, как процесс налаживается.</p>\n<h2>Что есть в открытых линиях Битрикс24</h2>\n<p>Обращения из мессенджеров, соцсетей и чата на сайте приходят в открытые линии. Для SLA там полезны такие настройки и данные:</p>\n<ul>\n<li><b>Очередь операторов</b> с распределением по очереди, равномерно или всем сразу.</li>\n<li><b>Время до передачи следующему оператору.</b> Если оператор молчит заданное время, диалог уходит следующему в очереди.</li>\n<li><b>Проверка доступности оператора.</b> Обращения не уходят тем, кто не на месте.</li>\n<li><b>Рабочее время линии</b> с выбором часового пояса.</li>\n<li><b>Данные по каждому диалогу:</b> время первого ответа, время ответа оператора, длительность до закрытия.</li>\n<li><b>Оценка качества</b> клиентом после диалога.</li>\n</ul>\n<p>Скорость первого ответа в WhatsApp подробно разобрана в гайде <a href=\"/journal/whatsapp-lead-response-time\">о скорости ответа в WhatsApp</a>. Если обращения связаны с гарантией и ремонтом, удобнее вести их отдельной воронкой, как описано в гайде <a href=\"/journal/bitrix24-after-sales-service\">о сервисе после продажи в Битрикс24</a>.</p>\n<!--cta-->\n<h2>Условный расчёт: доля обращений в норме</h2>\n<p>Условная компания, 1 200 обращений в месяц, норма первого ответа для обычного приоритета 2 рабочих часа. Разбивка по фактическому времени первого ответа:</p>\n<table><thead><tr><th>Время первого ответа</th><th>Обращений</th><th>Доля</th></tr></thead><tbody>\n<tr><td><b>До 30 минут</b></td><td>540</td><td>45%</td></tr>\n<tr><td><b>30 минут - 2 часа</b></td><td>420</td><td>35%</td></tr>\n<tr><td><b>2 - 4 часа</b></td><td>180</td><td>15%</td></tr>\n<tr><td><b>Больше 4 часов</b></td><td>60</td><td>5%</td></tr>\n<tr><td><b>Итого</b></td><td>1 200</td><td>100%</td></tr>\n</tbody></table>\n<p>В норму уложились 960 обращений, это 80%. Нарушений 240, из них 60 ждали больше четырёх часов. Если цель 90%, нужно сократить нарушения до 120 в месяц, то есть вдвое. Начните с этих 60 самых долгих обращений: причина обычно в нескольких повторяющихся ситуациях. Цифры условные.</p>\n<h2>Как ввести SLA по шагам</h2>\n<ol>\n<li>Соберите все каналы обращений в CRM. Обращение в личном телефоне сотрудника измерить нельзя.</li>\n<li>Запишите приоритеты и нормы, покажите их команде и согласуйте с руководителем сервиса.</li>\n<li>Настройте рабочее время и очередь операторов, включите передачу следующему при молчании.</li>\n<li>Первый месяц только измеряйте, без наказаний. Цель: увидеть реальную картину.</li>\n<li>Каждую неделю разбирайте самые долгие обращения и ищите причину, а не виноватого.</li>\n<li>Через месяц поправьте нормы и включите долю в норме в показатели команды.</li>\n</ol>\n<h2>Что обычно идёт не так</h2>\n<ul>\n<li>Считают среднее время ответа. Одно обращение, ждавшее день, прячется среди сотни быстрых.</li>\n<li>Автоответ считают первым ответом. Клиент при этом ждёт так же долго.</li>\n<li>Нормы одинаковые для всех обращений, и критичная проблема ждёт в общей очереди.</li>\n</ul>\n<h2>Когда формальный SLA не нужен</h2>\n<p>Если обращений меньше десяти в день и отвечает один-два человека, которые видят всё сразу, достаточно простого правила вроде «отвечаем в течение часа». Формальный SLA нужен, когда операторов несколько, каналов много, а клиенты по договору ждут определённого уровня сервиса.</p>",
+  "mid": [
+   "Настроим SLA в вашей CRM",
+   "Запишем нормы по приоритетам, настроим очередь и отчёт по нарушениям в Битрикс24",
+   "Обсудить задачу"
+  ],
+  "faq": [
+   [
+    "Что такое SLA клиентского сервиса?",
+    "Это договорённость о сроках: за сколько клиент получает первый ответ и за сколько решается его вопрос, отдельно для каждого приоритета и в рабочие часы."
+   ],
+   [
+    "Какие показатели считать для контроля SLA?",
+    "Долю обращений с первым ответом в пределах нормы, долю решённых в срок и число самых долгих обращений, которые разбирают каждую неделю."
+   ],
+   [
+    "Можно ли настроить SLA в Битрикс24?",
+    "Для обращений из мессенджеров и чата есть открытые линии: очередь операторов, передача следующему при молчании, рабочее время, данные о времени первого ответа и оценка качества. Нормы и отчёт по нарушениям настраивают под ваши приоритеты."
+   ],
+   [
+    "Считается ли автоответ первым ответом?",
+    "Нет. Первый ответ это сообщение сотрудника или агента по сути вопроса клиента."
+   ],
+   [
+    "Что делать с обращениями в выходные?",
+    "Либо считать их ожидание с начала рабочего дня, либо ввести отдельный график дежурств и свою норму для выходных."
+   ]
+  ],
+  "cta": [
+   "Настроим SLA клиентского сервиса",
+   "Напишите, в каких каналах приходят обращения и сколько их в день. Предложим нормы, настройку очереди и отчёт"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Скорость ответа в WhatsApp"
+   ],
+   [
+    "/journal/bitrix24-after-sales-service",
+    "Сервис после продажи в Битрикс24"
+   ],
+   [
+    "/journal/whatsapp-ai-customer-support",
+    "ИИ-агент поддержки в WhatsApp"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Customer service SLA in CRM: targets and tracking | MakeBiz",
+  "desc": "Customer service SLA in CRM: first response and resolution targets by priority, UAE working hours, Bitrix24 Open Channels and a breach rate calculation.",
+  "h1": "Customer service SLA in CRM: which targets to set and how to track them",
+  "crumb": "Customer service SLA in CRM",
+  "lead": "A customer writes on WhatsApp or on your website and waits. Nobody has written down how long is acceptable, so each employee decides for themselves. An SLA is an agreement on how many minutes or hours a customer waits for a first response and how long it takes to resolve the request. Below is how to choose targets, what counts as a breach and what Bitrix24 offers for tracking.",
+  "answer": "A customer service SLA sets two targets: first response and resolution, for each priority and in working hours only. For every request the CRM records when it arrived, when it got a first response and when it was closed, and you track the share handled within target. Bitrix24 Open Channels provide an agent queue, forwarding to the next agent when nobody answers, working hours and a report with initial response time.",
+  "body": "<h2>Two targets in every SLA</h2>\n<ul>\n<li><b>First response.</b> The time from the customer's message to an employee's first reply on the substance. An auto-reply saying the message was received does not count.</li>\n<li><b>Resolution.</b> The time until the request is closed and the customer has confirmed it, or has not come back with the same issue.</li>\n</ul>\n<p>Both are counted in working hours. In the UAE many companies work Monday to Friday, so a request sent late on Saturday waits until Monday. If you promise customers weekend replies, that is a separate schedule with its own target.</p>\n<h2>Targets by priority</h2>\n<p>Targets depend on what has happened to the customer. An illustrative example for a service company:</p>\n<table><thead><tr><th>Priority</th><th>Example</th><th>First response</th><th>Resolution</th></tr></thead><tbody>\n<tr><td><b>Critical</b></td><td>What the customer pays for is not working</td><td>15 minutes</td><td>4 working hours</td></tr>\n<tr><td><b>High</b></td><td>Working with errors, a workaround exists</td><td>1 working hour</td><td>1 working day</td></tr>\n<tr><td><b>Normal</b></td><td>A question, request or change</td><td>2 working hours</td><td>3 working days</td></tr>\n<tr><td><b>Low</b></td><td>A suggestion or idea</td><td>1 working day</td><td>as planned</td></tr>\n</tbody></table>\n<p>The figures are a starting point, not a recommendation. Begin with what the team can meet 9 times out of 10 today, and tighten as the process settles.</p>\n<h2>What Bitrix24 Open Channels offer</h2>\n<p>Requests from messengers, social networks and website chat arrive in Open Channels. The settings and data useful for an SLA are:</p>\n<ul>\n<li><b>An agent queue</b> with distribution in order, evenly or to everyone at once.</li>\n<li><b>Idle time before forwarding to the next agent.</b> If an agent does not respond within the set time, the conversation moves to the next agent in the queue.</li>\n<li><b>Agent availability check.</b> Requests are not sent to agents who are away.</li>\n<li><b>Open Channel working hours</b> with a time zone setting.</li>\n<li><b>Data for each conversation:</b> initial response time, agent response time and time until closed.</li>\n<li><b>Quality rating</b> from the customer after the conversation.</li>\n</ul>\n<p>First response speed on WhatsApp is covered in detail in the guide <a href=\"/journal/whatsapp-lead-response-time\">on lead response speed in WhatsApp</a>. If requests relate to warranty and repairs, it is easier to run them in a separate pipeline, as described in the guide <a href=\"/journal/bitrix24-after-sales-service\">on after-sales service in Bitrix24</a>.</p>\n<!--cta-->\n<h2>Illustrative calculation: share within target</h2>\n<p>An illustrative company with 1,200 requests a month and a first response target of 2 working hours for normal priority. The breakdown by actual first response time:</p>\n<table><thead><tr><th>First response time</th><th>Requests</th><th>Share</th></tr></thead><tbody>\n<tr><td><b>Up to 30 minutes</b></td><td>540</td><td>45%</td></tr>\n<tr><td><b>30 minutes to 2 hours</b></td><td>420</td><td>35%</td></tr>\n<tr><td><b>2 to 4 hours</b></td><td>180</td><td>15%</td></tr>\n<tr><td><b>Over 4 hours</b></td><td>60</td><td>5%</td></tr>\n<tr><td><b>Total</b></td><td>1,200</td><td>100%</td></tr>\n</tbody></table>\n<p>960 requests met the target, which is 80%. There were 240 breaches, 60 of which waited more than four hours. If the goal is 90%, breaches must fall to 120 a month, which means halving them. Start with those 60 longest waits: the cause is usually a few recurring situations. The figures are illustrative.</p>\n<h2>How to introduce an SLA step by step</h2>\n<ol>\n<li>Bring every request channel into the CRM. A request on an employee's personal phone cannot be measured.</li>\n<li>Write down priorities and targets, show them to the team and agree them with the head of service.</li>\n<li>Set working hours and the agent queue, and turn on forwarding to the next agent when nobody answers.</li>\n<li>For the first month only measure, with no penalties. The aim is to see the real picture.</li>\n<li>Every week review the longest waits and look for the cause, not someone to blame.</li>\n<li>After a month, adjust the targets and add the share within target to the team's metrics.</li>\n</ol>\n<h2>What usually goes wrong</h2>\n<ul>\n<li>Tracking average response time. One request that waited a whole day hides among a hundred quick ones.</li>\n<li>Counting an auto-reply as the first response. The customer still waits just as long.</li>\n<li>One target for every request, so a critical problem waits in the general queue.</li>\n</ul>\n<h2>When a formal SLA is not needed</h2>\n<p>If you get fewer than ten requests a day and one or two people answer and see everything, a simple rule such as replying within an hour is enough. A formal SLA is needed when there are several agents and many channels, and customers expect a defined service level under their contracts.</p>",
+  "mid": [
+   "We will set up an SLA in your CRM",
+   "We write down targets by priority and set up the queue and a breach report in Bitrix24",
+   "Discuss your case"
+  ],
+  "faq": [
+   [
+    "What is a customer service SLA?",
+    "An agreement on timing: how long a customer waits for a first response and how long it takes to resolve the request, for each priority and in working hours."
+   ],
+   [
+    "Which metrics should you track for an SLA?",
+    "The share of requests with a first response within target, the share resolved on time and the number of longest waits, which you review every week."
+   ],
+   [
+    "Can you set up an SLA in Bitrix24?",
+    "For requests from messengers and chat there are Open Channels: an agent queue, forwarding to the next agent when nobody answers, working hours, initial response time data and quality ratings. Targets and a breach report are configured around your priorities."
+   ],
+   [
+    "Does an auto-reply count as a first response?",
+    "No. A first response is a message from an employee or an agent about the substance of the customer's request."
+   ],
+   [
+    "What about requests at the weekend?",
+    "Either count their wait from the start of the working day, or introduce a duty rota with its own weekend target."
+   ]
+  ],
+  "cta": [
+   "We will set up your customer service SLA",
+   "Tell us which channels requests come through and how many you get a day. We will suggest targets, a queue setup and a report"
+  ],
+  "related": [
+   [
+    "/journal/whatsapp-lead-response-time",
+    "Lead response speed in WhatsApp"
+   ],
+   [
+    "/journal/bitrix24-after-sales-service",
+    "After-sales service in Bitrix24"
+   ],
+   [
+    "/journal/whatsapp-ai-customer-support",
+    "AI support agent on WhatsApp"
+   ]
+  ]
+ }
+}

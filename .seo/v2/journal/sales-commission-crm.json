@@ -1,0 +1,114 @@
+{
+ "slug": "sales-commission-crm",
+ "date": "2027-01-01",
+ "rubric_ru": "Аналитика",
+ "rubric_en": "Analytics",
+ "ru": {
+  "title": "Комиссия менеджеров по данным CRM: как считать | MakeBiz",
+  "desc": "Как считать комиссию менеджеров по данным CRM в ОАЭ: четыре схемы, какие поля нужны в сделке, условный расчёт в AED по оплатам и марже и как избежать споров.",
+  "h1": "Комиссия менеджеров по данным CRM: схемы, поля в сделке и расчёт на примере",
+  "crumb": "Комиссия менеджеров по данным CRM",
+  "lead": "Комиссию менеджерам чаще всего считают в таблице в конце месяца, и почти каждый месяц она вызывает споры: какая сделка чья, что считать оплатой, учитывать ли скидку. Если считать её прямо по данным CRM, правила видны всем заранее, а спорить приходится о фактах, а не о формулах. Ниже четыре схемы, поля, которые для этого нужны, и условный расчёт в AED.",
+  "answer": "Комиссию по данным CRM считают по оплаченным сделкам: сумма оплаты или маржа сделки умножается на ставку менеджера, а ставка зависит от выполнения плана. Для этого в сделке нужны ответственный, сумма без VAT, дата оплаты, маржа и отметка о скидке. Правила записывают до начала периода и показывают менеджеру, сколько он уже заработал.",
+  "body": "<h2>Четыре схемы комиссии</h2>\n<table><thead><tr><th>Схема</th><th>Как считается</th><th>Когда подходит</th></tr></thead><tbody>\n<tr><td><b>Процент от оплат</b></td><td>Ставка умножается на сумму оплаченных сделок</td><td>Маржа по сделкам похожа, скидок мало</td></tr>\n<tr><td><b>Ступени по плану</b></td><td>Ставка растёт с выполнением плана</td><td>Нужно тянуть отдел к плану</td></tr>\n<tr><td><b>Процент от маржи</b></td><td>Ставка умножается на маржу, а не на выручку</td><td>Менеджер влияет на цену и скидку</td></tr>\n<tr><td><b>Разовый бонус</b></td><td>Фиксированная сумма за сделку определённого типа</td><td>Новые клиенты, продление, сложный продукт</td></tr>\n</tbody></table>\n<p>На практике схемы комбинируют: например, процент от маржи со ступенями по плану. Чем сложнее схема, тем важнее, чтобы менеджер видел свой расчёт каждый день, а не узнавал его в день выплаты.</p>\n<h2>Какие поля нужны в сделке</h2>\n<ul>\n<li><b>Ответственный.</b> Тот, кому начисляется комиссия. Если сделку вели двое, нужно поле с долей каждого.</li>\n<li><b>Сумма без VAT.</b> Комиссию почти всегда считают без налога, иначе 5% VAT превращаются в лишнюю выплату.</li>\n<li><b>Дата оплаты.</b> Комиссия начисляется в месяце оплаты, а не в месяце подписания.</li>\n<li><b>Себестоимость или маржа.</b> Нужна, если комиссия считается от маржи.</li>\n<li><b>Скидка.</b> Отметка, что менеджер дал скидку сверх разрешённой. По ней можно снижать ставку.</li>\n<li><b>Тип сделки.</b> Новый клиент, повторная продажа, продление: если за них разные ставки.</li>\n</ul>\n<p>Если этих полей нет или они заполняются по настроению, расчёт будет спорным при любой схеме. Почему данные в CRM расходятся с реальностью и как это исправить, разобрано в гайде <a href=\"/journal/bitrix24-crm-analytics\">о том, почему отчёты CRM врут</a>.</p>\n<h2>Условный пример: ступени по плану и маржа</h2>\n<p>Условный менеджер, план на месяц 200 000 AED оплат без VAT. Ставка от маржи: до 80% плана 8%, от 80% до 100% плана 10%, выше плана 12%. Ставка применяется ко всей марже месяца по достигнутой ступени.</p>\n<table><thead><tr><th>Сделка</th><th>Оплата, AED</th><th>Маржа, AED</th></tr></thead><tbody>\n<tr><td><b>Сделка 1</b></td><td>60 000</td><td>18 000</td></tr>\n<tr><td><b>Сделка 2</b></td><td>45 000</td><td>13 500</td></tr>\n<tr><td><b>Сделка 3</b></td><td>70 000</td><td>17 500</td></tr>\n<tr><td><b>Сделка 4</b></td><td>40 000</td><td>14 000</td></tr>\n<tr><td><b>Итого</b></td><td>215 000</td><td>63 000</td></tr>\n</tbody></table>\n<p>Оплаты 215 000 AED, это 107,5% плана, ступень 12%. Комиссия 12% от 63 000 AED маржи, то есть 7 560 AED. Если бы сделка 4 оплатилась в следующем месяце, оплаты составили бы 175 000 AED, 87,5% плана, ступень 10%, и комиссия за месяц была бы 10% от 49 000 AED, то есть 4 900 AED. Цифры условные, но такой пример стоит показать отделу до запуска схемы: он сразу объясняет, почему важна дата оплаты.</p>\n<!--cta-->\n<h2>Как избежать споров</h2>\n<ol>\n<li>Запишите правила до начала периода: ставки, ступени, что считается оплатой, что делать с возвратами.</li>\n<li>Закрепите за каждой сделкой одного ответственного или долю каждого участника.</li>\n<li>Решите заранее, что происходит при частичной оплате и при возврате денег клиенту.</li>\n<li>Показывайте менеджеру в CRM его оплаты, маржу и расчёт комиссии в течение месяца.</li>\n<li>Закрывайте месяц: после даты закрытия сделки прошлого периода не правят без записи, что изменили.</li>\n</ol>\n<h2>Что обычно идёт не так</h2>\n<ul>\n<li>Комиссия от суммы с VAT. Компания платит процент с налога, который и так отдаёт государству.</li>\n<li>Комиссия в месяце подписания. Менеджер получает деньги за сделку, которая может так и не оплатиться.</li>\n<li>Схема меняется посреди квартала. Доверие к расчёту пропадает надолго.</li>\n<li>Никто не видит расчёт до выплаты. Каждый месяц начинается со споров.</li>\n</ul>\n<p>Как связать комиссию с планом по месяцам и менеджерам, описано в гайде <a href=\"/journal/quarterly-sales-plan-crm\">о плане продаж на квартал в CRM</a>. Какие ещё показатели стоит смотреть по отделу, в гайде <a href=\"/journal/sales-kpis-uae-team\">о KPI отдела продаж в ОАЭ</a>.</p>\n<h2>Когда считать в CRM не нужно</h2>\n<p>Если в отделе два-три менеджера, сделок немного и схема простая, таблицы в конце месяца достаточно. Переносить расчёт в CRM стоит, когда менеджеров больше пяти, есть ступени или маржа, а споры о комиссии повторяются каждый месяц.</p>",
+  "mid": [
+   "Посчитаем комиссию по вашей CRM",
+   "Настроим поля и отчёт, чтобы каждый менеджер видел свою комиссию без таблиц",
+   "Обсудить настройку"
+  ],
+  "faq": [
+   [
+    "Как считать комиссию менеджера по данным CRM?",
+    "Взять оплаченные за месяц сделки менеджера, посчитать сумму оплат или маржу без VAT и умножить на ставку, которая зависит от выполнения плана. Правила и ставки записываются до начала периода."
+   ],
+   [
+    "Считать комиссию от выручки или от маржи?",
+    "От маржи, если менеджер влияет на цену и скидку. От выручки, если цены фиксированные и маржа по сделкам похожа."
+   ],
+   [
+    "Когда начислять комиссию: при подписании или при оплате?",
+    "Обычно при оплате. Так компания не платит за сделки, которые не принесли денег, а менеджер заинтересован в том, чтобы клиент оплатил вовремя."
+   ],
+   [
+    "Включать ли VAT в сумму для расчёта комиссии?",
+    "Как правило, нет. Комиссию считают от суммы без VAT, потому что налог не является доходом компании."
+   ],
+   [
+    "Что делать, если сделку вели два менеджера?",
+    "Заранее договориться о долях и завести поле с долей каждого в сделке. Тогда комиссия делится автоматически, без спора в конце месяца."
+   ]
+  ],
+  "cta": [
+   "Настроим расчёт комиссии в CRM",
+   "Расскажите, как сейчас считаете комиссию и в какой CRM работает отдел. Предложим поля, правила и отчёт"
+  ],
+  "related": [
+   [
+    "/journal/sales-kpis-uae-team",
+    "KPI отдела продаж в ОАЭ"
+   ],
+   [
+    "/journal/quarterly-sales-plan-crm",
+    "План продаж на квартал в CRM"
+   ],
+   [
+    "/journal/bitrix24-crm-analytics",
+    "Почему отчёты CRM врут"
+   ]
+  ]
+ },
+ "en": {
+  "title": "Sales commission from CRM data: how to calculate it | MakeBiz",
+  "desc": "Sales commission from CRM data in the UAE: four plan types, the deal fields you need, a worked example in AED on payments and margin, and how to avoid disputes.",
+  "h1": "Sales commission from CRM data: plan types, deal fields and a worked example",
+  "crumb": "Sales commission from CRM data",
+  "lead": "Sales commission is usually worked out in a spreadsheet at the end of the month, and almost every month it causes arguments: whose deal it was, what counts as paid, whether the discount matters. When you calculate it directly from CRM data, the rules are visible to everyone in advance, and the argument is about facts rather than formulas. Below are four plan types, the fields you need and an illustrative calculation in AED.",
+  "answer": "Commission from CRM data is calculated on paid deals: the payment amount or deal margin is multiplied by the rep's rate, and the rate depends on plan attainment. The deal needs an owner, an amount excluding VAT, a payment date, a margin and a discount flag. The rules are written down before the period starts, and each rep can see what they have earned so far.",
+  "body": "<h2>Four commission plan types</h2>\n<table><thead><tr><th>Plan</th><th>How it is calculated</th><th>When it fits</th></tr></thead><tbody>\n<tr><td><b>Percentage of payments</b></td><td>Rate multiplied by the value of paid deals</td><td>Margins are similar across deals and discounts are rare</td></tr>\n<tr><td><b>Tiers by plan attainment</b></td><td>The rate rises as the plan is met</td><td>You need to pull the team towards the plan</td></tr>\n<tr><td><b>Percentage of margin</b></td><td>Rate multiplied by margin rather than revenue</td><td>The rep influences price and discount</td></tr>\n<tr><td><b>One-off bonus</b></td><td>A fixed amount per deal of a given type</td><td>New customers, renewals, a complex product</td></tr>\n</tbody></table>\n<p>In practice plans are combined: for example, a percentage of margin with tiers by plan attainment. The more complex the plan, the more important it is that reps see their own calculation every day rather than on payday.</p>\n<h2>The deal fields you need</h2>\n<ul>\n<li><b>Owner.</b> The person the commission goes to. If two people worked the deal, you need a field for each person's share.</li>\n<li><b>Amount excluding VAT.</b> Commission is almost always calculated without tax, otherwise the 5% VAT turns into an extra payout.</li>\n<li><b>Payment date.</b> Commission is earned in the month of payment, not the month of signing.</li>\n<li><b>Cost or margin.</b> Needed if commission is based on margin.</li>\n<li><b>Discount.</b> A flag showing the rep gave more than the permitted discount. You can reduce the rate on it.</li>\n<li><b>Deal type.</b> New customer, repeat sale, renewal: if each has its own rate.</li>\n</ul>\n<p>If these fields are missing or filled in at random, any plan will be disputed. Why CRM data drifts away from reality and how to fix it is covered in the guide <a href=\"/journal/bitrix24-crm-analytics\">on why CRM reports lie</a>.</p>\n<h2>Illustrative example: tiers and margin</h2>\n<p>An illustrative rep with a monthly plan of AED 200,000 in payments excluding VAT. The rate on margin is 8% below 80% of plan, 10% from 80% to 100% of plan and 12% above plan. The rate for the tier reached applies to the whole month's margin.</p>\n<table><thead><tr><th>Deal</th><th>Payment, AED</th><th>Margin, AED</th></tr></thead><tbody>\n<tr><td><b>Deal 1</b></td><td>60,000</td><td>18,000</td></tr>\n<tr><td><b>Deal 2</b></td><td>45,000</td><td>13,500</td></tr>\n<tr><td><b>Deal 3</b></td><td>70,000</td><td>17,500</td></tr>\n<tr><td><b>Deal 4</b></td><td>40,000</td><td>14,000</td></tr>\n<tr><td><b>Total</b></td><td>215,000</td><td>63,000</td></tr>\n</tbody></table>\n<p>Payments are AED 215,000, which is 107.5% of plan, so the tier is 12%. Commission is 12% of AED 63,000 margin, which is AED 7,560. If deal 4 had been paid next month, payments would be AED 175,000, 87.5% of plan, the tier would be 10%, and commission for the month would be 10% of AED 49,000, which is AED 4,900. The figures are illustrative, but the example shows the team why the payment date matters.</p>\n<!--cta-->\n<h2>How to avoid disputes</h2>\n<ol>\n<li>Write the rules down before the period starts: rates, tiers, what counts as paid, what happens with refunds.</li>\n<li>Give each deal one owner or a recorded share for each participant.</li>\n<li>Decide in advance what happens with part payments and with refunds to the customer.</li>\n<li>Show each rep their payments, margin and commission in the CRM during the month.</li>\n<li>Close the month: after the close date, deals from the previous period are not changed without a note of what was changed.</li>\n</ol>\n<h2>What usually goes wrong</h2>\n<ul>\n<li>Commission on the amount including VAT. The company pays a percentage on tax it passes on anyway.</li>\n<li>Commission in the month of signing. The rep is paid for a deal that may never be paid.</li>\n<li>The plan changes mid-quarter. Trust in the calculation is lost for a long time.</li>\n<li>Nobody sees the calculation before payday. Every month starts with an argument.</li>\n</ul>\n<p>How to link commission to a plan by month and by rep is covered in the guide <a href=\"/journal/quarterly-sales-plan-crm\">on a quarterly sales plan in CRM</a>. Which other metrics to track for the team is in the guide <a href=\"/journal/sales-kpis-uae-team\">on sales KPIs for a UAE sales team</a>.</p>\n<h2>When you do not need to calculate it in the CRM</h2>\n<p>If the team has two or three reps, few deals and a simple plan, a spreadsheet at the end of the month is enough. Moving the calculation into the CRM is worth it when you have more than five reps, tiers or margin-based rates, and commission disputes every month.</p>",
+  "mid": [
+   "We will calculate commission from your CRM",
+   "We set up the fields and a report so each rep sees their commission without spreadsheets",
+   "Discuss the setup"
+  ],
+  "faq": [
+   [
+    "How do you calculate sales commission from CRM data?",
+    "Take the rep's deals paid in the month, add up the payments or margin excluding VAT and multiply by the rate, which depends on plan attainment. The rules and rates are written down before the period starts."
+   ],
+   [
+    "Should commission be based on revenue or margin?",
+    "On margin if the rep influences price and discount. On revenue if prices are fixed and margins are similar across deals."
+   ],
+   [
+    "When should commission be earned: on signing or on payment?",
+    "Usually on payment. The company does not pay for deals that brought in no money, and the rep has a reason to make sure the customer pays on time."
+   ],
+   [
+    "Should VAT be included in the commission base?",
+    "As a rule, no. Commission is calculated on the amount excluding VAT, because the tax is not the company's income."
+   ],
+   [
+    "What if two reps worked the same deal?",
+    "Agree the shares in advance and add a field for each rep's share to the deal. The commission is then split automatically, without an argument at the end of the month."
+   ]
+  ],
+  "cta": [
+   "We will set up commission in your CRM",
+   "Tell us how you calculate commission today and which CRM your team uses. We will suggest the fields, rules and report"
+  ],
+  "related": [
+   [
+    "/journal/sales-kpis-uae-team",
+    "Sales KPIs for a UAE sales team"
+   ],
+   [
+    "/journal/quarterly-sales-plan-crm",
+    "Quarterly sales plan in CRM"
+   ],
+   [
+    "/journal/bitrix24-crm-analytics",
+    "Why CRM reports lie"
+   ]
+  ]
+ }
+}
